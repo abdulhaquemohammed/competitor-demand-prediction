@@ -1,118 +1,117 @@
 company_name,skill,category,recent_postings,recent_share,older_postings,older_share,growth_ratio,emerging_skill_flag
-Anthropic,Salesforce,Business & GTM,32,0.066,7,0.0236,2.8,True
-Anthropic,"Compliance (SOC 2, FedRAMP, ISO)",Security,23,0.0474,7,0.0236,2.01,True
-Anthropic,LLMs,ML & AI Concepts,166,0.3423,115,0.3872,0.88,False
-Anthropic,Go-to-market,Business & GTM,139,0.2866,67,0.2256,1.27,False
-Anthropic,Python,Programming Languages,110,0.2268,111,0.3737,0.61,False
-Anthropic,Machine learning,ML & AI Concepts,66,0.1361,59,0.1987,0.69,False
-Anthropic,AI agents,ML & AI Concepts,63,0.1299,54,0.1818,0.71,False
-Anthropic,SQL,Programming Languages,59,0.1216,43,0.1448,0.84,False
-Anthropic,AWS,Cloud,50,0.1031,40,0.1347,0.77,False
-Anthropic,GCP,Cloud,50,0.1031,39,0.1313,0.79,False
-Anthropic,AI safety / alignment,ML & AI Concepts,47,0.0969,38,0.1279,0.76,False
-Anthropic,Inference,ML & AI Concepts,46,0.0948,44,0.1481,0.64,False
-Anthropic,Enterprise sales,Business & GTM,44,0.0907,24,0.0808,1.12,False
-Anthropic,Evals,ML & AI Concepts,41,0.0845,28,0.0943,0.9,False
-Anthropic,ETL / ELT,Data Engineering & Analytics,35,0.0722,26,0.0875,0.82,False
-Anthropic,Observability,DevOps & Infrastructure,28,0.0577,30,0.101,0.57,False
-Anthropic,Reinforcement learning,ML & AI Concepts,26,0.0536,31,0.1044,0.51,False
-Anthropic,Azure,Cloud,25,0.0515,20,0.0673,0.77,False
-Anthropic,Kubernetes,DevOps & Infrastructure,25,0.0515,33,0.1111,0.46,False
-Anthropic,GPU,GPU & HPC,25,0.0515,24,0.0808,0.64,False
-Anthropic,MCP,LLM & Inference Tools,24,0.0495,12,0.0404,1.22,False
-Anthropic,Distributed systems,DevOps & Infrastructure,23,0.0474,57,0.1919,0.25,False
-Anthropic,Rust,Programming Languages,22,0.0454,34,0.1145,0.4,False
-Anthropic,Incident response,Security,20,0.0412,27,0.0909,0.45,False
-Anthropic,Generative AI,ML & AI Concepts,19,0.0392,15,0.0505,0.78,False
-Anthropic,Security engineering,Security,19,0.0392,17,0.0572,0.68,False
-Anthropic,Go,Programming Languages,18,0.0371,24,0.0808,0.46,False
-Anthropic,TypeScript,Programming Languages,17,0.0351,15,0.0505,0.69,False
-Anthropic,Stakeholder management,Business & GTM,17,0.0351,13,0.0438,0.8,False
-Anthropic,Product management,Business & GTM,14,0.0289,11,0.037,0.78,False
-Anthropic,BigQuery,Data Engineering & Analytics,13,0.0268,7,0.0236,1.14,False
-Anthropic,CI/CD,DevOps & Infrastructure,13,0.0268,13,0.0438,0.61,False
-Anthropic,C++,Programming Languages,12,0.0247,7,0.0236,1.05,False
-Anthropic,Java,Programming Languages,10,0.0206,8,0.0269,0.77,False
-Anthropic,IAM,Security,10,0.0206,11,0.037,0.56,False
-Anthropic,Distributed training,ML & AI Concepts,9,0.0186,20,0.0673,0.28,False
-Anthropic,Statistics,ML & AI Concepts,9,0.0186,8,0.0269,0.69,False
-Anthropic,Terraform,DevOps & Infrastructure,9,0.0186,5,0.0168,1.1,False
-Anthropic,R,Programming Languages,8,0.0165,2,0.0067,2.45,False
-Anthropic,Bash / Shell,Programming Languages,8,0.0165,3,0.0101,1.63,False
-Anthropic,Prometheus,DevOps & Infrastructure,8,0.0165,2,0.0067,2.45,False
-Anthropic,Grafana,DevOps & Infrastructure,8,0.0165,3,0.0101,1.63,False
-Anthropic,Firmware,Hardware & Semiconductor,8,0.0165,5,0.0168,0.98,False
-Anthropic,Fine-tuning,ML & AI Concepts,7,0.0144,12,0.0404,0.36,False
-Anthropic,Airflow,Data Engineering & Analytics,7,0.0144,2,0.0067,2.14,False
-Anthropic,dbt,Data Engineering & Analytics,7,0.0144,2,0.0067,2.14,False
-Anthropic,Data warehousing,Data Engineering & Analytics,7,0.0144,3,0.0101,1.43,False
-Anthropic,Excel,Data Engineering & Analytics,7,0.0144,4,0.0135,1.07,False
-Anthropic,GitHub,DevOps & Infrastructure,7,0.0144,5,0.0168,0.86,False
-Anthropic,Cryptography,Security,7,0.0144,4,0.0135,1.07,False
-Anthropic,Tableau,Data Engineering & Analytics,6,0.0124,1,0.0034,3.67,False
-Anthropic,Linux,DevOps & Infrastructure,6,0.0124,8,0.0269,0.46,False
-Anthropic,Transformers,ML & AI Concepts,5,0.0103,3,0.0101,1.02,False
-Anthropic,Interpretability,ML & AI Concepts,5,0.0103,9,0.0303,0.34,False
-Anthropic,Looker,Data Engineering & Analytics,5,0.0103,1,0.0034,3.06,False
-Anthropic,Git,DevOps & Infrastructure,5,0.0103,0,0.0,,False
-Anthropic,HPC,GPU & HPC,5,0.0103,10,0.0337,0.31,False
-Anthropic,Threat modelling,Security,5,0.0103,9,0.0303,0.34,False
-Anthropic,React,Web & APIs,5,0.0103,8,0.0269,0.38,False
-Anthropic,PyTorch,ML Frameworks,4,0.0082,12,0.0404,0.2,False
-Anthropic,Kafka,Data Engineering & Analytics,4,0.0082,0,0.0,,False
-Anthropic,Power BI,Data Engineering & Analytics,4,0.0082,2,0.0067,1.22,False
-Anthropic,JAX,ML Frameworks,3,0.0062,9,0.0303,0.2,False
-Anthropic,Deep learning,ML & AI Concepts,3,0.0062,6,0.0202,0.31,False
-Anthropic,Snowflake,Data Engineering & Analytics,3,0.0062,0,0.0,,False
-Anthropic,OAuth,Security,3,0.0062,6,0.0202,0.31,False
-Anthropic,HTML / CSS,Web & APIs,3,0.0062,1,0.0034,1.84,False
-Anthropic,JavaScript,Programming Languages,2,0.0041,2,0.0067,0.61,False
-Anthropic,C,Programming Languages,2,0.0041,3,0.0101,0.41,False
-Anthropic,NLP,ML & AI Concepts,2,0.0041,2,0.0067,0.61,False
-Anthropic,RLHF,ML & AI Concepts,2,0.0041,6,0.0202,0.2,False
-Anthropic,Vector databases,LLM & Inference Tools,2,0.0041,2,0.0067,0.61,False
-Anthropic,Spark,Data Engineering & Analytics,2,0.0041,4,0.0135,0.31,False
-Anthropic,Databricks,Data Engineering & Analytics,2,0.0041,0,0.0,,False
-Anthropic,SRE,DevOps & Infrastructure,2,0.0041,2,0.0067,0.61,False
-Anthropic,DFT,Hardware & Semiconductor,2,0.0041,1,0.0034,1.22,False
-Anthropic,Embedded systems,Hardware & Semiconductor,2,0.0041,2,0.0067,0.61,False
-Anthropic,Physical design,Hardware & Semiconductor,2,0.0041,1,0.0034,1.22,False
-Anthropic,DNS,Networking,2,0.0041,4,0.0135,0.31,False
-Anthropic,Swift,Programming Languages,1,0.0021,1,0.0034,0.61,False
-Anthropic,TensorFlow,ML Frameworks,1,0.0021,2,0.0067,0.31,False
-Anthropic,Computer vision,ML & AI Concepts,1,0.0021,1,0.0034,0.61,False
-Anthropic,Triton,LLM & Inference Tools,1,0.0021,1,0.0034,0.61,False
+Anthropic,Salesforce,Business & GTM,30,0.0644,9,0.0273,2.36,True
+Anthropic,"Compliance (SOC 2, FedRAMP, ISO)",Security,21,0.0451,8,0.0242,1.86,True
+Anthropic,LLMs,ML & AI Concepts,162,0.3476,127,0.3848,0.9,False
+Anthropic,Go-to-market,Business & GTM,128,0.2747,81,0.2455,1.12,False
+Anthropic,Python,Programming Languages,104,0.2232,122,0.3697,0.6,False
+Anthropic,Machine learning,ML & AI Concepts,66,0.1416,62,0.1879,0.75,False
+Anthropic,AI agents,ML & AI Concepts,61,0.1309,58,0.1758,0.74,False
+Anthropic,SQL,Programming Languages,56,0.1202,48,0.1455,0.83,False
+Anthropic,GCP,Cloud,48,0.103,42,0.1273,0.81,False
+Anthropic,AWS,Cloud,47,0.1009,44,0.1333,0.76,False
+Anthropic,AI safety / alignment,ML & AI Concepts,45,0.0966,41,0.1242,0.78,False
+Anthropic,Inference,ML & AI Concepts,44,0.0944,46,0.1394,0.68,False
+Anthropic,Evals,ML & AI Concepts,40,0.0858,34,0.103,0.83,False
+Anthropic,Enterprise sales,Business & GTM,39,0.0837,29,0.0879,0.95,False
+Anthropic,ETL / ELT,Data Engineering & Analytics,32,0.0687,29,0.0879,0.78,False
+Anthropic,Observability,DevOps & Infrastructure,27,0.0579,31,0.0939,0.62,False
+Anthropic,Reinforcement learning,ML & AI Concepts,25,0.0536,32,0.097,0.55,False
+Anthropic,MCP,LLM & Inference Tools,25,0.0536,13,0.0394,1.36,False
+Anthropic,Azure,Cloud,25,0.0536,21,0.0636,0.84,False
+Anthropic,Kubernetes,DevOps & Infrastructure,25,0.0536,33,0.1,0.54,False
+Anthropic,GPU,GPU & HPC,25,0.0536,24,0.0727,0.74,False
+Anthropic,Distributed systems,DevOps & Infrastructure,23,0.0494,57,0.1727,0.29,False
+Anthropic,Rust,Programming Languages,22,0.0472,34,0.103,0.46,False
+Anthropic,Incident response,Security,22,0.0472,27,0.0818,0.58,False
+Anthropic,Generative AI,ML & AI Concepts,20,0.0429,17,0.0515,0.83,False
+Anthropic,Security engineering,Security,20,0.0429,18,0.0545,0.79,False
+Anthropic,Go,Programming Languages,17,0.0365,25,0.0758,0.48,False
+Anthropic,Stakeholder management,Business & GTM,17,0.0365,13,0.0394,0.93,False
+Anthropic,CI/CD,DevOps & Infrastructure,14,0.03,14,0.0424,0.71,False
+Anthropic,TypeScript,Programming Languages,13,0.0279,20,0.0606,0.46,False
+Anthropic,C++,Programming Languages,12,0.0258,7,0.0212,1.21,False
+Anthropic,BigQuery,Data Engineering & Analytics,12,0.0258,8,0.0242,1.06,False
+Anthropic,Product management,Business & GTM,12,0.0258,13,0.0394,0.65,False
+Anthropic,Statistics,ML & AI Concepts,10,0.0215,8,0.0242,0.89,False
+Anthropic,IAM,Security,10,0.0215,11,0.0333,0.64,False
+Anthropic,Java,Programming Languages,9,0.0193,9,0.0273,0.71,False
+Anthropic,Distributed training,ML & AI Concepts,9,0.0193,20,0.0606,0.32,False
+Anthropic,R,Programming Languages,8,0.0172,2,0.0061,2.83,False
+Anthropic,Prometheus,DevOps & Infrastructure,8,0.0172,2,0.0061,2.83,False
+Anthropic,Grafana,DevOps & Infrastructure,8,0.0172,3,0.0091,1.89,False
+Anthropic,Bash / Shell,Programming Languages,7,0.015,4,0.0121,1.24,False
+Anthropic,Fine-tuning,ML & AI Concepts,7,0.015,12,0.0364,0.41,False
+Anthropic,dbt,Data Engineering & Analytics,7,0.015,2,0.0061,2.48,False
+Anthropic,Terraform,DevOps & Infrastructure,7,0.015,7,0.0212,0.71,False
+Anthropic,GitHub,DevOps & Infrastructure,7,0.015,5,0.0152,0.99,False
+Anthropic,Cryptography,Security,7,0.015,4,0.0121,1.24,False
+Anthropic,Airflow,Data Engineering & Analytics,6,0.0129,3,0.0091,1.42,False
+Anthropic,Excel,Data Engineering & Analytics,6,0.0129,5,0.0152,0.85,False
+Anthropic,Firmware,Hardware & Semiconductor,6,0.0129,7,0.0212,0.61,False
+Anthropic,Transformers,ML & AI Concepts,5,0.0107,3,0.0091,1.18,False
+Anthropic,Interpretability,ML & AI Concepts,5,0.0107,9,0.0273,0.39,False
+Anthropic,Data warehousing,Data Engineering & Analytics,5,0.0107,5,0.0152,0.71,False
+Anthropic,Linux,DevOps & Infrastructure,5,0.0107,9,0.0273,0.39,False
+Anthropic,Git,DevOps & Infrastructure,5,0.0107,0,0.0,,False
+Anthropic,Threat modelling,Security,5,0.0107,9,0.0273,0.39,False
+Anthropic,PyTorch,ML Frameworks,4,0.0086,12,0.0364,0.24,False
+Anthropic,Kafka,Data Engineering & Analytics,4,0.0086,0,0.0,,False
+Anthropic,Tableau,Data Engineering & Analytics,4,0.0086,3,0.0091,0.94,False
+Anthropic,Looker,Data Engineering & Analytics,4,0.0086,2,0.0061,1.42,False
+Anthropic,HPC,GPU & HPC,4,0.0086,11,0.0333,0.26,False
+Anthropic,JAX,ML Frameworks,3,0.0064,9,0.0273,0.24,False
+Anthropic,Deep learning,ML & AI Concepts,3,0.0064,6,0.0182,0.35,False
+Anthropic,NLP,ML & AI Concepts,3,0.0064,2,0.0061,1.06,False
+Anthropic,HTML / CSS,Web & APIs,3,0.0064,1,0.003,2.12,False
+Anthropic,C,Programming Languages,2,0.0043,3,0.0091,0.47,False
+Anthropic,Vector databases,LLM & Inference Tools,2,0.0043,2,0.0061,0.71,False
+Anthropic,Spark,Data Engineering & Analytics,2,0.0043,4,0.0121,0.35,False
+Anthropic,Snowflake,Data Engineering & Analytics,2,0.0043,1,0.003,1.42,False
+Anthropic,Power BI,Data Engineering & Analytics,2,0.0043,4,0.0121,0.35,False
+Anthropic,SRE,DevOps & Infrastructure,2,0.0043,2,0.0061,0.71,False
+Anthropic,Embedded systems,Hardware & Semiconductor,2,0.0043,2,0.0061,0.71,False
+Anthropic,Physical design,Hardware & Semiconductor,2,0.0043,1,0.003,1.42,False
+Anthropic,DNS,Networking,2,0.0043,4,0.0121,0.35,False
+Anthropic,OAuth,Security,2,0.0043,6,0.0182,0.24,False
+Anthropic,React,Web & APIs,2,0.0043,11,0.0333,0.13,False
+Anthropic,JavaScript,Programming Languages,1,0.0021,3,0.0091,0.24,False
+Anthropic,TensorFlow,ML Frameworks,1,0.0021,2,0.0061,0.35,False
+Anthropic,Computer vision,ML & AI Concepts,1,0.0021,1,0.003,0.71,False
+Anthropic,RLHF,ML & AI Concepts,1,0.0021,7,0.0212,0.1,False
+Anthropic,Triton,LLM & Inference Tools,1,0.0021,1,0.003,0.71,False
+Anthropic,Databricks,Data Engineering & Analytics,1,0.0021,1,0.003,0.71,False
 Anthropic,Ansible,DevOps & Infrastructure,1,0.0021,0,0.0,,False
-Anthropic,RDMA,GPU & HPC,1,0.0021,1,0.0034,0.61,False
-Anthropic,Compilers,GPU & HPC,1,0.0021,3,0.0101,0.2,False
-Anthropic,Kernel optimisation,GPU & HPC,1,0.0021,1,0.0034,0.61,False
-Anthropic,ASIC,Hardware & Semiconductor,1,0.0021,2,0.0067,0.31,False
-Anthropic,RTL,Hardware & Semiconductor,1,0.0021,1,0.0034,0.61,False
+Anthropic,RDMA,GPU & HPC,1,0.0021,1,0.003,0.71,False
+Anthropic,Compilers,GPU & HPC,1,0.0021,3,0.0091,0.24,False
+Anthropic,Kernel optimisation,GPU & HPC,1,0.0021,1,0.003,0.71,False
+Anthropic,ASIC,Hardware & Semiconductor,1,0.0021,2,0.0061,0.35,False
+Anthropic,RTL,Hardware & Semiconductor,1,0.0021,1,0.003,0.71,False
 Anthropic,FPGA,Hardware & Semiconductor,1,0.0021,0,0.0,,False
+Anthropic,DFT,Hardware & Semiconductor,1,0.0021,2,0.0061,0.35,False
 Anthropic,UVM,Hardware & Semiconductor,1,0.0021,0,0.0,,False
 Anthropic,EDA tools,Hardware & Semiconductor,1,0.0021,0,0.0,,False
-Anthropic,BGP,Networking,1,0.0021,2,0.0067,0.31,False
-Anthropic,Node.js,Web & APIs,1,0.0021,1,0.0034,0.61,False
-Anthropic,REST APIs,Web & APIs,1,0.0021,1,0.0034,0.61,False
-Anthropic,GraphQL,Web & APIs,1,0.0021,0,0.0,,False
+Anthropic,BGP,Networking,1,0.0021,2,0.0061,0.35,False
+Anthropic,Node.js,Web & APIs,1,0.0021,1,0.003,0.71,False
+Anthropic,REST APIs,Web & APIs,1,0.0021,1,0.003,0.71,False
 Anthropic,C#,Programming Languages,0,0.0,0,0.0,,False
 Anthropic,Scala,Programming Languages,0,0.0,0,0.0,,False
-Anthropic,Kotlin,Programming Languages,0,0.0,1,0.0034,0.0,False
+Anthropic,Kotlin,Programming Languages,0,0.0,1,0.003,0.0,False
+Anthropic,Swift,Programming Languages,0,0.0,2,0.0061,0.0,False
 Anthropic,MATLAB,Programming Languages,0,0.0,0,0.0,,False
 Anthropic,Perl,Programming Languages,0,0.0,0,0.0,,False
 Anthropic,Tcl,Programming Languages,0,0.0,0,0.0,,False
 Anthropic,Ruby,Programming Languages,0,0.0,0,0.0,,False
-Anthropic,Julia,Programming Languages,0,0.0,1,0.0034,0.0,False
+Anthropic,Julia,Programming Languages,0,0.0,1,0.003,0.0,False
 Anthropic,scikit-learn,ML Frameworks,0,0.0,0,0.0,,False
 Anthropic,Keras,ML Frameworks,0,0.0,0,0.0,,False
 Anthropic,XGBoost,ML Frameworks,0,0.0,0,0.0,,False
 Anthropic,Hugging Face,ML Frameworks,0,0.0,0,0.0,,False
 Anthropic,Ray,ML Frameworks,0,0.0,0,0.0,,False
 Anthropic,MLflow,ML Frameworks,0,0.0,0,0.0,,False
-Anthropic,pandas,ML Frameworks,0,0.0,3,0.0101,0.0,False
+Anthropic,pandas,ML Frameworks,0,0.0,3,0.0091,0.0,False
 Anthropic,NumPy,ML Frameworks,0,0.0,0,0.0,,False
-Anthropic,RAG,ML & AI Concepts,0,0.0,1,0.0034,0.0,False
-Anthropic,MLOps,ML & AI Concepts,0,0.0,1,0.0034,0.0,False
+Anthropic,RAG,ML & AI Concepts,0,0.0,1,0.003,0.0,False
+Anthropic,MLOps,ML & AI Concepts,0,0.0,1,0.003,0.0,False
 Anthropic,Recommender systems,ML & AI Concepts,0,0.0,0,0.0,,False
 Anthropic,LangChain,LLM & Inference Tools,0,0.0,0,0.0,,False
 Anthropic,vLLM,LLM & Inference Tools,0,0.0,0,0.0,,False
@@ -122,130 +121,130 @@ Anthropic,NeMo,LLM & Inference Tools,0,0.0,0,0.0,,False
 Anthropic,NIM,LLM & Inference Tools,0,0.0,0,0.0,,False
 Anthropic,Hadoop,Data Engineering & Analytics,0,0.0,0,0.0,,False
 Anthropic,Delta Lake,Data Engineering & Analytics,0,0.0,0,0.0,,False
-Anthropic,PostgreSQL,Databases,0,0.0,3,0.0101,0.0,False
-Anthropic,MySQL,Databases,0,0.0,1,0.0034,0.0,False
+Anthropic,PostgreSQL,Databases,0,0.0,3,0.0091,0.0,False
+Anthropic,MySQL,Databases,0,0.0,1,0.003,0.0,False
 Anthropic,MongoDB,Databases,0,0.0,0,0.0,,False
-Anthropic,Redis,Databases,0,0.0,2,0.0067,0.0,False
+Anthropic,Redis,Databases,0,0.0,2,0.0061,0.0,False
 Anthropic,Cassandra,Databases,0,0.0,0,0.0,,False
 Anthropic,Elasticsearch,Databases,0,0.0,0,0.0,,False
-Anthropic,DynamoDB,Databases,0,0.0,1,0.0034,0.0,False
-Anthropic,OLTP,Databases,0,0.0,1,0.0034,0.0,False
-Anthropic,Docker,DevOps & Infrastructure,0,0.0,4,0.0135,0.0,False
+Anthropic,DynamoDB,Databases,0,0.0,1,0.003,0.0,False
+Anthropic,OLTP,Databases,0,0.0,1,0.003,0.0,False
+Anthropic,Docker,DevOps & Infrastructure,0,0.0,4,0.0121,0.0,False
 Anthropic,Slurm,DevOps & Infrastructure,0,0.0,0,0.0,,False
 Anthropic,Microservices,DevOps & Infrastructure,0,0.0,0,0.0,,False
-Anthropic,CUDA,GPU & HPC,0,0.0,3,0.0101,0.0,False
-Anthropic,NCCL,GPU & HPC,0,0.0,2,0.0067,0.0,False
+Anthropic,CUDA,GPU & HPC,0,0.0,3,0.0091,0.0,False
+Anthropic,NCCL,GPU & HPC,0,0.0,2,0.0061,0.0,False
 Anthropic,MPI,GPU & HPC,0,0.0,0,0.0,,False
 Anthropic,OpenCL,GPU & HPC,0,0.0,0,0.0,,False
 Anthropic,OpenMP,GPU & HPC,0,0.0,0,0.0,,False
-Anthropic,InfiniBand,GPU & HPC,0,0.0,2,0.0067,0.0,False
+Anthropic,InfiniBand,GPU & HPC,0,0.0,2,0.0061,0.0,False
 Anthropic,NVLink,GPU & HPC,0,0.0,0,0.0,,False
 Anthropic,cuDNN,GPU & HPC,0,0.0,0,0.0,,False
 Anthropic,DGX,GPU & HPC,0,0.0,0,0.0,,False
 Anthropic,Verilog / SystemVerilog,Hardware & Semiconductor,0,0.0,0,0.0,,False
 Anthropic,VLSI,Hardware & Semiconductor,0,0.0,0,0.0,,False
-Anthropic,PCIe,Hardware & Semiconductor,0,0.0,1,0.0034,0.0,False
+Anthropic,PCIe,Hardware & Semiconductor,0,0.0,1,0.003,0.0,False
 Anthropic,SoC,Hardware & Semiconductor,0,0.0,0,0.0,,False
 Anthropic,Static timing analysis,Hardware & Semiconductor,0,0.0,0,0.0,,False
-Anthropic,PCB design,Hardware & Semiconductor,0,0.0,1,0.0034,0.0,False
-Anthropic,Signal integrity,Hardware & Semiconductor,0,0.0,2,0.0067,0.0,False
-Anthropic,TCP/IP,Networking,0,0.0,1,0.0034,0.0,False
-Anthropic,Ethernet,Networking,0,0.0,2,0.0067,0.0,False
+Anthropic,PCB design,Hardware & Semiconductor,0,0.0,1,0.003,0.0,False
+Anthropic,Signal integrity,Hardware & Semiconductor,0,0.0,2,0.0061,0.0,False
+Anthropic,TCP/IP,Networking,0,0.0,1,0.003,0.0,False
+Anthropic,Ethernet,Networking,0,0.0,2,0.0061,0.0,False
 Anthropic,RoCE,Networking,0,0.0,0,0.0,,False
 Anthropic,OSPF,Networking,0,0.0,0,0.0,,False
 Anthropic,VXLAN / EVPN,Networking,0,0.0,0,0.0,,False
 Anthropic,Network protocols,Networking,0,0.0,0,0.0,,False
+Anthropic,GraphQL,Web & APIs,0,0.0,1,0.003,0.0,False
 Anthropic,gRPC,Web & APIs,0,0.0,0,0.0,,False
 Anthropic,MEDDPICC / MEDDIC,Business & GTM,0,0.0,0,0.0,,False
-Databricks,Salesforce,Business & GTM,70,0.1423,24,0.0438,3.25,True
-Databricks,Snowflake,Data Engineering & Analytics,68,0.1382,21,0.0383,3.61,True
-Databricks,Enterprise sales,Business & GTM,51,0.1037,18,0.0328,3.16,True
-Databricks,MEDDPICC / MEDDIC,Business & GTM,40,0.0813,20,0.0365,2.23,True
-Databricks,Stakeholder management,Business & GTM,29,0.0589,17,0.031,1.9,True
-Databricks,IAM,Security,15,0.0305,7,0.0128,2.39,True
-Databricks,scikit-learn,ML Frameworks,14,0.0285,10,0.0182,1.56,True
-Databricks,pandas,ML Frameworks,14,0.0285,9,0.0164,1.73,True
-Databricks,Excel,Data Engineering & Analytics,10,0.0203,2,0.0036,5.57,True
-Databricks,AWS,Cloud,220,0.4472,228,0.4161,1.07,False
-Databricks,Python,Programming Languages,207,0.4207,214,0.3905,1.08,False
-Databricks,Azure,Cloud,199,0.4045,228,0.4161,0.97,False
-Databricks,GCP,Cloud,189,0.3841,202,0.3686,1.04,False
-Databricks,SQL,Programming Languages,161,0.3272,135,0.2464,1.33,False
-Databricks,Spark,Data Engineering & Analytics,152,0.3089,179,0.3266,0.95,False
-Databricks,Data warehousing,Data Engineering & Analytics,137,0.2785,148,0.2701,1.03,False
-Databricks,Go-to-market,Business & GTM,88,0.1789,78,0.1423,1.26,False
-Databricks,Scala,Programming Languages,84,0.1707,183,0.3339,0.51,False
-Databricks,Machine learning,ML & AI Concepts,65,0.1321,87,0.1588,0.83,False
-Databricks,AI agents,ML & AI Concepts,59,0.1199,72,0.1314,0.91,False
-Databricks,Generative AI,ML & AI Concepts,58,0.1179,48,0.0876,1.35,False
-Databricks,ETL / ELT,Data Engineering & Analytics,57,0.1159,143,0.2609,0.44,False
-Databricks,Java,Programming Languages,54,0.1098,122,0.2226,0.49,False
-Databricks,Distributed systems,DevOps & Infrastructure,52,0.1057,168,0.3066,0.34,False
-Databricks,MLOps,ML & AI Concepts,44,0.0894,71,0.1296,0.69,False
-Databricks,LLMs,ML & AI Concepts,41,0.0833,47,0.0858,0.97,False
-Databricks,Delta Lake,Data Engineering & Analytics,41,0.0833,50,0.0912,0.91,False
-Databricks,CI/CD,DevOps & Infrastructure,36,0.0732,89,0.1624,0.45,False
-Databricks,MLflow,ML Frameworks,31,0.063,32,0.0584,1.08,False
-Databricks,Observability,DevOps & Infrastructure,29,0.0589,44,0.0803,0.73,False
-Databricks,Product management,Business & GTM,29,0.0589,96,0.1752,0.34,False
-Databricks,JavaScript,Programming Languages,24,0.0488,71,0.1296,0.38,False
-Databricks,TypeScript,Programming Languages,24,0.0488,67,0.1223,0.4,False
-Databricks,Hadoop,Data Engineering & Analytics,23,0.0467,33,0.0602,0.78,False
-Databricks,RAG,ML & AI Concepts,22,0.0447,24,0.0438,1.02,False
-Databricks,Kafka,Data Engineering & Analytics,20,0.0407,22,0.0401,1.01,False
-Databricks,Fine-tuning,ML & AI Concepts,19,0.0386,19,0.0347,1.11,False
-Databricks,Terraform,DevOps & Infrastructure,19,0.0386,17,0.031,1.24,False
-Databricks,Statistics,ML & AI Concepts,15,0.0305,20,0.0365,0.84,False
-Databricks,OLTP,Databases,15,0.0305,40,0.073,0.42,False
-Databricks,Kubernetes,DevOps & Infrastructure,15,0.0305,61,0.1113,0.27,False
-Databricks,PyTorch,ML Frameworks,14,0.0285,16,0.0292,0.97,False
-Databricks,Incident response,Security,13,0.0264,10,0.0182,1.45,False
-Databricks,Docker,DevOps & Infrastructure,12,0.0244,28,0.0511,0.48,False
-Databricks,LangChain,LLM & Inference Tools,11,0.0224,12,0.0219,1.02,False
-Databricks,Hugging Face,ML Frameworks,10,0.0203,8,0.0146,1.39,False
-Databricks,Vector databases,LLM & Inference Tools,10,0.0203,20,0.0365,0.56,False
-Databricks,PostgreSQL,Databases,10,0.0203,24,0.0438,0.46,False
-Databricks,GPU,GPU & HPC,10,0.0203,17,0.031,0.66,False
-Databricks,Go,Programming Languages,9,0.0183,23,0.042,0.44,False
-Databricks,Microservices,DevOps & Infrastructure,9,0.0183,30,0.0547,0.33,False
-Databricks,OAuth,Security,9,0.0183,4,0.0073,2.51,False
-Databricks,C++,Programming Languages,8,0.0163,70,0.1277,0.13,False
-Databricks,MCP,LLM & Inference Tools,8,0.0163,8,0.0146,1.11,False
-Databricks,MySQL,Databases,8,0.0163,21,0.0383,0.42,False
-Databricks,R,Programming Languages,6,0.0122,14,0.0255,0.48,False
-Databricks,Evals,ML & AI Concepts,6,0.0122,6,0.0109,1.11,False
-Databricks,Security engineering,Security,6,0.0122,19,0.0347,0.35,False
-Databricks,"Compliance (SOC 2, FedRAMP, ISO)",Security,6,0.0122,6,0.0109,1.11,False
-Databricks,Deep learning,ML & AI Concepts,5,0.0102,7,0.0128,0.8,False
-Databricks,GitHub,DevOps & Infrastructure,5,0.0102,7,0.0128,0.8,False
-Databricks,SRE,DevOps & Infrastructure,5,0.0102,6,0.0109,0.93,False
-Databricks,Inference,ML & AI Concepts,4,0.0081,15,0.0274,0.3,False
-Databricks,Distributed training,ML & AI Concepts,4,0.0081,5,0.0091,0.89,False
-Databricks,Linux,DevOps & Infrastructure,4,0.0081,11,0.0201,0.41,False
-Databricks,Prometheus,DevOps & Infrastructure,4,0.0081,3,0.0055,1.49,False
-Databricks,Grafana,DevOps & Infrastructure,4,0.0081,1,0.0018,4.46,False
-Databricks,Bash / Shell,Programming Languages,3,0.0061,3,0.0055,1.11,False
-Databricks,TensorFlow,ML Frameworks,3,0.0061,5,0.0091,0.67,False
-Databricks,Git,DevOps & Infrastructure,3,0.0061,4,0.0073,0.84,False
-Databricks,REST APIs,Web & APIs,3,0.0061,3,0.0055,1.11,False
-Databricks,BigQuery,Data Engineering & Analytics,2,0.0041,3,0.0055,0.74,False
-Databricks,Tableau,Data Engineering & Analytics,2,0.0041,6,0.0109,0.37,False
-Databricks,Cryptography,Security,2,0.0041,13,0.0237,0.17,False
-Databricks,React,Web & APIs,2,0.0041,16,0.0292,0.14,False
-Databricks,Rust,Programming Languages,1,0.002,14,0.0255,0.08,False
-Databricks,Reinforcement learning,ML & AI Concepts,1,0.002,2,0.0036,0.56,False
-Databricks,RLHF,ML & AI Concepts,1,0.002,0,0.0,,False
-Databricks,AI safety / alignment,ML & AI Concepts,1,0.002,0,0.0,,False
-Databricks,Airflow,Data Engineering & Analytics,1,0.002,3,0.0055,0.37,False
-Databricks,Cassandra,Databases,1,0.002,6,0.0109,0.19,False
-Databricks,HPC,GPU & HPC,1,0.002,3,0.0055,0.37,False
-Databricks,EDA tools,Hardware & Semiconductor,1,0.002,4,0.0073,0.28,False
-Databricks,TCP/IP,Networking,1,0.002,2,0.0036,0.56,False
-Databricks,DNS,Networking,1,0.002,3,0.0055,0.37,False
-Databricks,Network protocols,Networking,1,0.002,2,0.0036,0.56,False
-Databricks,Threat modelling,Security,1,0.002,0,0.0,,False
+Databricks,Snowflake,Data Engineering & Analytics,69,0.1417,27,0.046,3.08,True
+Databricks,Salesforce,Business & GTM,64,0.1314,27,0.046,2.86,True
+Databricks,Enterprise sales,Business & GTM,48,0.0986,21,0.0358,2.76,True
+Databricks,MEDDPICC / MEDDIC,Business & GTM,39,0.0801,22,0.0375,2.14,True
+Databricks,Stakeholder management,Business & GTM,31,0.0637,20,0.0341,1.87,True
+Databricks,Terraform,DevOps & Infrastructure,19,0.039,15,0.0256,1.53,True
+Databricks,IAM,Security,15,0.0308,7,0.0119,2.58,True
+Databricks,pandas,ML Frameworks,13,0.0267,10,0.017,1.57,True
+Databricks,OAuth,Security,10,0.0205,4,0.0068,3.01,True
+Databricks,AWS,Cloud,219,0.4497,238,0.4055,1.11,False
+Databricks,Python,Programming Languages,210,0.4312,233,0.3969,1.09,False
+Databricks,Azure,Cloud,200,0.4107,237,0.4037,1.02,False
+Databricks,GCP,Cloud,190,0.3901,213,0.3629,1.08,False
+Databricks,SQL,Programming Languages,168,0.345,136,0.2317,1.49,False
+Databricks,Spark,Data Engineering & Analytics,144,0.2957,190,0.3237,0.91,False
+Databricks,Data warehousing,Data Engineering & Analytics,142,0.2916,156,0.2658,1.1,False
+Databricks,Go-to-market,Business & GTM,87,0.1786,84,0.1431,1.25,False
+Databricks,Scala,Programming Languages,80,0.1643,193,0.3288,0.5,False
+Databricks,Machine learning,ML & AI Concepts,68,0.1396,87,0.1482,0.94,False
+Databricks,ETL / ELT,Data Engineering & Analytics,67,0.1376,147,0.2504,0.55,False
+Databricks,Generative AI,ML & AI Concepts,63,0.1294,51,0.0869,1.49,False
+Databricks,AI agents,ML & AI Concepts,61,0.1253,76,0.1295,0.97,False
+Databricks,Java,Programming Languages,58,0.1191,129,0.2198,0.54,False
+Databricks,Distributed systems,DevOps & Infrastructure,57,0.117,174,0.2964,0.39,False
+Databricks,MLOps,ML & AI Concepts,43,0.0883,72,0.1227,0.72,False
+Databricks,LLMs,ML & AI Concepts,41,0.0842,50,0.0852,0.99,False
+Databricks,Delta Lake,Data Engineering & Analytics,39,0.0801,53,0.0903,0.89,False
+Databricks,CI/CD,DevOps & Infrastructure,34,0.0698,90,0.1533,0.46,False
+Databricks,MLflow,ML Frameworks,31,0.0637,33,0.0562,1.13,False
+Databricks,Observability,DevOps & Infrastructure,28,0.0575,50,0.0852,0.67,False
+Databricks,Product management,Business & GTM,28,0.0575,103,0.1755,0.33,False
+Databricks,TypeScript,Programming Languages,24,0.0493,68,0.1158,0.43,False
+Databricks,JavaScript,Programming Languages,22,0.0452,73,0.1244,0.36,False
+Databricks,Hadoop,Data Engineering & Analytics,22,0.0452,33,0.0562,0.8,False
+Databricks,RAG,ML & AI Concepts,21,0.0431,25,0.0426,1.01,False
+Databricks,Kafka,Data Engineering & Analytics,21,0.0431,22,0.0375,1.15,False
+Databricks,Fine-tuning,ML & AI Concepts,18,0.037,18,0.0307,1.21,False
+Databricks,OLTP,Databases,16,0.0329,39,0.0664,0.49,False
+Databricks,Statistics,ML & AI Concepts,14,0.0287,22,0.0375,0.77,False
+Databricks,Kubernetes,DevOps & Infrastructure,14,0.0287,58,0.0988,0.29,False
+Databricks,PyTorch,ML Frameworks,13,0.0267,17,0.029,0.92,False
+Databricks,scikit-learn,ML Frameworks,13,0.0267,11,0.0187,1.42,False
+Databricks,PostgreSQL,Databases,11,0.0226,24,0.0409,0.55,False
+Databricks,Docker,DevOps & Infrastructure,11,0.0226,29,0.0494,0.46,False
+Databricks,Incident response,Security,11,0.0226,13,0.0221,1.02,False
+Databricks,LangChain,LLM & Inference Tools,10,0.0205,13,0.0221,0.93,False
+Databricks,Microservices,DevOps & Infrastructure,10,0.0205,31,0.0528,0.39,False
+Databricks,GPU,GPU & HPC,10,0.0205,17,0.029,0.71,False
+Databricks,Go,Programming Languages,9,0.0185,23,0.0392,0.47,False
+Databricks,Hugging Face,ML Frameworks,9,0.0185,9,0.0153,1.21,False
+Databricks,Vector databases,LLM & Inference Tools,9,0.0185,21,0.0358,0.52,False
+Databricks,Excel,Data Engineering & Analytics,9,0.0185,3,0.0051,3.62,False
+Databricks,MySQL,Databases,9,0.0185,21,0.0358,0.52,False
+Databricks,C++,Programming Languages,8,0.0164,70,0.1193,0.14,False
+Databricks,MCP,LLM & Inference Tools,7,0.0144,11,0.0187,0.77,False
+Databricks,Security engineering,Security,7,0.0144,19,0.0324,0.44,False
+Databricks,"Compliance (SOC 2, FedRAMP, ISO)",Security,7,0.0144,6,0.0102,1.41,False
+Databricks,Evals,ML & AI Concepts,6,0.0123,6,0.0102,1.21,False
+Databricks,R,Programming Languages,5,0.0103,15,0.0256,0.4,False
+Databricks,Deep learning,ML & AI Concepts,5,0.0103,7,0.0119,0.86,False
+Databricks,GitHub,DevOps & Infrastructure,5,0.0103,7,0.0119,0.86,False
+Databricks,Inference,ML & AI Concepts,4,0.0082,16,0.0273,0.3,False
+Databricks,Distributed training,ML & AI Concepts,4,0.0082,5,0.0085,0.96,False
+Databricks,Linux,DevOps & Infrastructure,4,0.0082,11,0.0187,0.44,False
+Databricks,SRE,DevOps & Infrastructure,4,0.0082,7,0.0119,0.69,False
+Databricks,Bash / Shell,Programming Languages,3,0.0062,3,0.0051,1.21,False
+Databricks,TensorFlow,ML Frameworks,3,0.0062,5,0.0085,0.72,False
+Databricks,Git,DevOps & Infrastructure,3,0.0062,4,0.0068,0.9,False
+Databricks,Prometheus,DevOps & Infrastructure,3,0.0062,4,0.0068,0.9,False
+Databricks,Grafana,DevOps & Infrastructure,3,0.0062,2,0.0034,1.81,False
+Databricks,React,Web & APIs,3,0.0062,16,0.0273,0.23,False
+Databricks,REST APIs,Web & APIs,3,0.0062,3,0.0051,1.21,False
+Databricks,BigQuery,Data Engineering & Analytics,2,0.0041,3,0.0051,0.8,False
+Databricks,Tableau,Data Engineering & Analytics,2,0.0041,6,0.0102,0.4,False
+Databricks,Cryptography,Security,2,0.0041,13,0.0221,0.19,False
+Databricks,Rust,Programming Languages,1,0.0021,13,0.0221,0.09,False
+Databricks,Reinforcement learning,ML & AI Concepts,1,0.0021,2,0.0034,0.6,False
+Databricks,RLHF,ML & AI Concepts,1,0.0021,0,0.0,,False
+Databricks,AI safety / alignment,ML & AI Concepts,1,0.0021,0,0.0,,False
+Databricks,Airflow,Data Engineering & Analytics,1,0.0021,3,0.0051,0.4,False
+Databricks,HPC,GPU & HPC,1,0.0021,3,0.0051,0.4,False
+Databricks,EDA tools,Hardware & Semiconductor,1,0.0021,4,0.0068,0.3,False
+Databricks,TCP/IP,Networking,1,0.0021,2,0.0034,0.6,False
+Databricks,DNS,Networking,1,0.0021,3,0.0051,0.4,False
+Databricks,Network protocols,Networking,1,0.0021,2,0.0034,0.6,False
+Databricks,Threat modelling,Security,1,0.0021,0,0.0,,False
 Databricks,C,Programming Languages,0,0.0,0,0.0,,False
-Databricks,C#,Programming Languages,0,0.0,6,0.0109,0.0,False
+Databricks,C#,Programming Languages,0,0.0,6,0.0102,0.0,False
 Databricks,Kotlin,Programming Languages,0,0.0,0,0.0,,False
 Databricks,Swift,Programming Languages,0,0.0,0,0.0,,False
 Databricks,MATLAB,Programming Languages,0,0.0,0,0.0,,False
@@ -256,41 +255,42 @@ Databricks,Julia,Programming Languages,0,0.0,0,0.0,,False
 Databricks,JAX,ML Frameworks,0,0.0,0,0.0,,False
 Databricks,Keras,ML Frameworks,0,0.0,0,0.0,,False
 Databricks,XGBoost,ML Frameworks,0,0.0,0,0.0,,False
-Databricks,Ray,ML Frameworks,0,0.0,5,0.0091,0.0,False
+Databricks,Ray,ML Frameworks,0,0.0,5,0.0085,0.0,False
 Databricks,NumPy,ML Frameworks,0,0.0,0,0.0,,False
-Databricks,NLP,ML & AI Concepts,0,0.0,4,0.0073,0.0,False
+Databricks,NLP,ML & AI Concepts,0,0.0,4,0.0068,0.0,False
 Databricks,Computer vision,ML & AI Concepts,0,0.0,0,0.0,,False
 Databricks,Transformers,ML & AI Concepts,0,0.0,0,0.0,,False
-Databricks,Recommender systems,ML & AI Concepts,0,0.0,5,0.0091,0.0,False
+Databricks,Recommender systems,ML & AI Concepts,0,0.0,5,0.0085,0.0,False
 Databricks,Interpretability,ML & AI Concepts,0,0.0,0,0.0,,False
-Databricks,vLLM,LLM & Inference Tools,0,0.0,1,0.0018,0.0,False
-Databricks,SGLang,LLM & Inference Tools,0,0.0,1,0.0018,0.0,False
+Databricks,vLLM,LLM & Inference Tools,0,0.0,1,0.0017,0.0,False
+Databricks,SGLang,LLM & Inference Tools,0,0.0,1,0.0017,0.0,False
 Databricks,TensorRT,LLM & Inference Tools,0,0.0,0,0.0,,False
 Databricks,Triton,LLM & Inference Tools,0,0.0,0,0.0,,False
 Databricks,NeMo,LLM & Inference Tools,0,0.0,0,0.0,,False
 Databricks,NIM,LLM & Inference Tools,0,0.0,0,0.0,,False
 Databricks,Databricks,Data Engineering & Analytics,0,0.0,0,0.0,,False
-Databricks,dbt,Data Engineering & Analytics,0,0.0,1,0.0018,0.0,False
-Databricks,Looker,Data Engineering & Analytics,0,0.0,2,0.0036,0.0,False
+Databricks,dbt,Data Engineering & Analytics,0,0.0,1,0.0017,0.0,False
+Databricks,Looker,Data Engineering & Analytics,0,0.0,2,0.0034,0.0,False
 Databricks,Power BI,Data Engineering & Analytics,0,0.0,0,0.0,,False
 Databricks,MongoDB,Databases,0,0.0,0,0.0,,False
 Databricks,Redis,Databases,0,0.0,0,0.0,,False
-Databricks,Elasticsearch,Databases,0,0.0,5,0.0091,0.0,False
+Databricks,Cassandra,Databases,0,0.0,7,0.0119,0.0,False
+Databricks,Elasticsearch,Databases,0,0.0,4,0.0068,0.0,False
 Databricks,DynamoDB,Databases,0,0.0,0,0.0,,False
-Databricks,Slurm,DevOps & Infrastructure,0,0.0,1,0.0018,0.0,False
+Databricks,Slurm,DevOps & Infrastructure,0,0.0,1,0.0017,0.0,False
 Databricks,Ansible,DevOps & Infrastructure,0,0.0,0,0.0,,False
-Databricks,CUDA,GPU & HPC,0,0.0,1,0.0018,0.0,False
-Databricks,NCCL,GPU & HPC,0,0.0,1,0.0018,0.0,False
+Databricks,CUDA,GPU & HPC,0,0.0,1,0.0017,0.0,False
+Databricks,NCCL,GPU & HPC,0,0.0,1,0.0017,0.0,False
 Databricks,MPI,GPU & HPC,0,0.0,0,0.0,,False
 Databricks,OpenCL,GPU & HPC,0,0.0,0,0.0,,False
 Databricks,OpenMP,GPU & HPC,0,0.0,0,0.0,,False
 Databricks,RDMA,GPU & HPC,0,0.0,0,0.0,,False
 Databricks,InfiniBand,GPU & HPC,0,0.0,0,0.0,,False
 Databricks,NVLink,GPU & HPC,0,0.0,0,0.0,,False
-Databricks,cuDNN,GPU & HPC,0,0.0,1,0.0018,0.0,False
+Databricks,cuDNN,GPU & HPC,0,0.0,1,0.0017,0.0,False
 Databricks,DGX,GPU & HPC,0,0.0,0,0.0,,False
-Databricks,Compilers,GPU & HPC,0,0.0,2,0.0036,0.0,False
-Databricks,Kernel optimisation,GPU & HPC,0,0.0,2,0.0036,0.0,False
+Databricks,Compilers,GPU & HPC,0,0.0,2,0.0034,0.0,False
+Databricks,Kernel optimisation,GPU & HPC,0,0.0,2,0.0034,0.0,False
 Databricks,ASIC,Hardware & Semiconductor,0,0.0,0,0.0,,False
 Databricks,RTL,Hardware & Semiconductor,0,0.0,0,0.0,,False
 Databricks,Verilog / SystemVerilog,Hardware & Semiconductor,0,0.0,0,0.0,,False
@@ -311,157 +311,157 @@ Databricks,RoCE,Networking,0,0.0,0,0.0,,False
 Databricks,BGP,Networking,0,0.0,0,0.0,,False
 Databricks,OSPF,Networking,0,0.0,0,0.0,,False
 Databricks,VXLAN / EVPN,Networking,0,0.0,0,0.0,,False
-Databricks,Node.js,Web & APIs,0,0.0,10,0.0182,0.0,False
-Databricks,GraphQL,Web & APIs,0,0.0,4,0.0073,0.0,False
-Databricks,gRPC,Web & APIs,0,0.0,1,0.0018,0.0,False
-Databricks,HTML / CSS,Web & APIs,0,0.0,12,0.0219,0.0,False
-NVIDIA,AI agents,ML & AI Concepts,223,0.1996,46,0.0973,2.05,True
-NVIDIA,CI/CD,DevOps & Infrastructure,126,0.1128,32,0.0677,1.67,True
-NVIDIA,Observability,DevOps & Infrastructure,101,0.0904,17,0.0359,2.52,True
-NVIDIA,Distributed systems,DevOps & Infrastructure,89,0.0797,16,0.0338,2.36,True
-NVIDIA,Git,DevOps & Infrastructure,53,0.0474,13,0.0275,1.73,True
-NVIDIA,ETL / ELT,Data Engineering & Analytics,50,0.0448,14,0.0296,1.51,True
-NVIDIA,Go,Programming Languages,49,0.0439,10,0.0211,2.07,True
-NVIDIA,Go-to-market,Business & GTM,46,0.0412,5,0.0106,3.9,True
-NVIDIA,DGX,GPU & HPC,45,0.0403,11,0.0233,1.73,True
-NVIDIA,Distributed training,ML & AI Concepts,44,0.0394,10,0.0211,1.86,True
-NVIDIA,Reinforcement learning,ML & AI Concepts,42,0.0376,6,0.0127,2.96,True
-NVIDIA,Statistics,ML & AI Concepts,40,0.0358,10,0.0211,1.69,True
-NVIDIA,SRE,DevOps & Infrastructure,40,0.0358,3,0.0063,5.65,True
-NVIDIA,vLLM,LLM & Inference Tools,39,0.0349,11,0.0233,1.5,True
-NVIDIA,SQL,Programming Languages,38,0.034,10,0.0211,1.61,True
-NVIDIA,Rust,Programming Languages,34,0.0304,5,0.0106,2.88,True
-NVIDIA,Grafana,DevOps & Infrastructure,33,0.0295,4,0.0085,3.49,True
-NVIDIA,VXLAN / EVPN,Networking,28,0.0251,6,0.0127,1.98,True
-NVIDIA,Prometheus,DevOps & Infrastructure,27,0.0242,4,0.0085,2.86,True
-NVIDIA,SGLang,LLM & Inference Tools,26,0.0233,7,0.0148,1.57,True
-NVIDIA,BGP,Networking,26,0.0233,6,0.0127,1.83,True
-NVIDIA,Terraform,DevOps & Infrastructure,24,0.0215,3,0.0063,3.39,True
-NVIDIA,JAX,ML Frameworks,23,0.0206,4,0.0085,2.43,True
-NVIDIA,MCP,LLM & Inference Tools,21,0.0188,5,0.0106,1.78,True
-NVIDIA,REST APIs,Web & APIs,20,0.0179,4,0.0085,2.12,True
-NVIDIA,Transformers,ML & AI Concepts,16,0.0143,4,0.0085,1.69,True
-NVIDIA,DNS,Networking,14,0.0125,3,0.0063,1.98,True
-NVIDIA,LangChain,LLM & Inference Tools,12,0.0107,3,0.0063,1.69,True
-NVIDIA,Vector databases,LLM & Inference Tools,11,0.0098,1,0.0021,4.66,True
-NVIDIA,GPU,GPU & HPC,599,0.5363,251,0.5307,1.01,False
-NVIDIA,Python,Programming Languages,483,0.4324,194,0.4101,1.05,False
-NVIDIA,C++,Programming Languages,311,0.2784,118,0.2495,1.12,False
-NVIDIA,Linux,DevOps & Infrastructure,309,0.2766,106,0.2241,1.23,False
-NVIDIA,HPC,GPU & HPC,275,0.2462,114,0.241,1.02,False
-NVIDIA,Deep learning,ML & AI Concepts,256,0.2292,130,0.2748,0.83,False
-NVIDIA,LLMs,ML & AI Concepts,182,0.1629,62,0.1311,1.24,False
-NVIDIA,Firmware,Hardware & Semiconductor,174,0.1558,71,0.1501,1.04,False
-NVIDIA,C,Programming Languages,171,0.1531,65,0.1374,1.11,False
-NVIDIA,Inference,ML & AI Concepts,166,0.1486,49,0.1036,1.43,False
-NVIDIA,CUDA,GPU & HPC,166,0.1486,64,0.1353,1.1,False
-NVIDIA,Kubernetes,DevOps & Infrastructure,153,0.137,49,0.1036,1.32,False
-NVIDIA,Ethernet,Networking,126,0.1128,56,0.1184,0.95,False
-NVIDIA,Machine learning,ML & AI Concepts,124,0.111,46,0.0973,1.14,False
-NVIDIA,ASIC,Hardware & Semiconductor,119,0.1065,64,0.1353,0.79,False
-NVIDIA,InfiniBand,GPU & HPC,110,0.0985,62,0.1311,0.75,False
-NVIDIA,SoC,Hardware & Semiconductor,103,0.0922,50,0.1057,0.87,False
-NVIDIA,Bash / Shell,Programming Languages,89,0.0797,28,0.0592,1.35,False
-NVIDIA,PyTorch,ML Frameworks,86,0.077,30,0.0634,1.21,False
-NVIDIA,RTL,Hardware & Semiconductor,86,0.077,58,0.1226,0.63,False
-NVIDIA,Embedded systems,Hardware & Semiconductor,83,0.0743,39,0.0825,0.9,False
-NVIDIA,Perl,Programming Languages,80,0.0716,41,0.0867,0.83,False
-NVIDIA,PCIe,Hardware & Semiconductor,80,0.0716,30,0.0634,1.13,False
-NVIDIA,Generative AI,ML & AI Concepts,73,0.0654,32,0.0677,0.97,False
-NVIDIA,Docker,DevOps & Infrastructure,72,0.0645,30,0.0634,1.02,False
-NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,65,0.0582,41,0.0867,0.67,False
-NVIDIA,Network protocols,Networking,63,0.0564,26,0.055,1.03,False
-NVIDIA,Product management,Business & GTM,63,0.0564,21,0.0444,1.27,False
-NVIDIA,RDMA,GPU & HPC,56,0.0501,20,0.0423,1.19,False
-NVIDIA,DFT,Hardware & Semiconductor,55,0.0492,35,0.074,0.67,False
-NVIDIA,Compilers,GPU & HPC,53,0.0474,26,0.055,0.86,False
-NVIDIA,RAG,ML & AI Concepts,52,0.0466,16,0.0338,1.38,False
-NVIDIA,NVLink,GPU & HPC,52,0.0466,18,0.0381,1.22,False
-NVIDIA,Physical design,Hardware & Semiconductor,52,0.0466,49,0.1036,0.45,False
-NVIDIA,Signal integrity,Hardware & Semiconductor,51,0.0457,20,0.0423,1.08,False
-NVIDIA,TCP/IP,Networking,51,0.0457,23,0.0486,0.94,False
-NVIDIA,Ansible,DevOps & Infrastructure,47,0.0421,15,0.0317,1.33,False
-NVIDIA,UVM,Hardware & Semiconductor,46,0.0412,22,0.0465,0.89,False
-NVIDIA,TensorRT,LLM & Inference Tools,43,0.0385,15,0.0317,1.21,False
-NVIDIA,NeMo,LLM & Inference Tools,43,0.0385,13,0.0275,1.4,False
-NVIDIA,RoCE,Networking,42,0.0376,21,0.0444,0.85,False
-NVIDIA,NCCL,GPU & HPC,41,0.0367,16,0.0338,1.09,False
-NVIDIA,EDA tools,Hardware & Semiconductor,39,0.0349,26,0.055,0.64,False
-NVIDIA,Slurm,DevOps & Infrastructure,38,0.034,17,0.0359,0.95,False
-NVIDIA,VLSI,Hardware & Semiconductor,38,0.034,13,0.0275,1.24,False
-NVIDIA,PCB design,Hardware & Semiconductor,37,0.0331,24,0.0507,0.65,False
-NVIDIA,Fine-tuning,ML & AI Concepts,34,0.0304,13,0.0275,1.11,False
-NVIDIA,Triton,LLM & Inference Tools,32,0.0286,12,0.0254,1.13,False
-NVIDIA,Computer vision,ML & AI Concepts,30,0.0269,15,0.0317,0.85,False
-NVIDIA,Java,Programming Languages,29,0.026,10,0.0211,1.23,False
-NVIDIA,Tcl,Programming Languages,28,0.0251,15,0.0317,0.79,False
-NVIDIA,NIM,LLM & Inference Tools,27,0.0242,14,0.0296,0.82,False
-NVIDIA,Microservices,DevOps & Infrastructure,27,0.0242,15,0.0317,0.76,False
-NVIDIA,Incident response,Security,27,0.0242,9,0.019,1.27,False
-NVIDIA,TensorFlow,ML Frameworks,26,0.0233,16,0.0338,0.69,False
-NVIDIA,AWS,Cloud,26,0.0233,13,0.0275,0.85,False
-NVIDIA,Azure,Cloud,25,0.0224,13,0.0275,0.81,False
-NVIDIA,FPGA,Hardware & Semiconductor,24,0.0215,14,0.0296,0.73,False
-NVIDIA,Kernel optimisation,GPU & HPC,23,0.0206,7,0.0148,1.39,False
-NVIDIA,GCP,Cloud,22,0.0197,11,0.0233,0.85,False
-NVIDIA,MPI,GPU & HPC,21,0.0188,12,0.0254,0.74,False
-NVIDIA,Static timing analysis,Hardware & Semiconductor,18,0.0161,19,0.0402,0.4,False
-NVIDIA,OSPF,Networking,16,0.0143,5,0.0106,1.36,False
-NVIDIA,Hugging Face,ML Frameworks,15,0.0134,5,0.0106,1.27,False
-NVIDIA,GitHub,DevOps & Infrastructure,15,0.0134,6,0.0127,1.06,False
-NVIDIA,MLOps,ML & AI Concepts,13,0.0116,9,0.019,0.61,False
-NVIDIA,Spark,Data Engineering & Analytics,12,0.0107,5,0.0106,1.02,False
-NVIDIA,Excel,Data Engineering & Analytics,12,0.0107,5,0.0106,1.02,False
-NVIDIA,OpenCL,GPU & HPC,11,0.0098,5,0.0106,0.93,False
-NVIDIA,JavaScript,Programming Languages,9,0.0081,6,0.0127,0.64,False
-NVIDIA,C#,Programming Languages,9,0.0081,4,0.0085,0.95,False
-NVIDIA,NLP,ML & AI Concepts,9,0.0081,6,0.0127,0.64,False
-NVIDIA,Evals,ML & AI Concepts,9,0.0081,1,0.0021,3.81,False
-NVIDIA,Cryptography,Security,9,0.0081,6,0.0127,0.64,False
-NVIDIA,React,Web & APIs,9,0.0081,3,0.0063,1.27,False
-NVIDIA,TypeScript,Programming Languages,8,0.0072,1,0.0021,3.39,False
-NVIDIA,Power BI,Data Engineering & Analytics,8,0.0072,6,0.0127,0.56,False
-NVIDIA,MongoDB,Databases,8,0.0072,2,0.0042,1.69,False
-NVIDIA,Elasticsearch,Databases,8,0.0072,2,0.0042,1.69,False
-NVIDIA,Salesforce,Business & GTM,8,0.0072,3,0.0063,1.13,False
-NVIDIA,AI safety / alignment,ML & AI Concepts,7,0.0063,2,0.0042,1.48,False
-NVIDIA,MySQL,Databases,7,0.0063,2,0.0042,1.48,False
-NVIDIA,cuDNN,GPU & HPC,7,0.0063,5,0.0106,0.59,False
-NVIDIA,Databricks,Data Engineering & Analytics,6,0.0054,1,0.0021,2.54,False
-NVIDIA,Kafka,Data Engineering & Analytics,6,0.0054,0,0.0,,False
-NVIDIA,Tableau,Data Engineering & Analytics,6,0.0054,3,0.0063,0.85,False
-NVIDIA,Threat modelling,Security,6,0.0054,3,0.0063,0.85,False
-NVIDIA,MATLAB,Programming Languages,5,0.0045,9,0.019,0.24,False
-NVIDIA,Recommender systems,ML & AI Concepts,5,0.0045,3,0.0063,0.71,False
-NVIDIA,RLHF,ML & AI Concepts,4,0.0036,1,0.0021,1.69,False
-NVIDIA,Redis,Databases,4,0.0036,0,0.0,,False
-NVIDIA,OpenMP,GPU & HPC,4,0.0036,3,0.0063,0.56,False
-NVIDIA,Node.js,Web & APIs,4,0.0036,2,0.0042,0.85,False
-NVIDIA,gRPC,Web & APIs,4,0.0036,3,0.0063,0.56,False
-NVIDIA,R,Programming Languages,3,0.0027,0,0.0,,False
-NVIDIA,Ray,ML Frameworks,3,0.0027,0,0.0,,False
-NVIDIA,Security engineering,Security,3,0.0027,3,0.0063,0.42,False
-NVIDIA,IAM,Security,3,0.0027,2,0.0042,0.64,False
-NVIDIA,OAuth,Security,3,0.0027,0,0.0,,False
-NVIDIA,Enterprise sales,Business & GTM,3,0.0027,1,0.0021,1.27,False
-NVIDIA,Stakeholder management,Business & GTM,3,0.0027,3,0.0063,0.42,False
-NVIDIA,scikit-learn,ML Frameworks,2,0.0018,1,0.0021,0.85,False
-NVIDIA,NumPy,ML Frameworks,2,0.0018,1,0.0021,0.85,False
-NVIDIA,Airflow,Data Engineering & Analytics,2,0.0018,1,0.0021,0.85,False
-NVIDIA,Delta Lake,Data Engineering & Analytics,2,0.0018,0,0.0,,False
-NVIDIA,Data warehousing,Data Engineering & Analytics,2,0.0018,0,0.0,,False
-NVIDIA,PostgreSQL,Databases,2,0.0018,0,0.0,,False
-NVIDIA,Cassandra,Databases,2,0.0018,0,0.0,,False
-NVIDIA,HTML / CSS,Web & APIs,2,0.0018,1,0.0021,0.85,False
-NVIDIA,Ruby,Programming Languages,1,0.0009,0,0.0,,False
-NVIDIA,Julia,Programming Languages,1,0.0009,0,0.0,,False
-NVIDIA,pandas,ML Frameworks,1,0.0009,1,0.0021,0.42,False
-NVIDIA,Snowflake,Data Engineering & Analytics,1,0.0009,0,0.0,,False
-NVIDIA,"Compliance (SOC 2, FedRAMP, ISO)",Security,1,0.0009,1,0.0021,0.42,False
-NVIDIA,Scala,Programming Languages,0,0.0,2,0.0042,0.0,False
+Databricks,Node.js,Web & APIs,0,0.0,10,0.017,0.0,False
+Databricks,GraphQL,Web & APIs,0,0.0,4,0.0068,0.0,False
+Databricks,gRPC,Web & APIs,0,0.0,1,0.0017,0.0,False
+Databricks,HTML / CSS,Web & APIs,0,0.0,12,0.0204,0.0,False
+NVIDIA,AI agents,ML & AI Concepts,205,0.1996,64,0.1137,1.76,True
+NVIDIA,Observability,DevOps & Infrastructure,93,0.0906,25,0.0444,2.04,True
+NVIDIA,Distributed systems,DevOps & Infrastructure,82,0.0798,23,0.0409,1.95,True
+NVIDIA,Git,DevOps & Infrastructure,51,0.0497,15,0.0266,1.86,True
+NVIDIA,ETL / ELT,Data Engineering & Analytics,47,0.0458,17,0.0302,1.52,True
+NVIDIA,Go-to-market,Business & GTM,44,0.0428,7,0.0124,3.45,True
+NVIDIA,DGX,GPU & HPC,42,0.0409,14,0.0249,1.64,True
+NVIDIA,Statistics,ML & AI Concepts,40,0.0389,10,0.0178,2.19,True
+NVIDIA,Reinforcement learning,ML & AI Concepts,38,0.037,10,0.0178,2.08,True
+NVIDIA,SQL,Programming Languages,36,0.0351,12,0.0213,1.64,True
+NVIDIA,SRE,DevOps & Infrastructure,35,0.0341,8,0.0142,2.4,True
+NVIDIA,Rust,Programming Languages,33,0.0321,6,0.0107,3.02,True
+NVIDIA,Grafana,DevOps & Infrastructure,30,0.0292,7,0.0124,2.35,True
+NVIDIA,Prometheus,DevOps & Infrastructure,24,0.0234,7,0.0124,1.88,True
+NVIDIA,MCP,LLM & Inference Tools,21,0.0204,5,0.0089,2.3,True
+NVIDIA,JAX,ML Frameworks,20,0.0195,7,0.0124,1.57,True
+NVIDIA,REST APIs,Web & APIs,19,0.0185,5,0.0089,2.08,True
+NVIDIA,Vector databases,LLM & Inference Tools,11,0.0107,1,0.0018,6.03,True
+NVIDIA,GPU,GPU & HPC,555,0.5404,295,0.524,1.03,False
+NVIDIA,Python,Programming Languages,442,0.4304,235,0.4174,1.03,False
+NVIDIA,Linux,DevOps & Infrastructure,287,0.2795,128,0.2274,1.23,False
+NVIDIA,C++,Programming Languages,285,0.2775,144,0.2558,1.08,False
+NVIDIA,HPC,GPU & HPC,250,0.2434,139,0.2469,0.99,False
+NVIDIA,Deep learning,ML & AI Concepts,234,0.2278,152,0.27,0.84,False
+NVIDIA,Firmware,Hardware & Semiconductor,165,0.1607,80,0.1421,1.13,False
+NVIDIA,LLMs,ML & AI Concepts,160,0.1558,84,0.1492,1.04,False
+NVIDIA,C,Programming Languages,153,0.149,83,0.1474,1.01,False
+NVIDIA,Inference,ML & AI Concepts,149,0.1451,66,0.1172,1.24,False
+NVIDIA,CUDA,GPU & HPC,148,0.1441,82,0.1456,0.99,False
+NVIDIA,Kubernetes,DevOps & Infrastructure,144,0.1402,58,0.103,1.36,False
+NVIDIA,Ethernet,Networking,115,0.112,67,0.119,0.94,False
+NVIDIA,Machine learning,ML & AI Concepts,114,0.111,56,0.0995,1.12,False
+NVIDIA,CI/CD,DevOps & Infrastructure,114,0.111,44,0.0782,1.42,False
+NVIDIA,ASIC,Hardware & Semiconductor,113,0.11,70,0.1243,0.88,False
+NVIDIA,InfiniBand,GPU & HPC,97,0.0944,75,0.1332,0.71,False
+NVIDIA,SoC,Hardware & Semiconductor,97,0.0944,56,0.0995,0.95,False
+NVIDIA,Bash / Shell,Programming Languages,81,0.0789,36,0.0639,1.23,False
+NVIDIA,Embedded systems,Hardware & Semiconductor,80,0.0779,42,0.0746,1.04,False
+NVIDIA,PyTorch,ML Frameworks,76,0.074,40,0.071,1.04,False
+NVIDIA,RTL,Hardware & Semiconductor,76,0.074,68,0.1208,0.61,False
+NVIDIA,Perl,Programming Languages,75,0.073,46,0.0817,0.89,False
+NVIDIA,PCIe,Hardware & Semiconductor,72,0.0701,38,0.0675,1.04,False
+NVIDIA,Docker,DevOps & Infrastructure,66,0.0643,36,0.0639,1.01,False
+NVIDIA,Generative AI,ML & AI Concepts,65,0.0633,40,0.071,0.89,False
+NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,60,0.0584,46,0.0817,0.72,False
+NVIDIA,Product management,Business & GTM,60,0.0584,24,0.0426,1.37,False
+NVIDIA,Network protocols,Networking,55,0.0536,34,0.0604,0.89,False
+NVIDIA,RDMA,GPU & HPC,50,0.0487,26,0.0462,1.05,False
+NVIDIA,DFT,Hardware & Semiconductor,50,0.0487,40,0.071,0.69,False
+NVIDIA,Signal integrity,Hardware & Semiconductor,49,0.0477,22,0.0391,1.22,False
+NVIDIA,NVLink,GPU & HPC,48,0.0467,22,0.0391,1.2,False
+NVIDIA,Compilers,GPU & HPC,47,0.0458,32,0.0568,0.81,False
+NVIDIA,Physical design,Hardware & Semiconductor,46,0.0448,55,0.0977,0.46,False
+NVIDIA,TCP/IP,Networking,46,0.0448,28,0.0497,0.9,False
+NVIDIA,RAG,ML & AI Concepts,45,0.0438,23,0.0409,1.07,False
+NVIDIA,Go,Programming Languages,42,0.0409,17,0.0302,1.35,False
+NVIDIA,Ansible,DevOps & Infrastructure,41,0.0399,21,0.0373,1.07,False
+NVIDIA,UVM,Hardware & Semiconductor,41,0.0399,27,0.048,0.83,False
+NVIDIA,TensorRT,LLM & Inference Tools,39,0.038,19,0.0337,1.13,False
+NVIDIA,NeMo,LLM & Inference Tools,38,0.037,18,0.032,1.16,False
+NVIDIA,VLSI,Hardware & Semiconductor,37,0.036,14,0.0249,1.45,False
+NVIDIA,RoCE,Networking,37,0.036,26,0.0462,0.78,False
+NVIDIA,Slurm,DevOps & Infrastructure,36,0.0351,19,0.0337,1.04,False
+NVIDIA,NCCL,GPU & HPC,35,0.0341,22,0.0391,0.87,False
+NVIDIA,EDA tools,Hardware & Semiconductor,35,0.0341,30,0.0533,0.64,False
+NVIDIA,PCB design,Hardware & Semiconductor,35,0.0341,26,0.0462,0.74,False
+NVIDIA,Distributed training,ML & AI Concepts,34,0.0331,20,0.0355,0.93,False
+NVIDIA,vLLM,LLM & Inference Tools,34,0.0331,16,0.0284,1.16,False
+NVIDIA,Triton,LLM & Inference Tools,32,0.0312,12,0.0213,1.46,False
+NVIDIA,Fine-tuning,ML & AI Concepts,31,0.0302,16,0.0284,1.06,False
+NVIDIA,Computer vision,ML & AI Concepts,28,0.0273,17,0.0302,0.9,False
+NVIDIA,Java,Programming Languages,27,0.0263,12,0.0213,1.23,False
+NVIDIA,AWS,Cloud,26,0.0253,13,0.0231,1.1,False
+NVIDIA,Incident response,Security,26,0.0253,10,0.0178,1.43,False
+NVIDIA,Tcl,Programming Languages,25,0.0243,18,0.032,0.76,False
+NVIDIA,NIM,LLM & Inference Tools,25,0.0243,16,0.0284,0.86,False
+NVIDIA,Azure,Cloud,24,0.0234,14,0.0249,0.94,False
+NVIDIA,Microservices,DevOps & Infrastructure,23,0.0224,19,0.0337,0.66,False
+NVIDIA,FPGA,Hardware & Semiconductor,23,0.0224,15,0.0266,0.84,False
+NVIDIA,VXLAN / EVPN,Networking,23,0.0224,11,0.0195,1.15,False
+NVIDIA,TensorFlow,ML Frameworks,22,0.0214,20,0.0355,0.6,False
+NVIDIA,SGLang,LLM & Inference Tools,22,0.0214,11,0.0195,1.1,False
+NVIDIA,GCP,Cloud,22,0.0214,11,0.0195,1.1,False
+NVIDIA,BGP,Networking,22,0.0214,10,0.0178,1.21,False
+NVIDIA,MPI,GPU & HPC,21,0.0204,12,0.0213,0.96,False
+NVIDIA,Terraform,DevOps & Infrastructure,19,0.0185,8,0.0142,1.3,False
+NVIDIA,Kernel optimisation,GPU & HPC,19,0.0185,11,0.0195,0.95,False
+NVIDIA,GitHub,DevOps & Infrastructure,15,0.0146,6,0.0107,1.37,False
+NVIDIA,Static timing analysis,Hardware & Semiconductor,15,0.0146,22,0.0391,0.37,False
+NVIDIA,Hugging Face,ML Frameworks,13,0.0127,7,0.0124,1.02,False
+NVIDIA,MLOps,ML & AI Concepts,13,0.0127,9,0.016,0.79,False
+NVIDIA,OSPF,Networking,13,0.0127,8,0.0142,0.89,False
+NVIDIA,Spark,Data Engineering & Analytics,12,0.0117,5,0.0089,1.32,False
+NVIDIA,Transformers,ML & AI Concepts,11,0.0107,9,0.016,0.67,False
+NVIDIA,Excel,Data Engineering & Analytics,11,0.0107,6,0.0107,1.01,False
+NVIDIA,DNS,Networking,11,0.0107,6,0.0107,1.01,False
+NVIDIA,LangChain,LLM & Inference Tools,10,0.0097,5,0.0089,1.1,False
+NVIDIA,OpenCL,GPU & HPC,10,0.0097,6,0.0107,0.91,False
+NVIDIA,Evals,ML & AI Concepts,9,0.0088,1,0.0018,4.93,False
+NVIDIA,JavaScript,Programming Languages,8,0.0078,7,0.0124,0.63,False
+NVIDIA,TypeScript,Programming Languages,8,0.0078,1,0.0018,4.39,False
+NVIDIA,Cryptography,Security,8,0.0078,7,0.0124,0.63,False
+NVIDIA,React,Web & APIs,8,0.0078,4,0.0071,1.1,False
+NVIDIA,C#,Programming Languages,7,0.0068,6,0.0107,0.64,False
+NVIDIA,AI safety / alignment,ML & AI Concepts,7,0.0068,2,0.0036,1.92,False
+NVIDIA,Power BI,Data Engineering & Analytics,7,0.0068,7,0.0124,0.55,False
+NVIDIA,MySQL,Databases,7,0.0068,2,0.0036,1.92,False
+NVIDIA,Salesforce,Business & GTM,7,0.0068,4,0.0071,0.96,False
+NVIDIA,Databricks,Data Engineering & Analytics,6,0.0058,1,0.0018,3.29,False
+NVIDIA,Tableau,Data Engineering & Analytics,6,0.0058,3,0.0053,1.1,False
+NVIDIA,MongoDB,Databases,6,0.0058,4,0.0071,0.82,False
+NVIDIA,Elasticsearch,Databases,6,0.0058,4,0.0071,0.82,False
+NVIDIA,cuDNN,GPU & HPC,6,0.0058,6,0.0107,0.55,False
+NVIDIA,NLP,ML & AI Concepts,5,0.0049,10,0.0178,0.27,False
+NVIDIA,Recommender systems,ML & AI Concepts,5,0.0049,3,0.0053,0.91,False
+NVIDIA,Kafka,Data Engineering & Analytics,5,0.0049,1,0.0018,2.74,False
+NVIDIA,MATLAB,Programming Languages,4,0.0039,10,0.0178,0.22,False
+NVIDIA,Redis,Databases,4,0.0039,0,0.0,,False
+NVIDIA,OpenMP,GPU & HPC,4,0.0039,3,0.0053,0.73,False
+NVIDIA,Node.js,Web & APIs,4,0.0039,2,0.0036,1.1,False
+NVIDIA,R,Programming Languages,3,0.0029,0,0.0,,False
+NVIDIA,Ray,ML Frameworks,3,0.0029,0,0.0,,False
+NVIDIA,RLHF,ML & AI Concepts,3,0.0029,2,0.0036,0.82,False
+NVIDIA,OAuth,Security,3,0.0029,0,0.0,,False
+NVIDIA,Threat modelling,Security,3,0.0029,6,0.0107,0.27,False
+NVIDIA,gRPC,Web & APIs,3,0.0029,4,0.0071,0.41,False
+NVIDIA,Enterprise sales,Business & GTM,3,0.0029,1,0.0018,1.64,False
+NVIDIA,Stakeholder management,Business & GTM,3,0.0029,3,0.0053,0.55,False
+NVIDIA,NumPy,ML Frameworks,2,0.0019,1,0.0018,1.1,False
+NVIDIA,Airflow,Data Engineering & Analytics,2,0.0019,1,0.0018,1.1,False
+NVIDIA,Delta Lake,Data Engineering & Analytics,2,0.0019,0,0.0,,False
+NVIDIA,Data warehousing,Data Engineering & Analytics,2,0.0019,0,0.0,,False
+NVIDIA,PostgreSQL,Databases,2,0.0019,0,0.0,,False
+NVIDIA,Cassandra,Databases,2,0.0019,0,0.0,,False
+NVIDIA,IAM,Security,2,0.0019,3,0.0053,0.37,False
+NVIDIA,Ruby,Programming Languages,1,0.001,0,0.0,,False
+NVIDIA,Julia,Programming Languages,1,0.001,0,0.0,,False
+NVIDIA,scikit-learn,ML Frameworks,1,0.001,2,0.0036,0.27,False
+NVIDIA,pandas,ML Frameworks,1,0.001,1,0.0018,0.55,False
+NVIDIA,Snowflake,Data Engineering & Analytics,1,0.001,0,0.0,,False
+NVIDIA,Security engineering,Security,1,0.001,5,0.0089,0.11,False
+NVIDIA,"Compliance (SOC 2, FedRAMP, ISO)",Security,1,0.001,1,0.0018,0.55,False
+NVIDIA,HTML / CSS,Web & APIs,1,0.001,2,0.0036,0.27,False
+NVIDIA,Scala,Programming Languages,0,0.0,2,0.0036,0.0,False
 NVIDIA,Kotlin,Programming Languages,0,0.0,0,0.0,,False
 NVIDIA,Swift,Programming Languages,0,0.0,0,0.0,,False
-NVIDIA,Keras,ML Frameworks,0,0.0,1,0.0021,0.0,False
+NVIDIA,Keras,ML Frameworks,0,0.0,1,0.0018,0.0,False
 NVIDIA,XGBoost,ML Frameworks,0,0.0,0,0.0,,False
 NVIDIA,MLflow,ML Frameworks,0,0.0,0,0.0,,False
 NVIDIA,Interpretability,ML & AI Concepts,0,0.0,0,0.0,,False
@@ -473,141 +473,141 @@ NVIDIA,DynamoDB,Databases,0,0.0,0,0.0,,False
 NVIDIA,OLTP,Databases,0,0.0,0,0.0,,False
 NVIDIA,GraphQL,Web & APIs,0,0.0,0,0.0,,False
 NVIDIA,MEDDPICC / MEDDIC,Business & GTM,0,0.0,0,0.0,,False
-OpenAI,Enterprise sales,Business & GTM,31,0.0444,6,0.0177,2.51,True
-OpenAI,Generative AI,ML & AI Concepts,26,0.0372,6,0.0177,2.1,True
-OpenAI,Stakeholder management,Business & GTM,26,0.0372,8,0.0236,1.58,True
-OpenAI,Data warehousing,Data Engineering & Analytics,12,0.0172,3,0.0088,1.94,True
-OpenAI,IAM,Security,11,0.0158,3,0.0088,1.78,True
-OpenAI,Spark,Data Engineering & Analytics,10,0.0143,3,0.0088,1.62,True
-OpenAI,Go-to-market,Business & GTM,230,0.3295,77,0.2271,1.45,False
-OpenAI,Python,Programming Languages,129,0.1848,117,0.3451,0.54,False
-OpenAI,AI agents,ML & AI Concepts,96,0.1375,58,0.1711,0.8,False
-OpenAI,Observability,DevOps & Infrastructure,69,0.0989,83,0.2448,0.4,False
-OpenAI,JavaScript,Programming Languages,65,0.0931,27,0.0796,1.17,False
-OpenAI,Distributed systems,DevOps & Infrastructure,58,0.0831,85,0.2507,0.33,False
-OpenAI,LLMs,ML & AI Concepts,55,0.0788,49,0.1445,0.55,False
-OpenAI,SQL,Programming Languages,47,0.0673,22,0.0649,1.04,False
-OpenAI,Evals,ML & AI Concepts,40,0.0573,35,0.1032,0.56,False
-OpenAI,Incident response,Security,38,0.0544,33,0.0973,0.56,False
-OpenAI,Product management,Business & GTM,34,0.0487,22,0.0649,0.75,False
-OpenAI,Inference,ML & AI Concepts,32,0.0458,39,0.115,0.4,False
-OpenAI,TypeScript,Programming Languages,28,0.0401,22,0.0649,0.62,False
-OpenAI,Machine learning,ML & AI Concepts,28,0.0401,39,0.115,0.35,False
-OpenAI,ETL / ELT,Data Engineering & Analytics,26,0.0372,19,0.056,0.66,False
-OpenAI,AI safety / alignment,ML & AI Concepts,23,0.033,19,0.056,0.59,False
-OpenAI,Firmware,Hardware & Semiconductor,22,0.0315,21,0.0619,0.51,False
-OpenAI,Statistics,ML & AI Concepts,17,0.0244,9,0.0265,0.92,False
-OpenAI,CI/CD,DevOps & Infrastructure,17,0.0244,22,0.0649,0.38,False
-OpenAI,GPU,GPU & HPC,17,0.0244,36,0.1062,0.23,False
-OpenAI,Rust,Programming Languages,15,0.0215,41,0.1209,0.18,False
-OpenAI,Reinforcement learning,ML & AI Concepts,14,0.0201,17,0.0501,0.4,False
-OpenAI,Kubernetes,DevOps & Infrastructure,14,0.0201,30,0.0885,0.23,False
-OpenAI,Embedded systems,Hardware & Semiconductor,14,0.0201,7,0.0206,0.97,False
-OpenAI,C++,Programming Languages,13,0.0186,38,0.1121,0.17,False
-OpenAI,HPC,GPU & HPC,13,0.0186,11,0.0324,0.57,False
-OpenAI,Security engineering,Security,13,0.0186,11,0.0324,0.57,False
-OpenAI,Go,Programming Languages,12,0.0172,29,0.0855,0.2,False
-OpenAI,AWS,Cloud,11,0.0158,17,0.0501,0.31,False
-OpenAI,Azure,Cloud,10,0.0143,22,0.0649,0.22,False
-OpenAI,Ethernet,Networking,10,0.0143,7,0.0206,0.69,False
-OpenAI,Distributed training,ML & AI Concepts,9,0.0129,16,0.0472,0.27,False
-OpenAI,GCP,Cloud,9,0.0129,6,0.0177,0.73,False
-OpenAI,Linux,DevOps & Infrastructure,9,0.0129,20,0.059,0.22,False
-OpenAI,RTL,Hardware & Semiconductor,8,0.0115,3,0.0088,1.3,False
-OpenAI,React,Web & APIs,8,0.0115,9,0.0265,0.43,False
-OpenAI,Terraform,DevOps & Infrastructure,7,0.01,20,0.059,0.17,False
-OpenAI,SRE,DevOps & Infrastructure,7,0.01,6,0.0177,0.57,False
-OpenAI,MCP,LLM & Inference Tools,6,0.0086,4,0.0118,0.73,False
-OpenAI,Kafka,Data Engineering & Analytics,6,0.0086,5,0.0147,0.58,False
-OpenAI,Physical design,Hardware & Semiconductor,6,0.0086,1,0.0029,2.91,False
-OpenAI,Signal integrity,Hardware & Semiconductor,6,0.0086,2,0.0059,1.46,False
-OpenAI,Threat modelling,Security,6,0.0086,9,0.0265,0.32,False
-OpenAI,Kotlin,Programming Languages,5,0.0072,1,0.0029,2.43,False
-OpenAI,Bash / Shell,Programming Languages,5,0.0072,3,0.0088,0.81,False
-OpenAI,GitHub,DevOps & Infrastructure,5,0.0072,3,0.0088,0.81,False
-OpenAI,ASIC,Hardware & Semiconductor,5,0.0072,4,0.0118,0.61,False
-OpenAI,Verilog / SystemVerilog,Hardware & Semiconductor,5,0.0072,2,0.0059,1.21,False
-OpenAI,EDA tools,Hardware & Semiconductor,5,0.0072,1,0.0029,2.43,False
-OpenAI,PCB design,Hardware & Semiconductor,5,0.0072,5,0.0147,0.49,False
-OpenAI,DNS,Networking,5,0.0072,1,0.0029,2.43,False
-OpenAI,OAuth,Security,5,0.0072,3,0.0088,0.81,False
-OpenAI,"Compliance (SOC 2, FedRAMP, ISO)",Security,5,0.0072,3,0.0088,0.81,False
-OpenAI,Salesforce,Business & GTM,5,0.0072,3,0.0088,0.81,False
-OpenAI,RAG,ML & AI Concepts,4,0.0057,3,0.0088,0.65,False
-OpenAI,Airflow,Data Engineering & Analytics,4,0.0057,2,0.0059,0.97,False
-OpenAI,PostgreSQL,Databases,4,0.0057,10,0.0295,0.19,False
-OpenAI,SoC,Hardware & Semiconductor,4,0.0057,5,0.0147,0.39,False
-OpenAI,TCP/IP,Networking,4,0.0057,1,0.0029,1.94,False
-OpenAI,Java,Programming Languages,3,0.0043,8,0.0236,0.18,False
-OpenAI,C,Programming Languages,3,0.0043,9,0.0265,0.16,False
-OpenAI,Scala,Programming Languages,3,0.0043,1,0.0029,1.46,False
-OpenAI,R,Programming Languages,3,0.0043,1,0.0029,1.46,False
-OpenAI,Deep learning,ML & AI Concepts,3,0.0043,10,0.0295,0.15,False
-OpenAI,Fine-tuning,ML & AI Concepts,3,0.0043,9,0.0265,0.16,False
-OpenAI,Databricks,Data Engineering & Analytics,3,0.0043,0,0.0,,False
-OpenAI,Excel,Data Engineering & Analytics,3,0.0043,0,0.0,,False
-OpenAI,MySQL,Databases,3,0.0043,6,0.0177,0.24,False
-OpenAI,Docker,DevOps & Infrastructure,3,0.0043,3,0.0088,0.49,False
-OpenAI,Git,DevOps & Infrastructure,3,0.0043,5,0.0147,0.29,False
-OpenAI,PCIe,Hardware & Semiconductor,3,0.0043,8,0.0236,0.18,False
-OpenAI,Cryptography,Security,3,0.0043,1,0.0029,1.46,False
-OpenAI,REST APIs,Web & APIs,3,0.0043,1,0.0029,1.46,False
-OpenAI,MATLAB,Programming Languages,2,0.0029,0,0.0,,False
-OpenAI,PyTorch,ML Frameworks,2,0.0029,9,0.0265,0.11,False
-OpenAI,TensorFlow,ML Frameworks,2,0.0029,4,0.0118,0.24,False
-OpenAI,RLHF,ML & AI Concepts,2,0.0029,5,0.0147,0.19,False
-OpenAI,Recommender systems,ML & AI Concepts,2,0.0029,2,0.0059,0.49,False
-OpenAI,Interpretability,ML & AI Concepts,2,0.0029,3,0.0088,0.32,False
-OpenAI,dbt,Data Engineering & Analytics,2,0.0029,0,0.0,,False
-OpenAI,Compilers,GPU & HPC,2,0.0029,8,0.0236,0.12,False
-OpenAI,DFT,Hardware & Semiconductor,2,0.0029,2,0.0059,0.49,False
-OpenAI,BGP,Networking,2,0.0029,3,0.0088,0.32,False
-OpenAI,Swift,Programming Languages,1,0.0014,1,0.0029,0.49,False
+OpenAI,Enterprise sales,Business & GTM,32,0.0446,6,0.0163,2.73,True
+OpenAI,Stakeholder management,Business & GTM,28,0.039,8,0.0218,1.79,True
+OpenAI,Generative AI,ML & AI Concepts,25,0.0348,8,0.0218,1.6,True
+OpenAI,Data warehousing,Data Engineering & Analytics,12,0.0167,3,0.0082,2.04,True
+OpenAI,Spark,Data Engineering & Analytics,11,0.0153,3,0.0082,1.87,True
+OpenAI,IAM,Security,11,0.0153,3,0.0082,1.87,True
+OpenAI,Go-to-market,Business & GTM,234,0.3259,91,0.248,1.31,False
+OpenAI,Python,Programming Languages,122,0.1699,129,0.3515,0.48,False
+OpenAI,AI agents,ML & AI Concepts,98,0.1365,63,0.1717,0.8,False
+OpenAI,Observability,DevOps & Infrastructure,72,0.1003,85,0.2316,0.43,False
+OpenAI,JavaScript,Programming Languages,62,0.0864,34,0.0926,0.93,False
+OpenAI,Distributed systems,DevOps & Infrastructure,57,0.0794,90,0.2452,0.32,False
+OpenAI,LLMs,ML & AI Concepts,54,0.0752,53,0.1444,0.52,False
+OpenAI,SQL,Programming Languages,44,0.0613,25,0.0681,0.9,False
+OpenAI,Evals,ML & AI Concepts,40,0.0557,38,0.1035,0.54,False
+OpenAI,Product management,Business & GTM,38,0.0529,23,0.0627,0.84,False
+OpenAI,Incident response,Security,35,0.0487,37,0.1008,0.48,False
+OpenAI,Inference,ML & AI Concepts,32,0.0446,40,0.109,0.41,False
+OpenAI,TypeScript,Programming Languages,30,0.0418,22,0.0599,0.7,False
+OpenAI,ETL / ELT,Data Engineering & Analytics,27,0.0376,19,0.0518,0.73,False
+OpenAI,Machine learning,ML & AI Concepts,25,0.0348,43,0.1172,0.3,False
+OpenAI,AI safety / alignment,ML & AI Concepts,22,0.0306,20,0.0545,0.56,False
+OpenAI,Firmware,Hardware & Semiconductor,21,0.0292,22,0.0599,0.49,False
+OpenAI,CI/CD,DevOps & Infrastructure,18,0.0251,22,0.0599,0.42,False
+OpenAI,GPU,GPU & HPC,17,0.0237,36,0.0981,0.24,False
+OpenAI,Rust,Programming Languages,15,0.0209,41,0.1117,0.19,False
+OpenAI,Statistics,ML & AI Concepts,15,0.0209,11,0.03,0.7,False
+OpenAI,Reinforcement learning,ML & AI Concepts,14,0.0195,17,0.0463,0.42,False
+OpenAI,Kubernetes,DevOps & Infrastructure,14,0.0195,30,0.0817,0.24,False
+OpenAI,Embedded systems,Hardware & Semiconductor,14,0.0195,7,0.0191,1.02,False
+OpenAI,HPC,GPU & HPC,13,0.0181,11,0.03,0.6,False
+OpenAI,C++,Programming Languages,12,0.0167,39,0.1063,0.16,False
+OpenAI,Security engineering,Security,12,0.0167,12,0.0327,0.51,False
+OpenAI,Go,Programming Languages,11,0.0153,30,0.0817,0.19,False
+OpenAI,AWS,Cloud,11,0.0153,17,0.0463,0.33,False
+OpenAI,Azure,Cloud,10,0.0139,22,0.0599,0.23,False
+OpenAI,Distributed training,ML & AI Concepts,9,0.0125,16,0.0436,0.29,False
+OpenAI,GCP,Cloud,9,0.0125,6,0.0163,0.77,False
+OpenAI,Linux,DevOps & Infrastructure,9,0.0125,20,0.0545,0.23,False
+OpenAI,Ethernet,Networking,9,0.0125,8,0.0218,0.58,False
+OpenAI,RTL,Hardware & Semiconductor,8,0.0111,3,0.0082,1.36,False
+OpenAI,MCP,LLM & Inference Tools,7,0.0097,4,0.0109,0.89,False
+OpenAI,Terraform,DevOps & Infrastructure,7,0.0097,20,0.0545,0.18,False
+OpenAI,React,Web & APIs,7,0.0097,10,0.0272,0.36,False
+OpenAI,Kafka,Data Engineering & Analytics,6,0.0084,5,0.0136,0.61,False
+OpenAI,SRE,DevOps & Infrastructure,6,0.0084,7,0.0191,0.44,False
+OpenAI,Physical design,Hardware & Semiconductor,6,0.0084,1,0.0027,3.07,False
+OpenAI,Threat modelling,Security,6,0.0084,9,0.0245,0.34,False
+OpenAI,Kotlin,Programming Languages,5,0.007,1,0.0027,2.56,False
+OpenAI,GitHub,DevOps & Infrastructure,5,0.007,3,0.0082,0.85,False
+OpenAI,ASIC,Hardware & Semiconductor,5,0.007,4,0.0109,0.64,False
+OpenAI,Verilog / SystemVerilog,Hardware & Semiconductor,5,0.007,2,0.0054,1.28,False
+OpenAI,EDA tools,Hardware & Semiconductor,5,0.007,1,0.0027,2.56,False
+OpenAI,PCB design,Hardware & Semiconductor,5,0.007,5,0.0136,0.51,False
+OpenAI,Signal integrity,Hardware & Semiconductor,5,0.007,3,0.0082,0.85,False
+OpenAI,DNS,Networking,5,0.007,1,0.0027,2.56,False
+OpenAI,OAuth,Security,5,0.007,3,0.0082,0.85,False
+OpenAI,Salesforce,Business & GTM,5,0.007,3,0.0082,0.85,False
+OpenAI,Airflow,Data Engineering & Analytics,4,0.0056,2,0.0054,1.02,False
+OpenAI,SoC,Hardware & Semiconductor,4,0.0056,5,0.0136,0.41,False
+OpenAI,TCP/IP,Networking,4,0.0056,1,0.0027,2.04,False
+OpenAI,Java,Programming Languages,3,0.0042,8,0.0218,0.19,False
+OpenAI,Scala,Programming Languages,3,0.0042,1,0.0027,1.53,False
+OpenAI,Bash / Shell,Programming Languages,3,0.0042,5,0.0136,0.31,False
+OpenAI,Deep learning,ML & AI Concepts,3,0.0042,10,0.0272,0.15,False
+OpenAI,Fine-tuning,ML & AI Concepts,3,0.0042,9,0.0245,0.17,False
+OpenAI,Databricks,Data Engineering & Analytics,3,0.0042,0,0.0,,False
+OpenAI,Excel,Data Engineering & Analytics,3,0.0042,0,0.0,,False
+OpenAI,PostgreSQL,Databases,3,0.0042,11,0.03,0.14,False
+OpenAI,Docker,DevOps & Infrastructure,3,0.0042,3,0.0082,0.51,False
+OpenAI,Git,DevOps & Infrastructure,3,0.0042,5,0.0136,0.31,False
+OpenAI,PCIe,Hardware & Semiconductor,3,0.0042,8,0.0218,0.19,False
+OpenAI,Cryptography,Security,3,0.0042,1,0.0027,1.53,False
+OpenAI,"Compliance (SOC 2, FedRAMP, ISO)",Security,3,0.0042,5,0.0136,0.31,False
+OpenAI,REST APIs,Web & APIs,3,0.0042,1,0.0027,1.53,False
+OpenAI,C,Programming Languages,2,0.0028,10,0.0272,0.1,False
+OpenAI,MATLAB,Programming Languages,2,0.0028,0,0.0,,False
+OpenAI,PyTorch,ML Frameworks,2,0.0028,9,0.0245,0.11,False
+OpenAI,TensorFlow,ML Frameworks,2,0.0028,4,0.0109,0.26,False
+OpenAI,RLHF,ML & AI Concepts,2,0.0028,5,0.0136,0.2,False
+OpenAI,Recommender systems,ML & AI Concepts,2,0.0028,2,0.0054,0.51,False
+OpenAI,Interpretability,ML & AI Concepts,2,0.0028,3,0.0082,0.34,False
+OpenAI,dbt,Data Engineering & Analytics,2,0.0028,0,0.0,,False
+OpenAI,MySQL,Databases,2,0.0028,7,0.0191,0.15,False
+OpenAI,Compilers,GPU & HPC,2,0.0028,8,0.0218,0.13,False
+OpenAI,DFT,Hardware & Semiconductor,2,0.0028,2,0.0054,0.51,False
+OpenAI,BGP,Networking,2,0.0028,3,0.0082,0.34,False
+OpenAI,Swift,Programming Languages,1,0.0014,1,0.0027,0.51,False
+OpenAI,R,Programming Languages,1,0.0014,3,0.0082,0.17,False
 OpenAI,Tcl,Programming Languages,1,0.0014,0,0.0,,False
 OpenAI,scikit-learn,ML Frameworks,1,0.0014,0,0.0,,False
+OpenAI,RAG,ML & AI Concepts,1,0.0014,3,0.0082,0.17,False
 OpenAI,Snowflake,Data Engineering & Analytics,1,0.0014,0,0.0,,False
 OpenAI,BigQuery,Data Engineering & Analytics,1,0.0014,0,0.0,,False
-OpenAI,Hadoop,Data Engineering & Analytics,1,0.0014,1,0.0029,0.49,False
+OpenAI,Hadoop,Data Engineering & Analytics,1,0.0014,1,0.0027,0.51,False
 OpenAI,Tableau,Data Engineering & Analytics,1,0.0014,0,0.0,,False
-OpenAI,Redis,Databases,1,0.0014,2,0.0059,0.24,False
+OpenAI,Redis,Databases,1,0.0014,2,0.0054,0.26,False
 OpenAI,Elasticsearch,Databases,1,0.0014,0,0.0,,False
-OpenAI,Prometheus,DevOps & Infrastructure,1,0.0014,4,0.0118,0.12,False
-OpenAI,Grafana,DevOps & Infrastructure,1,0.0014,5,0.0147,0.1,False
+OpenAI,Prometheus,DevOps & Infrastructure,1,0.0014,4,0.0109,0.13,False
+OpenAI,Grafana,DevOps & Infrastructure,1,0.0014,5,0.0136,0.1,False
 OpenAI,Slurm,DevOps & Infrastructure,1,0.0014,0,0.0,,False
-OpenAI,Ansible,DevOps & Infrastructure,1,0.0014,3,0.0088,0.16,False
-OpenAI,Microservices,DevOps & Infrastructure,1,0.0014,1,0.0029,0.49,False
-OpenAI,RDMA,GPU & HPC,1,0.0014,6,0.0177,0.08,False
+OpenAI,Ansible,DevOps & Infrastructure,1,0.0014,3,0.0082,0.17,False
+OpenAI,Microservices,DevOps & Infrastructure,1,0.0014,1,0.0027,0.51,False
+OpenAI,RDMA,GPU & HPC,1,0.0014,6,0.0163,0.09,False
 OpenAI,DGX,GPU & HPC,1,0.0014,0,0.0,,False
-OpenAI,Kernel optimisation,GPU & HPC,1,0.0014,4,0.0118,0.12,False
-OpenAI,RoCE,Networking,1,0.0014,5,0.0147,0.1,False
-OpenAI,OSPF,Networking,1,0.0014,2,0.0059,0.24,False
-OpenAI,Node.js,Web & APIs,1,0.0014,3,0.0088,0.16,False
-OpenAI,gRPC,Web & APIs,1,0.0014,1,0.0029,0.49,False
+OpenAI,Kernel optimisation,GPU & HPC,1,0.0014,4,0.0109,0.13,False
+OpenAI,RoCE,Networking,1,0.0014,5,0.0136,0.1,False
+OpenAI,OSPF,Networking,1,0.0014,2,0.0054,0.26,False
+OpenAI,Node.js,Web & APIs,1,0.0014,3,0.0082,0.17,False
+OpenAI,gRPC,Web & APIs,1,0.0014,1,0.0027,0.51,False
 OpenAI,HTML / CSS,Web & APIs,1,0.0014,0,0.0,,False
 OpenAI,C#,Programming Languages,0,0.0,0,0.0,,False
 OpenAI,Perl,Programming Languages,0,0.0,0,0.0,,False
 OpenAI,Ruby,Programming Languages,0,0.0,0,0.0,,False
 OpenAI,Julia,Programming Languages,0,0.0,0,0.0,,False
-OpenAI,JAX,ML Frameworks,0,0.0,2,0.0059,0.0,False
+OpenAI,JAX,ML Frameworks,0,0.0,2,0.0054,0.0,False
 OpenAI,Keras,ML Frameworks,0,0.0,0,0.0,,False
 OpenAI,XGBoost,ML Frameworks,0,0.0,0,0.0,,False
 OpenAI,Hugging Face,ML Frameworks,0,0.0,0,0.0,,False
 OpenAI,Ray,ML Frameworks,0,0.0,0,0.0,,False
 OpenAI,MLflow,ML Frameworks,0,0.0,0,0.0,,False
-OpenAI,pandas,ML Frameworks,0,0.0,2,0.0059,0.0,False
+OpenAI,pandas,ML Frameworks,0,0.0,2,0.0054,0.0,False
 OpenAI,NumPy,ML Frameworks,0,0.0,0,0.0,,False
 OpenAI,NLP,ML & AI Concepts,0,0.0,0,0.0,,False
-OpenAI,Computer vision,ML & AI Concepts,0,0.0,3,0.0088,0.0,False
-OpenAI,Transformers,ML & AI Concepts,0,0.0,3,0.0088,0.0,False
+OpenAI,Computer vision,ML & AI Concepts,0,0.0,3,0.0082,0.0,False
+OpenAI,Transformers,ML & AI Concepts,0,0.0,3,0.0082,0.0,False
 OpenAI,MLOps,ML & AI Concepts,0,0.0,0,0.0,,False
 OpenAI,LangChain,LLM & Inference Tools,0,0.0,0,0.0,,False
-OpenAI,vLLM,LLM & Inference Tools,0,0.0,3,0.0088,0.0,False
-OpenAI,SGLang,LLM & Inference Tools,0,0.0,3,0.0088,0.0,False
+OpenAI,vLLM,LLM & Inference Tools,0,0.0,3,0.0082,0.0,False
+OpenAI,SGLang,LLM & Inference Tools,0,0.0,3,0.0082,0.0,False
 OpenAI,TensorRT,LLM & Inference Tools,0,0.0,0,0.0,,False
-OpenAI,Triton,LLM & Inference Tools,0,0.0,2,0.0059,0.0,False
+OpenAI,Triton,LLM & Inference Tools,0,0.0,2,0.0054,0.0,False
 OpenAI,NeMo,LLM & Inference Tools,0,0.0,0,0.0,,False
 OpenAI,NIM,LLM & Inference Tools,0,0.0,0,0.0,,False
-OpenAI,Vector databases,LLM & Inference Tools,0,0.0,2,0.0059,0.0,False
+OpenAI,Vector databases,LLM & Inference Tools,0,0.0,2,0.0054,0.0,False
 OpenAI,Delta Lake,Data Engineering & Analytics,0,0.0,0,0.0,,False
 OpenAI,Looker,Data Engineering & Analytics,0,0.0,0,0.0,,False
 OpenAI,Power BI,Data Engineering & Analytics,0,0.0,0,0.0,,False
@@ -615,19 +615,19 @@ OpenAI,MongoDB,Databases,0,0.0,0,0.0,,False
 OpenAI,Cassandra,Databases,0,0.0,0,0.0,,False
 OpenAI,DynamoDB,Databases,0,0.0,0,0.0,,False
 OpenAI,OLTP,Databases,0,0.0,0,0.0,,False
-OpenAI,CUDA,GPU & HPC,0,0.0,5,0.0147,0.0,False
-OpenAI,NCCL,GPU & HPC,0,0.0,3,0.0088,0.0,False
-OpenAI,MPI,GPU & HPC,0,0.0,1,0.0029,0.0,False
+OpenAI,CUDA,GPU & HPC,0,0.0,5,0.0136,0.0,False
+OpenAI,NCCL,GPU & HPC,0,0.0,3,0.0082,0.0,False
+OpenAI,MPI,GPU & HPC,0,0.0,1,0.0027,0.0,False
 OpenAI,OpenCL,GPU & HPC,0,0.0,0,0.0,,False
 OpenAI,OpenMP,GPU & HPC,0,0.0,0,0.0,,False
-OpenAI,InfiniBand,GPU & HPC,0,0.0,5,0.0147,0.0,False
-OpenAI,NVLink,GPU & HPC,0,0.0,2,0.0059,0.0,False
+OpenAI,InfiniBand,GPU & HPC,0,0.0,5,0.0136,0.0,False
+OpenAI,NVLink,GPU & HPC,0,0.0,2,0.0054,0.0,False
 OpenAI,cuDNN,GPU & HPC,0,0.0,0,0.0,,False
 OpenAI,VLSI,Hardware & Semiconductor,0,0.0,0,0.0,,False
-OpenAI,FPGA,Hardware & Semiconductor,0,0.0,1,0.0029,0.0,False
-OpenAI,UVM,Hardware & Semiconductor,0,0.0,1,0.0029,0.0,False
-OpenAI,Static timing analysis,Hardware & Semiconductor,0,0.0,1,0.0029,0.0,False
-OpenAI,VXLAN / EVPN,Networking,0,0.0,1,0.0029,0.0,False
-OpenAI,Network protocols,Networking,0,0.0,4,0.0118,0.0,False
-OpenAI,GraphQL,Web & APIs,0,0.0,1,0.0029,0.0,False
+OpenAI,FPGA,Hardware & Semiconductor,0,0.0,1,0.0027,0.0,False
+OpenAI,UVM,Hardware & Semiconductor,0,0.0,1,0.0027,0.0,False
+OpenAI,Static timing analysis,Hardware & Semiconductor,0,0.0,1,0.0027,0.0,False
+OpenAI,VXLAN / EVPN,Networking,0,0.0,1,0.0027,0.0,False
+OpenAI,Network protocols,Networking,0,0.0,4,0.0109,0.0,False
+OpenAI,GraphQL,Web & APIs,0,0.0,1,0.0027,0.0,False
 OpenAI,MEDDPICC / MEDDIC,Business & GTM,0,0.0,0,0.0,,False

@@ -6,3 +6,6 @@ matplotlib>=3.8
 jupyter
 statsmodels>=0.14
 prophet>=1.1  # optional: forecast.py skips Prophet if it is not installed
+sentence-transformers>=6.0   # Task 8 embeddings (installs torch)
+networkx>=3.0               # Task 8 notebook network graphs
+umap-learn>=0.6             # Task 8 2D map of postings

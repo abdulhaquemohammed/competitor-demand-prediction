@@ -1,0 +1,7 @@
+company_a,company_b,combined,rank_combined,skills,rank_skills,role_categories,rank_role_categories,tech_stack,rank_tech_stack,trends,rank_trends,tfidf,rank_tfidf,embedding,rank_embedding
+Anthropic,Databricks,0.5869,2,0.6022,2,0.7316,4,0.7387,2,-0.1523,5,0.6532,2,0.948,2
+Anthropic,NVIDIA,0.5259,5,0.5093,5,0.6786,5,0.5481,5,-0.05,4,0.5995,5,0.8699,6
+Databricks,NVIDIA,0.4622,6,0.3306,6,0.5381,6,0.2975,6,0.2141,2,0.5209,6,0.8721,5
+OpenAI,Anthropic,0.8084,1,0.8456,1,0.9409,1,0.8617,1,0.4058,1,0.8135,1,0.9825,1
+OpenAI,Databricks,0.5551,4,0.553,3,0.8048,3,0.5774,3,-0.1751,6,0.6252,3,0.9452,3
+OpenAI,NVIDIA,0.5768,3,0.5279,4,0.831,2,0.5739,4,0.0364,3,0.6079,4,0.8835,4

@@ -1,5 +1,5 @@
 company_name,postings,boilerplate_sentences_found,median_chars_before,median_chars_after,median_tokens,non_english,empty_after_cleaning,in_duplicate_groups,pct_text_removed
-Anthropic,796,35,8495.0,4128.5,363.5,14,0,39,51.4
-Databricks,1042,24,5355.5,3214.0,287.0,2,0,161,40.0
+Anthropic,810,35,8482.0,4122.5,362.0,14,0,41,51.4
+Databricks,1077,24,5364.0,3227.0,288.0,3,0,163,39.8
 NVIDIA,3005,20,3769.0,2854.0,254.0,0,0,200,24.3
-OpenAI,1037,12,6575.0,4004.0,350.0,0,0,71,39.1
+OpenAI,1085,12,6552.0,3992.0,349.0,0,0,80,39.1

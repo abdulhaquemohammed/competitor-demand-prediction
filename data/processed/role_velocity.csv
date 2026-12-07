@@ -1,52 +1,52 @@
 company_name,role_category,new_roles_per_week_last8,new_roles_per_week_prev8,growth_pct,growth_pct_adjusted,roles_in_window,hiring_velocity_bucket
-Anthropic,Corporate,3.62,3.25,11.5,-42.2,55,low
-Anthropic,Data,0.62,0.38,66.7,-6.5,8,insufficient data
-Anthropic,Hardware Engineering,0.12,0.62,-80.0,-90.9,6,insufficient data
-Anthropic,ML / AI Engineering,0.62,0.75,-16.7,-46.2,11,low
-Anthropic,Marketing & Comms,2.5,0.75,233.3,74.9,26,high
-Anthropic,Other,4.25,3.25,30.8,-33.9,60,low
-Anthropic,Product & Design,1.12,1.38,-18.2,-54.5,20,low
-Anthropic,Program & Operations,2.38,1.88,26.7,-36.1,34,low
-Anthropic,Research,3.12,1.38,127.3,8.1,36,medium
-Anthropic,Sales & Partnerships,10.12,7.5,35.0,-34.0,141,low
-Anthropic,Security,2.5,1.25,100.0,19.7,30,medium
-Anthropic,Software Engineering,6.12,4.5,36.1,-30.0,85,low
-Anthropic,Solutions & Field,5.25,2.75,90.9,4.7,64,medium
-Databricks,Corporate,1.5,1.25,20.0,-27.8,22,low
-Databricks,Data,0.25,0.38,-33.3,-57.9,5,insufficient data
-Databricks,ML / AI Engineering,0.12,0.25,-50.0,-77.3,3,insufficient data
-Databricks,Marketing & Comms,0.88,0.38,133.3,28.6,10,medium
-Databricks,Other,1.88,1.38,36.4,-13.0,26,medium
-Databricks,Product & Design,0.88,0.25,250.0,129.2,9,insufficient data
-Databricks,Program & Operations,0.38,0.25,50.0,3.6,5,insufficient data
+Anthropic,Corporate,3.25,3.5,-7.1,-47.9,54,low
+Anthropic,Data,0.62,0.38,66.7,0.8,8,insufficient data
+Anthropic,Hardware Engineering,0.12,0.25,-50.0,-73.2,3,insufficient data
+Anthropic,ML / AI Engineering,0.38,1.12,-66.7,-81.0,12,low
+Anthropic,Marketing & Comms,2.25,1.0,125.0,29.1,26,medium
+Anthropic,Other,4.12,3.5,17.9,-34.4,61,low
+Anthropic,Product & Design,1.12,1.38,-18.2,-50.4,20,low
+Anthropic,Program & Operations,2.5,2.12,17.6,-34.6,37,low
+Anthropic,Research,2.75,1.75,57.1,-15.9,36,medium
+Anthropic,Sales & Partnerships,9.25,8.38,10.4,-41.3,141,low
+Anthropic,Security,2.12,1.75,21.4,-22.0,31,medium
+Anthropic,Software Engineering,5.62,4.88,15.4,-36.4,84,low
+Anthropic,Solutions & Field,4.75,3.38,40.7,-19.1,65,medium
+Databricks,Corporate,1.5,1.25,20.0,-21.5,22,medium
+Databricks,Data,0.25,0.25,0.0,-24.7,4,insufficient data
+Databricks,ML / AI Engineering,0.25,0.12,100.0,-3.3,3,insufficient data
+Databricks,Marketing & Comms,0.88,0.25,250.0,127.8,9,insufficient data
+Databricks,Other,1.62,1.75,-7.1,-38.6,27,low
+Databricks,Product & Design,0.62,0.38,66.7,49.1,8,insufficient data
+Databricks,Program & Operations,0.38,0.25,50.0,7.4,5,insufficient data
 Databricks,Research,0.12,0.0,,,1,insufficient data
-Databricks,Sales & Partnerships,14.5,4.75,205.3,89.1,154,high
-Databricks,Security,0.88,0.5,75.0,26.1,11,medium
-Databricks,Software Engineering,3.5,2.5,40.0,-13.6,48,medium
-Databricks,Solutions & Field,18.75,12.25,53.1,-8.9,248,medium
+Databricks,Sales & Partnerships,14.5,4.75,205.3,106.3,154,high
+Databricks,Security,0.62,0.62,0.0,-14.7,10,medium
+Databricks,Software Engineering,3.0,3.0,0.0,-33.7,48,low
+Databricks,Solutions & Field,19.0,12.88,47.6,-5.1,255,medium
 NVIDIA,Corporate,1.25,0.0,,,10,insufficient data
-NVIDIA,Data,1.38,0.25,450.0,221.0,13,high
-NVIDIA,Hardware Engineering,22.88,10.62,115.3,43.2,268,medium
-NVIDIA,ML / AI Engineering,7.88,3.75,110.0,38.0,93,medium
-NVIDIA,Marketing & Comms,0.62,0.25,150.0,68.2,7,insufficient data
-NVIDIA,Other,7.5,3.0,150.0,71.2,84,high
-NVIDIA,Product & Design,1.88,0.38,400.0,205.1,18,high
-NVIDIA,Program & Operations,2.88,0.88,228.6,126.3,30,high
-NVIDIA,Research,3.88,0.88,342.9,175.2,38,high
-NVIDIA,Sales & Partnerships,3.25,1.38,136.4,55.0,37,high
-NVIDIA,Security,1.12,1.0,12.5,-27.1,17,low
-NVIDIA,Software Engineering,44.75,20.75,115.7,44.0,524,medium
-NVIDIA,Solutions & Field,8.0,5.75,39.1,-3.4,110,medium
-OpenAI,Corporate,3.88,1.25,210.0,94.1,41,high
-OpenAI,Data,1.12,0.38,200.0,56.3,12,high
-OpenAI,Hardware Engineering,1.75,1.75,0.0,-47.1,28,low
-OpenAI,ML / AI Engineering,1.5,1.12,33.3,-28.0,21,low
-OpenAI,Marketing & Comms,4.5,1.12,300.0,142.7,45,high
-OpenAI,Other,8.38,1.75,378.6,157.6,81,high
-OpenAI,Product & Design,3.25,0.88,271.4,96.3,33,high
-OpenAI,Program & Operations,5.25,2.62,100.0,5.3,63,medium
-OpenAI,Research,4.25,2.88,47.8,-28.7,57,low
-OpenAI,Sales & Partnerships,10.12,4.88,107.7,6.1,120,medium
-OpenAI,Security,1.38,0.5,175.0,59.4,15,high
-OpenAI,Software Engineering,10.5,8.88,18.3,-30.4,155,low
-OpenAI,Solutions & Field,6.62,5.62,17.8,-30.5,98,low
+NVIDIA,Data,1.38,0.25,450.0,215.5,13,high
+NVIDIA,Hardware Engineering,22.88,10.62,115.3,41.9,268,medium
+NVIDIA,ML / AI Engineering,7.88,3.75,110.0,37.1,93,medium
+NVIDIA,Marketing & Comms,0.62,0.25,150.0,68.8,7,insufficient data
+NVIDIA,Other,7.5,3.0,150.0,71.4,84,high
+NVIDIA,Product & Design,1.88,0.38,400.0,207.2,18,high
+NVIDIA,Program & Operations,2.88,0.88,228.6,127.0,30,high
+NVIDIA,Research,3.88,0.88,342.9,173.1,38,high
+NVIDIA,Sales & Partnerships,3.25,1.38,136.4,54.8,37,high
+NVIDIA,Security,1.12,1.0,12.5,-27.4,17,low
+NVIDIA,Software Engineering,44.75,20.75,115.7,43.3,524,high
+NVIDIA,Solutions & Field,8.0,5.75,39.1,-3.7,110,medium
+OpenAI,Corporate,4.25,1.38,209.1,113.0,45,high
+OpenAI,Data,1.0,0.5,100.0,22.8,12,medium
+OpenAI,Hardware Engineering,2.12,1.62,30.8,-23.3,30,low
+OpenAI,ML / AI Engineering,1.38,1.12,22.2,-24.5,20,low
+OpenAI,Marketing & Comms,4.12,1.5,175.0,88.4,45,high
+OpenAI,Other,7.62,2.5,205.0,97.7,81,high
+OpenAI,Product & Design,3.38,0.88,285.7,143.2,34,high
+OpenAI,Program & Operations,5.38,2.62,104.8,26.2,64,medium
+OpenAI,Research,4.25,2.0,112.5,27.1,50,medium
+OpenAI,Sales & Partnerships,11.38,4.5,152.8,51.6,127,high
+OpenAI,Security,1.38,0.62,120.0,43.2,16,high
+OpenAI,Software Engineering,9.75,9.75,0.0,-34.3,156,low
+OpenAI,Solutions & Field,6.88,5.88,17.0,-24.0,102,low
