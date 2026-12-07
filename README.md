@@ -21,6 +21,7 @@ Predicts competitor hiring demand, skill trends and market direction from public
 - `src/trends.py` weekly and monthly new-role series (raw, unique, survivorship-adjusted), snapshot flows, velocity and role growth tables
 - `src/compare.py` shared four-company comparison (skills, role mix, velocity, tech stack, strategic gaps)
 - `src/forecast.py` 8-week forecasts of weekly new roles (model comparison by rolling-origin backtest)
+- `src/similarity.py` company similarity on six views (skills, role mix, tech stack, hiring trends, TF-IDF, sentence embeddings) with bootstrap intervals, role-matched similarity and role clusters
 - `scripts/` twice-weekly snapshot schedule (macOS launchd)
 - `notebooks/` analysis
 - `data/raw/`, `data/interim/` raw snapshots and merged table (git-ignored: copyrighted job text, kept local; available to the mentor on request)
@@ -38,7 +39,8 @@ Predicts competitor hiring demand, skill trends and market direction from public
 | 5. Hiring Trend Analysis | Done ([report](docs/TASK5_hiring_trends.md), [notebook](notebooks/05_trends.ipynb)); snapshots and trend tables keep refreshing Mon/Thu |
 | 6. Competitor Comparison | Done ([report](docs/TASK6_competitor_comparison.md), [notebook](notebooks/06_comparison.ipynb)) |
 | 7. Demand Forecasting | Done ([report](docs/TASK7_forecasting.md), [notebook](notebooks/07_forecasting.ipynb)); rerun after new snapshots |
-| 8-10 | Not started |
+| 8. Company Similarity | Done ([report](docs/TASK8_similarity.md), [notebook](notebooks/08_similarity.ipynb)); rerun after `compare.py` |
+| 9-10 | Not started |
 
 ## Run
 ```bash
@@ -51,4 +53,5 @@ python src/extract_skills.py   # skills and feature tables (Task 4)
 python src/trends.py           # hiring trend tables (Task 5)
 python src/compare.py          # competitor comparison tables (Task 6)
 python src/forecast.py         # 8-week forecasts and backtest (Task 7)
+python src/similarity.py       # company similarity (Task 8; run after compare.py; first run downloads a ~90 MB embedding model)
 ```
