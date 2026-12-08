@@ -2,11 +2,11 @@
 
 **Project:** Competitor Demand Prediction Using Job Postings (CadetX)
 **Author:** Abdul-Haque Mohammed (individual track)
-**Date:** 4 November 2026, figures refreshed 8 December 2026: figures are to 30 Nov (NVIDIA to 16 Nov); see section 8
+**Date:** 4 November 2026, figures refreshed 8 December 2026: figures are to 8 Dec (NVIDIA to 16 Nov); see section 8
 
 ## 1. Summary
 
-`src/extract_skills.py` finds skills in every English posting (5,960 of 5,977 at 30 Nov; 5,167 of 5,182 on 4 Nov) using **one shared taxonomy** (`src/skill_taxonomy.py`) of **158 skills in 14 categories**, applied identically to all four companies. It also tags each role's category from its title, and builds the feature tables Tasks 5 to 8 need. Walkthrough with charts: `notebooks/04_skills.ipynb`.
+`src/extract_skills.py` finds skills in every English posting (6,187 of 6,204 at 8 Dec; 5,167 of 5,182 on 4 Nov) using **one shared taxonomy** (`src/skill_taxonomy.py`) of **158 skills in 14 categories**, applied identically to all four companies. It also tags each role's category from its title, and builds the feature tables Tasks 5 to 8 need. Walkthrough with charts: `notebooks/04_skills.ipynb`.
 
 ## 2. Method
 
@@ -82,7 +82,7 @@ Python is the only skill that's common at all four. **AI agents** is the most ev
 - **A dictionary only finds what's in it.** New tools not in the taxonomy are missed. Re-run the term-frequency check (notebook) every few weeks and add new terms.
 - **Mentioned ≠ required.** "Nice to have" and "required" skills count the same.
 - **Own-product bias.** NVIDIA's own products (CUDA, TensorRT, NeMo) naturally appear mostly in NVIDIA postings. Databricks naming "Databricks" is excluded as a self-mention.
-- **Role categories are rule-based.** About 6% of titles stay "Other" (6.3% at 30 Nov) (mostly regional heads and niche corporate roles).
+- **Role categories are rule-based.** About 6% to 7% of titles stay "Other" (6.7% at 8 Dec) (mostly regional heads and niche corporate roles).
 
 ## 7. Update, 20 November 2026
 
@@ -101,20 +101,20 @@ Two things changed: a fresh snapshot (20 Nov) and the NVIDIA posting-date fix (`
 
 **Emerging signals now** (recent vs older): NVIDIA AI agents 9% to 20%, CI/CD 6% to 11%, observability 3% to 9%. Databricks Salesforce 4% to 14%, Snowflake 4% to 14%, enterprise sales 3% to 11%. The earlier NVIDIA signals for inference (11% to 15%) and Kubernetes (10% to 14%) sit just under the 1.5x flag threshold (ratios 1.40 and 1.44).
 
-## 8. Update, 30 November 2026
+## 8. Update, 8 December 2026
 
-The 23, 26 and 30 Nov snapshots added OpenAI, Anthropic and Databricks postings (NVIDIA's last snapshot is still 16 Nov). The method and taxonomy are unchanged.
+Snapshots on 23, 26 and 30 Nov and 8 Dec added OpenAI, Anthropic and Databricks postings (NVIDIA's last snapshot is still 16 Nov: every run since has been rate-limited, see `docs/TASK5_hiring_trends.md`). The method and taxonomy are unchanged.
 
-- **Postings analysed:** 5,960 English postings of 5,977 (was 5,839 of 5,855 on 20 Nov).
-- **Skill shares:** largest moves since 20 Nov are OpenAI Python 24% to 23% and Databricks Python 40% to 41%. All under 3 points. Two orders changed: Databricks' Python moved above Azure, and OpenAI's AI agents (14.8%) moved above observability (14.5%).
+- **Postings analysed:** 6,187 English postings of 6,204 (5,960 of 5,977 on 30 Nov; 5,839 of 5,855 on 20 Nov).
+- **Skill shares:** largest moves since 20 Nov are Anthropic Python 28% to 26% and OpenAI Python 24% to 23%. All under 3 points. Anthropic's go-to-market (27%) now ranks above Python (26%); Databricks' Python moved above Azure.
 
 | Company | Top skills now (share of postings) |
 |---|---|
 | NVIDIA | GPU 58%, Python 43%, C++ 29%, deep learning 26%, HPC 25% |
-| Databricks | AWS 43%, Python 41%, Azure 41%, GCP 38%, Spark 31% |
-| Anthropic | LLMs 36%, Python 28%, go-to-market 26%, machine learning 16%, AI agents 15% |
-| OpenAI | Go-to-market 30%, Python 23%, AI agents 15%, observability 15%, distributed systems 14% |
+| Databricks | AWS 42%, Python 41%, Azure 40%, GCP 38%, Spark 31% |
+| Anthropic | LLMs 35%, go-to-market 27%, Python 26%, machine learning 16%, AI agents 14% |
+| OpenAI | Go-to-market 30%, Python 23%, AI agents 15%, observability 14%, distributed systems 13% |
 
 Six skills reach 5% of postings at all four companies: Python, machine learning, LLMs, AI agents, observability and distributed systems. AI agents is still the most even (13% to 17%).
 
-**Emerging signals now** (recent vs older): NVIDIA AI agents 11% to 20%, observability 4% to 9%. Databricks Snowflake 5% to 14%, Salesforce 5% to 13%, enterprise sales 4% to 10%. OpenAI enterprise sales 2% to 4%; Anthropic Salesforce 3% to 6%. NVIDIA CI/CD (8% to 11%, ratio 1.42) has dropped just under the 1.5x flag threshold, joining inference (ratio 1.24) and Kubernetes (1.36). Flags per company: NVIDIA 18, Databricks 9, OpenAI 6, Anthropic 2.
+**Emerging signals now** (recent vs older; the 90-day window moves with each snapshot, so NVIDIA's flags change even without new NVIDIA data): NVIDIA AI agents 13% to 19% (ratio 1.50, just at the threshold), observability 5% to 9%, distributed systems 4% to 8%. Databricks Salesforce 5% to 15%, Snowflake 6% to 13%, enterprise sales 4% to 10%, generative AI 9% to 13%. OpenAI enterprise sales 2% to 4%; Anthropic Salesforce 4% to 6%. NVIDIA inference (ratio 1.11), Kubernetes (1.40) and CI/CD (1.36) stay under the 1.5x flag. Flags per company: NVIDIA 18, Databricks 9, OpenAI 4, Anthropic 1.

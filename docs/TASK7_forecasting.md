@@ -2,7 +2,7 @@
 
 **Project:** Competitor Demand Prediction Using Job Postings (CadetX)
 **Author:** Abdul-Haque Mohammed (individual track)
-**Date:** 23 November 2026, figures refreshed 8 December 2026: figures are to 30 Nov (NVIDIA to 16 Nov). Rerun `python src/forecast.py` after new snapshots; see section 7
+**Date:** 23 November 2026, figures refreshed 8 December 2026: figures are to 8 Dec (NVIDIA to 16 Nov). Rerun `python src/forecast.py` after new snapshots; see sections 7 and 8
 
 ## 1. Summary
 
@@ -10,12 +10,14 @@
 
 | Company | Chosen model | Relative MAE (vs naive) | Beats naive? | Forecast, new roles per week (step 1 to 8) |
 |---|---|---|---|---|
-| OpenAI | **Naive (last value)** | 1.000 | **no: other models score lower, but none clearly enough** | 52.9 (flat) |
-| Anthropic | Naive (last value) | 1.000 | **no, nothing did** | 10.5 (flat) |
-| Databricks | **Naive (last value)** | 1.000 | **no: other models score lower, but none clearly enough** | 20.5 (flat) |
-| NVIDIA | Damped Holt | 0.860 | yes (10 origins) | 170.5 to 201.1 |
+| OpenAI | **4-week moving average** | 0.923 | yes | 94.0 (flat) |
+| Anthropic | **4-week moving average** | 0.931 | yes, for the first time | 44.4 (flat) |
+| Databricks | Naive (last value) | 1.000 | **no: other models score lower, but none clearly enough** | 33.3 (flat) |
+| NVIDIA | Damped Holt | 0.840 | yes (9 origins) | 182.1 to 215.3 |
 
-**Two model picks changed with the 30 Nov data: OpenAI (from the 4-week moving average) and Databricks (from the 4-week moving average) now get naive.** The rule is unchanged; naive's mean error now falls inside one SE of the best model for both (section 3). Naive repeats the latest complete week, the week of 23 Nov, which is low at all three companies (Task 5, section 8). So the OpenAI, Anthropic and Databricks forecasts are set by one unusual week. That week coincides with US Thanksgiving, and Anthropic's 30 Nov snapshot showed no change from 26 Nov. **Treat these three forecasts as a floor, not a level, until the next snapshots arrive.** All three sit well below the snapshot inflow (cross-check ratios 0.29 to 0.72). NVIDIA, with no new data, is the only rising forecast and is still the least reliable (section 5).
+**Two model picks changed with the 8 Dec data: OpenAI (back from naive to the 4-week moving average) and Anthropic (from naive to the 4-week moving average).** Databricks stays naive and NVIDIA damped Holt. The rule is unchanged (section 3).
+
+**The week of 23 Nov is confirmed low.** With its data now complete it is still low at all three companies (OpenAI 49 unique roles, Anthropic 10, Databricks 21), and the week of 30 Nov rebounds (81, 69 and 32; Task 5, section 9). Anthropic's 30 Nov snapshot turned out to be live, not stale. So the drop is real and limited to one week, which coincides with US Thanksgiving. It no longer sets any forecast on its own: it is one of the four weeks in the OpenAI and Anthropic moving averages, which pulls those forecasts down, and Databricks' naive forecast now repeats the week of 30 Nov. **Read the OpenAI and Anthropic forecasts as slightly low, and Databricks' as resting on a single week** (33.3, against 45.7 roles a week opened in the snapshots). NVIDIA, with no new data, is the only rising forecast and is still the least reliable (section 5).
 
 **Update, 23 November 2026 (review fixes).** The first version chose models with a margin rule (relative MAE below 0.95 to beat naive) that I set after seeing the first results. It is replaced by the standard one-standard-error rule. Two picks changed: Databricks from damped Holt to the 4-week moving average, and NVIDIA from Prophet to damped Holt. OpenAI (moving average) and Anthropic (naive) are unchanged. The model-based intervals are replaced by empirical ones, because the model-based intervals for NVIDIA covered only 38% at the 80% level and 52% at the 95% level (40% and 63% for the Prophet pick it replaced).
 
@@ -34,7 +36,7 @@
 | Sensitivity | Unique-roles target; chosen model refit on August onwards | Checks the survivorship adjustment and the pre-August floors (correction capped at 3x) |
 | Cross-check | Forecast for the next 2 weeks vs snapshot `opened_per_week` | An independent, unbiased signal. NVIDIA flagged provisional (one interval) |
 
-NVIDIA's snapshots lag the others (latest 16 Nov, the rest 30 Nov), so its last complete week is 9 Nov and its forecast starts two weeks earlier (16 Nov). The horizon is 8 steps for everyone.
+NVIDIA's snapshots lag the others (latest 16 Nov, the rest 8 Dec), so its last complete week is 9 Nov and its forecast starts three weeks earlier (16 Nov). The horizon is 8 steps for everyone.
 
 ## 3. Validation
 
@@ -42,14 +44,14 @@ NVIDIA's snapshots lag the others (latest 16 Nov, the rest 30 Nov), so its last 
 
 | Model | OpenAI | Anthropic | Databricks | NVIDIA |
 |---|---|---|---|---|
-| Naive | **1.000** | **1.000** | **1.000** | 1.000 |
-| 4-week moving average | 0.913 | 1.143 | 0.905 | 0.913 |
-| Simple exponential smoothing | 0.882 | 1.002 | 0.956 | 0.946 |
-| Drift | 1.213 | 1.326 | 1.069 | 0.971 |
-| Damped Holt | 0.878 | 1.243 | 0.934 | **0.860** |
-| ARIMA (AIC grid) | 0.977 | 1.986 | 0.948 | 0.897 |
-| Prophet | 0.940 | 2.398 | 0.930 | 0.799 |
-| Origins / forecasts | 12 / 68 | 12 / 68 | 12 / 68 | 10 / 52 |
+| Naive | 1.000 | 1.000 | **1.000** | 1.000 |
+| 4-week moving average | **0.923** | **0.931** | 0.924 | 0.921 |
+| Simple exponential smoothing | 0.919 | 0.992 | 0.905 | 0.952 |
+| Drift | 1.105 | 1.231 | 1.061 | 0.874 |
+| Damped Holt | 0.978 | 1.643 | 1.046 | **0.840** |
+| ARIMA (AIC grid) | 1.263 | 1.465 | 1.132 | 0.807 |
+| Prophet | 1.126 | 2.193 | 1.117 | 0.748 |
+| Origins / forecasts | 12 / 68 | 12 / 68 | 12 / 68 | 9 / 44 |
 
 `rel_mae` is the pooled ratio; the one-SE rule uses the mean of per-origin errors, which weights each origin equally, so its ranking can differ slightly.
 
@@ -57,47 +59,47 @@ NVIDIA's snapshots lag the others (latest 16 Nov, the rest 30 Nov), so its last 
 
 | Company | Best model | Best mean (SE) | Threshold (best + 1 SE) | Chosen (simplest inside) | Chosen mean (SE) | Naive mean (SE) |
 |---|---|---|---|---|---|---|
-| OpenAI | Damped Holt | 22.32 (2.89) | 25.20 | Naive | 25.01 (3.59) | 25.01 (3.59) |
-| Anthropic | Naive | 22.43 (2.75) | 25.18 | Naive | 22.43 (2.75) | 22.43 (2.75) |
-| Databricks | Simple exponential smoothing | 17.47 (1.51) | 18.98 | Naive | 18.01 (1.91) | 18.01 (1.91) |
-| NVIDIA | Prophet | 59.50 (9.67) | 69.16 | Damped Holt | 65.06 (11.18) | 87.34 (14.00) |
+| OpenAI | Simple exponential smoothing | 20.69 (2.60) | 23.29 | 4-week moving average | 21.36 (1.87) | 24.55 (2.71) |
+| Anthropic | 4-week moving average | 23.30 (1.57) | 24.86 | 4-week moving average | 23.30 (1.57) | 27.06 (3.81) |
+| Databricks | Simple exponential smoothing | 18.60 (1.67) | 20.28 | Naive | 19.13 (2.27) | 19.13 (2.27) |
+| NVIDIA | Prophet | 65.43 (11.21) | 76.64 | Damped Holt | 74.62 (13.75) | 100.63 (14.49) |
 
-**Which picks changed** since 23 Nov: OpenAI and Databricks, both from the 4-week moving average to naive. On 23 Nov naive was just outside OpenAI's band (20.87 against 20.67); now it is just inside (25.01 against 25.20). For Databricks naive is now inside too (18.01 against 18.98). Mean errors rose for every company (the backtest now includes the low week of 23 Nov), the bands widened, and the simplest model qualifies. Anthropic and NVIDIA did not change. The picks sit on the edge of the band, so they can switch back with one more week of data.
+**Which picks changed** since 30 Nov: OpenAI went back from naive to the 4-week moving average, because naive (24.55) is now outside its band (23.29). Anthropic moved from naive to the 4-week moving average, which is now its best model, and naive (27.06) is outside the band (24.86): the first time any model has beaten naive for Anthropic. Databricks stays naive (19.13, inside 20.28). NVIDIA stays damped Holt. OpenAI's and Databricks' picks have now changed at two refreshes running, so they sit near the edge of the band.
 
 **Interval coverage** (share of backtest actuals inside the chosen model's intervals; empirical coverage is leave-one-origin-out, each origin tested against intervals built from the other origins' errors):
 
 | Company (chosen model) | 80% model-based | 80% empirical | 95% model-based | 95% empirical |
 |---|---|---|---|---|
-| OpenAI (naive) | 97.1% | 82.4% | 98.5% | 97.1% |
-| Anthropic (naive) | 98.5% | 79.4% | 100% | 94.1% |
-| Databricks (naive) | 91.2% | 80.9% | 100% | 97.1% |
-| NVIDIA (damped Holt) | 36.5% | 80.8% | 51.9% | 98.1% |
+| OpenAI (4-week average) | 55.9% | 79.4% | 89.7% | 95.6% |
+| Anthropic (4-week average) | 89.7% | 79.4% | 100% | 98.5% |
+| Databricks (naive) | 95.6% | 80.9% | 100% | 97.1% |
+| NVIDIA (damped Holt) | 34.1% | 84.1% | 50.0% | 97.7% |
 
-Before the review the coverage of the picks then in use (model-based) was OpenAI 83.8% and 98.5%, Anthropic 100% and 100%, Databricks 82.4% and 98.5% (damped Holt), NVIDIA 40.0% and 63.3% (Prophet). The empirical intervals are close to nominal for all four. The price is width: NVIDIA's backtest errors are large (the week of 2 Nov), so its 95% interval runs from 0 to about 405 to 445 around a forecast of about 170 to 200. The check reuses errors from later origins, so it is leave-one-out, not a pure out-of-time test. Every interval is built from at least 21 errors.
+Before the review the coverage of the picks then in use (model-based) was OpenAI 83.8% and 98.5%, Anthropic 100% and 100%, Databricks 82.4% and 98.5% (damped Holt), NVIDIA 40.0% and 63.3% (Prophet). The empirical intervals are close to nominal for all four. The price is width: NVIDIA's backtest errors are large (the week of 2 Nov), so its 95% interval runs from 0 to about 437 to 476 around a forecast of about 182 to 215. The check reuses errors from later origins, so it is leave-one-out, not a pure out-of-time test. Every interval is built from at least 20 errors.
 
-**Survivorship check.** On the unadjusted `new_roles_unique` series Prophet or ARIMA beats naive for every company (best relative MAE 0.76 to 0.87; for Anthropic the best is the 4-week average, 0.91), against 0.86 to 1.00 for the chosen models on the adjusted target. On the adjusted series a trend model is chosen only for NVIDIA. The unadjusted series carries the survivorship ramp, which trend models extrapolate; this is the reason the target is the adjusted series.
+**Survivorship check.** On the unadjusted `new_roles_unique` series a trend model beats naive for every company (best relative MAE 0.70 to 0.90: Prophet for OpenAI and Databricks, ARIMA for NVIDIA, damped Holt for Anthropic), against 0.84 to 1.00 for the chosen models on the adjusted target. On the adjusted series a trend model is chosen only for NVIDIA. The unadjusted series carries the survivorship ramp, which trend models extrapolate; this is the reason the target is the adjusted series.
 
 **Sensitivity of the forecast** (mean over the 8 weeks, against the base forecast):
 
 | Company | Base | Unique-roles target (same model) | Refit from August (same model) |
 |---|---|---|---|
-| OpenAI | 52.9 | 50.0 (-5.5%) | 52.9 (0.0%) |
-| Anthropic | 10.5 | 10.0 (-4.8%) | 10.5 (0.0%) |
-| Databricks | 20.5 | 20.0 (-2.4%) | 20.5 (0.0%) |
-| NVIDIA | 186.1 | 227.3 (+21.5%) | 275.5 (+47.7%) |
+| OpenAI | 94.0 | 78.8 (-16.2%) | 94.0 (0.0%) |
+| Anthropic | 44.4 | 38.8 (-12.8%) | 44.4 (0.0%) |
+| Databricks | 33.3 | 32.0 (-3.9%) | 33.3 (0.0%) |
+| NVIDIA | 199.0 | 224.2 (+12.1%) | 299.7 (+50.2%) |
 
-Naive uses only the latest week, so refitting from August cannot change it. The unique-roles levels are only a little lower for the first three because the adjustment is small for the newest week. NVIDIA is different: its trend model gives a higher forecast on the unique series (probably extrapolating the survivorship ramp) and on a shorter window, so its trend is not stable.
+The moving average and naive use only the latest weeks, so refitting from August cannot change them. The unique-roles levels are lower for the first three mostly because the adjustment itself raises the series; less so for Databricks, whose naive forecast uses only the newest week, where the adjustment is small. NVIDIA is different: its trend model gives a higher forecast on the unique series (probably extrapolating the survivorship ramp) and on a shorter window, so its trend is not stable.
 
-**Cross-check against snapshot inflow** (forecast for the next 2 weeks vs `opened_per_week`, 4 to 30 Nov; NVIDIA 4 to 16 Nov):
+**Cross-check against snapshot inflow** (forecast for the next 2 weeks vs `opened_per_week`, 4 Nov to 8 Dec; NVIDIA 4 to 16 Nov):
 
 | Company | Forecast, next 2 weeks | Snapshot opened per week | Ratio |
 |---|---|---|---|
-| OpenAI | 52.9 | 73.8 | 0.72 |
-| Anthropic | 10.5 | 36.6 | 0.29 |
-| Databricks | 20.5 | 47.4 | 0.43 |
-| NVIDIA (provisional) | 172.8 | 145.8 | 1.19 |
+| OpenAI | 94.0 | 74.7 | 1.26 |
+| Anthropic | 44.4 | 50.6 | 0.88 |
+| Databricks | 33.3 | 45.7 | 0.73 |
+| NVIDIA (provisional) | 184.6 | 145.8 | 1.27 |
 
-On 23 Nov all four were within 16% of the flows. Now the three naive forecasts fall far below them (Anthropic's is under a third of its inflow), because they repeat the low week of 23 Nov. The flows are the better guide to the current pace. The forecast counts unique roles and the flows count postings, so the ratio is a loose check, not a test.
+All four are within 27% of the flows again (on 30 Nov the three naive forecasts were 0.29 to 0.72). Databricks' forecast is the lowest against its inflow, because its naive forecast repeats one modest week. The forecast counts unique roles and the flows count postings, so the ratio is a loose check, not a test.
 
 **Sanity checks (run and fail loudly on every run of `forecast.py`):** same 8-step horizon for all four; same seven models for all four; no negative forecasts or bounds; lo95 <= lo80 <= forecast <= hi80 <= hi95; exactly one chosen model per company and target; weekly series contiguous; every interval built from at least 20 backtest errors; every model produced a forecast at every origin; and a leakage test that replaces all data after an origin with different values and confirms every model's forecast at that origin is unchanged (all models, all companies).
 
@@ -115,31 +117,31 @@ On 23 Nov all four were within 16% of the flows. Now the three naive forecasts f
 ## 5. Key findings
 
 **OpenAI (main company).**
-- **Chosen model and why:** naive (changed from the 4-week moving average on 23 Nov). Damped Holt has the lowest mean error (22.32), and naive (25.01) is just inside one SE of it, so the one-SE rule picks the simplest model. On pooled relative MAE several models do better than naive (damped Holt 0.878, SES 0.882, moving average 0.913), but the differences are within the noise of 12 origins.
-- **Forecast:** a flat 52.9 new roles a week for 30 Nov to 18 Jan, the value of the week of 23 Nov. The empirical 80% interval is about 15 to 92 and the 95% interval about 0 to 111. This is a level, not a trend, and it is set by one low week.
-- **Agreement:** the forecast is 0.72 times the 73.8 roles a week OpenAI opened in the snapshots. OpenAI is the only company whose open stock grew (+7.2%, Task 5), so the naive forecast likely understates its current pace.
-- **Sensitivity:** unchanged when refitted from August; 5.5% lower on the unique-roles target.
+- **Chosen model and why:** the 4-week moving average (naive on 30 Nov, the moving average on 23 Nov). Simple exponential smoothing has the lowest mean error (20.69); the moving average (21.36) is inside one SE of it and is the simplest model there, because naive (24.55) is now outside. It beats naive by 8% on relative MAE (0.923, MAE 20.0 roles a week).
+- **Forecast:** a flat 94.0 new roles a week for 7 Dec to 25 Jan, the mean of the weeks of 9 to 30 Nov. The empirical 80% interval is about 58 to 130 and the 95% interval about 45 to 143. This is a level, not a trend. The low week of 23 Nov is one of the four weeks averaged, so the level is slightly low.
+- **Agreement:** the forecast is 1.26 times the 74.7 roles a week OpenAI opened in the snapshots. OpenAI is the only company whose open stock grew (+8.3%, Task 5), and the forecast does not contradict that, but it cannot confirm acceleration either.
+- **Sensitivity:** unchanged when refitted from August; 16% lower on the unique-roles target, which is the adjustment itself.
 
-**Anthropic.** Naive is the best model, and nothing beat it (the 4-week average scores 1.143, SES 1.002, ARIMA about 2.0 and Prophet 2.4), so the forecast is the last value, 10.5 a week (it was 40.5 on 23 Nov). The week of 23 Nov holds only 10 unique roles, and Anthropic's 30 Nov snapshot showed no change from 26 Nov, so this forecast rests on the weakest point in the series. The empirical 80% interval is 0 to 42 at step 1 and 0 to 50 by step 8; the 95% interval reaches 0 to 82. Coverage is 79% and 94%, close to nominal. Cross-check ratio 0.29: the forecast is far below the 36.6 roles a week Anthropic opened.
+**Anthropic.** For the first time a model beats naive: the 4-week moving average is both the best by mean error (23.30) and the simplest model inside the band, with naive (27.06) outside (relative MAE 0.931; SES 0.992, damped Holt 1.643, Prophet 2.193). The forecast is a flat 44.4 a week (10.5 on 30 Nov, 40.5 on 23 Nov), the mean of the weeks of 9 to 30 Nov, which include the 10-role week of 23 Nov and the 69-role rebound of 30 Nov. The empirical 80% interval is about 16 to 73 at step 1 and 0 to 91 by step 6; the 95% interval reaches 0 to 113. Coverage is 79% and 98%. Cross-check ratio 0.88.
 
-**Databricks.** Now naive (changed from the 4-week moving average on 23 Nov). Simple exponential smoothing has the lowest mean error (17.47) and naive (18.01) is inside the band, so naive is chosen. The forecast is a flat 20.5 a week, the week of 23 Nov (80% interval about 0 to 46 to 49). It was 54.4 on 23 Nov. Cross-check ratio 0.43, so like the others it sits well below the inflow.
+**Databricks.** Still naive (the 4-week moving average on 23 Nov). Simple exponential smoothing has the lowest mean error (18.60) and naive (19.13) is inside the band, so naive is chosen. The forecast is a flat 33.3 a week, the value of the week of 30 Nov (20.5 on 30 Nov, 54.4 on 23 Nov); the 80% interval is about 6 to 60 at step 1 and 0 to 72 from step 6. Cross-check ratio 0.73: it rests on one week and sits below the inflow, and Databricks' open stock is shrinking (Task 5).
 
 **NVIDIA (provisional).**
-- **Chosen model and why:** damped Holt (relative MAE 0.860), the simplest model inside one SE of Prophet, which has the lowest mean error. The first version chose Prophet.
-- **Forecast:** rising from 170.5 (week of 16 Nov) to 201.1 (4 Jan). NVIDIA has no new data since 16 Nov; the forecast moved because the window now starts on 1 Jun (24 weeks, was 25). The trend leans on the large week of 2 Nov (274 unique roles, flagged as a spike in Task 5), and the snapshot flows do not show growth: NVIDIA's open stock fell 2.4% over its one 12-day interval.
-- **Reliability:** the empirical intervals are close to nominal in the backtest (81% and 98%) but very wide: the 80% interval is about 120 to 221 at step 1 and reaches 0 from step 6, and the 95% interval runs from 0 to about 405 to 445. The forecast itself is unstable: refit from August the damped Holt forecast is 48% higher, and on the unique-roles series 22% higher. The cross-check (1.19) uses provisional flows. Treat the NVIDIA forecast as a wide range, not a number.
+- **Chosen model and why:** damped Holt (relative MAE 0.840), the simplest model inside one SE of Prophet, which has the lowest mean error. The first version chose Prophet.
+- **Forecast:** rising from 182.1 (week of 16 Nov) to 215.3 (4 Jan). NVIDIA has no new data since 16 Nov; the forecast moved because the 26-week window now starts on 8 Jun (23 NVIDIA weeks, was 24) and the survival correction is re-estimated. The trend leans on the large week of 2 Nov (274 unique roles, flagged as a spike in Task 5), and the snapshot flows do not show growth: NVIDIA's open stock fell 2.4% over its one 12-day interval.
+- **Reliability:** the empirical intervals are close to nominal in the backtest (84% and 98%) but very wide: the 80% interval is about 123 to 241 at step 1 and reaches 0 from step 5, and the 95% interval runs from 0 to about 437 to 476. The forecast itself is unstable: refit from August the damped Holt forecast is 50% higher, and on the unique-roles series 12% higher. The cross-check (1.27) uses provisional flows. Treat the NVIDIA forecast as a wide range, not a number.
 
-**Across companies.** The forecast ranking by weekly new roles is NVIDIA (about 186 on average), OpenAI (53), Databricks (21), Anthropic (11). The order is the same as on 23 Nov, but the three naive levels are roughly halved or less, because they repeat one low week. Only NVIDIA has a forecast that moves, and it is the one the checks trust least. On the unadjusted series Prophet is best for three companies, which reflects the survivorship ramp rather than hiring.
+**Across companies.** The forecast ranking by weekly new roles is NVIDIA (about 199 on average), OpenAI (94), Anthropic (44), Databricks (33). Anthropic now ranks above Databricks (on 23 and 30 Nov it was below). Only NVIDIA has a forecast that moves, and it is the one the checks trust least. On the unadjusted series trend models win for all four companies, which reflects the survivorship ramp rather than hiring.
 
 ## 6. Limitations
 
-- **Short history.** 26 weekly points (NVIDIA 24), 10 to 12 backtest origins, only 4 to 5 with a full 8-week outcome. Model choice rests on small differences; the one-SE rule is the guard against over-reading them, and several models are inside the band for every company.
-- **The target is an estimate.** `new_roles_adjusted` divides by a survival curve estimated from 26 days of closures, capped at 3x. Weeks before about August are floors, and adjusted growth moved about 30 points between two snapshots (Task 5). Forecasts will move when the series is refreshed.
-- **Naive forecasts follow the last week.** The OpenAI, Anthropic and Databricks forecasts repeat the week of 23 Nov, which is low at all three and may reflect the holiday or a quiet feed. One more snapshot can move them a lot.
+- **Short history.** 26 weekly points (NVIDIA 23), 9 to 12 backtest origins, only 4 to 5 with a full 8-week outcome. Model choice rests on small differences; the one-SE rule is the guard against over-reading them, and several models are inside the band for every company.
+- **The target is an estimate.** `new_roles_adjusted` divides by a survival curve estimated from 34 days of closures, capped at 3x. Weeks before about August are floors, and adjusted growth moved about 30 points between two snapshots (Task 5). Forecasts will move when the series is refreshed.
+- **One low week in the averages.** The week of 23 Nov, now confirmed low with complete data, is one of four weeks in the OpenAI and Anthropic moving averages, so those forecasts are slightly low. Databricks' naive forecast follows a single week, so one more snapshot can move it a lot.
 - **Flat forecasts say nothing about direction.** The OpenAI, Anthropic and Databricks forecasts are levels. They answer "how many roles a week at the recent pace", not "will hiring grow".
-- **Empirical intervals are approximate.** With 10 to 12 origins each interval rests on 21 to 33 pooled errors, so the 95% bound is close to the largest observed error. Intervals do not widen smoothly with the horizon because the data cannot resolve how error grows over 8 weeks. Coverage was checked leave-one-origin-out, which reuses errors from later origins.
-- **NVIDIA is the weakest forecast.** Its snapshots lag (latest 16 Nov), its flows are one interval, its series holds the 2 Nov spike, its backtest errors are large (so its intervals are very wide) and its damped Holt forecast moves a lot with the data window (+48% refit from August). Treat it as provisional.
-- **Anthropic has no model that beats naive.** The forecast is the last value, and the series is too jumpy for a tight interval (80%: 0 to 50 by week 8, from a forecast of 10.5).
+- **Empirical intervals are approximate.** With 9 to 12 origins each interval rests on 20 to 33 pooled errors, so the 95% bound is close to the largest observed error. Intervals do not widen smoothly with the horizon because the data cannot resolve how error grows over 8 weeks. Coverage was checked leave-one-origin-out, which reuses errors from later origins.
+- **NVIDIA is the weakest forecast.** Its snapshots lag (latest 16 Nov), its flows are one interval, its series holds the 2 Nov spike, its backtest errors are large (so its intervals are very wide) and its damped Holt forecast moves a lot with the data window (+50% refit from August). Treat it as provisional.
+- **Anthropic's series is jumpy.** The moving average beats naive only on this refresh, and the interval is wide (80%: 0 to 91 from step 6, around a forecast of 44.4).
 - **Selection among seven models on the same backtest** still gives the chosen model an optimistic error. The one-SE rule limits this but does not remove it.
 - **The horizon spans the year end.** The data holds no December or January, so how postings behave over the holidays is unknown, and the forecast ignores it.
 - **No seasonality, no external drivers.** Hiring is not modelled against product launches, funding or the economy.
@@ -157,3 +159,17 @@ This report was written on the 23 Nov data. `forecast.py` was rerun after `trend
 | Cross-check ratios | 0.91 to 1.16 | 0.29 to 1.19 | The naive forecasts repeat a low week; the flows do not show that drop |
 
 **What this means.** Two model picks changed (OpenAI and Databricks). Both were close calls under the one-SE rule, and both now repeat the week of 23 Nov, which coincides with US Thanksgiving and is the first week to depend on the 30 Nov snapshot. The forecasts for OpenAI, Anthropic and Databricks should not be read as a fall in hiring: the snapshot flows (Task 5) show OpenAI's open stock still growing. Rerun after the next snapshots before using these numbers.
+
+## 8. Update, 8 December snapshot
+
+`forecast.py` was rerun after `trends.py` on the 8 Dec data (OpenAI, Anthropic, Databricks; NVIDIA still not collected). The method is unchanged; `trends.py` now judges complete weeks from each company's last good snapshot (Task 5, section 9), which changed nothing this time because no snapshot was stale.
+
+| Figure | 30 Nov | 8 Dec | Why |
+|---|---|---|---|
+| OpenAI model / step-1 forecast | naive / 52.9 | **4-week moving average / 94.0** | Naive (24.55) fell outside the band (23.29) |
+| Anthropic model / step-1 forecast | naive / 10.5 | **4-week moving average / 44.4** | The moving average is now the best model; naive (27.06) is outside the band (24.86) |
+| Databricks model / step-1 forecast | naive / 20.5 | naive / 33.3 | Same model; the latest week is now 30 Nov |
+| NVIDIA model / step-1 forecast | damped Holt / 170.5 | damped Holt / 182.1 | No new NVIDIA data; window and survival correction moved |
+| Cross-check ratios | 0.29 to 1.19 | 0.73 to 1.27 | The forecasts no longer repeat the week of 23 Nov |
+
+**What this means.** The "floor, not a level" warning from 30 Nov no longer applies as written: no forecast now repeats the week of 23 Nov. The data confirm that week was genuinely low (not a stale snapshot), and it still pulls the OpenAI and Anthropic averages down a little. The forecasts are back near the snapshot inflow.
