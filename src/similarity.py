@@ -46,13 +46,13 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm, spearmanr
 from sklearn.cluster import KMeans
-from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 from sklearn.metrics import silhouette_score
 from sklearn.preprocessing import normalize
 
 from compare import MIN_SHARE              # Task 6's 5% threshold, reused for the tag-set Jaccard
 from extract_skills import compile_taxonomy
-from preprocess import SENTENCE, to_nlp_text
+from preprocess import KEEP, SENTENCE, to_nlp_text
 
 ROOT = Path(__file__).resolve().parents[1]
 P, INTERIM, DOCS = ROOT / "data/processed", ROOT / "data/interim", ROOT / "docs"
@@ -68,12 +68,22 @@ CATCH_ALL = "Other"        # reported, but not used in the mix-standardised scor
 N_NEIGHBOURS = 10
 K_RANGE = range(8, 21)     # KMeans k, chosen by silhouette
 SPIKE_EXCLUDE = [("NVIDIA", "2026-11-02")]   # flagged spike week (Task 5), left out of the trends view
+# Sensitivity: the week of 23 Nov drops sharply at OpenAI, Anthropic and Databricks at once. It coincides
+# with US Thanksgiving (26 Nov). The trends view is also reported with that week left out.
+SENSITIVITY_WEEK = "2026-11-23"
 LONG_SENTENCE = 300
 MAX_SKILL_LOSS = 0.02
 
 EMB_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 EMB_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"   # pinned Hugging Face commit
 TFIDF = dict(min_df=5, max_df=0.5, ngram_range=(1, 2), sublinear_tf=True, token_pattern=r"\S+")
+# TF-IDF stop words: scikit-learn's English list, plus two generic verbs that topped the shared-term
+# lists ("need", "make"), minus the short technical tokens Task 3 keeps on purpose (of those, only
+# "go", the Go language, is on scikit-learn's list). "it" stays a stop word, as the pronoun: uppercase
+# "IT" (the department) is first mapped to the token "itdept", so it survives.
+EXTRA_STOP = {"need", "make"}
+IT_DEPT = "itdept"
+TFIDF_STOP = sorted((set(ENGLISH_STOP_WORDS) - (KEEP - {"it"})) | EXTRA_STOP | {"maskorg", "maskproduct"})
 
 # ---------------------------------------------------------------- masking
 # Company and product names are replaced before TF-IDF and embeddings, so the text views measure what
@@ -342,24 +352,29 @@ def analyse():
     for c, w in SPIKE_EXCLUDE:
         piv.loc[pd.Timestamp(w), c] = np.nan
     chg = piv.diff()
+    piv_s = piv.copy()
+    piv_s.loc[piv_s.index == pd.Timestamp(SENSITIVITY_WEEK)] = np.nan
     trend_n = {}
-    for a, b in PAIRS:
-        d = chg[[a, b]].dropna().to_numpy()
-        n = len(d)
-        trend_n[a, b] = n
-        res = spearmanr(d[:, 0], d[:, 1])
-        idx = rng.integers(0, n, size=(N_BOOT, n))
-        boot = np.array([spearmanr(d[i, 0], d[i, 1]).statistic for i in idx])
-        v = np.concatenate([[res.statistic], boot])
-        recs.append(row("trends", "spearman_weekly_change", a, b, v, p_value=float(res.pvalue), n_weeks=n))
+    for metric, ch in (("spearman_weekly_change", chg),
+                       ("spearman_weekly_change_excl_week_2026-11-23", piv_s.diff())):
+        for a, b in PAIRS:
+            d = ch[[a, b]].dropna().to_numpy()
+            n = len(d)
+            if metric == "spearman_weekly_change":
+                trend_n[a, b] = n
+            res = spearmanr(d[:, 0], d[:, 1])
+            idx = rng.integers(0, n, size=(N_BOOT, n))
+            boot = np.array([spearmanr(d[i, 0], d[i, 1]).statistic for i in idx])
+            v = np.concatenate([[res.statistic], boot])
+            recs.append(row("trends", metric, a, b, v, p_value=float(res.pvalue), n_weeks=n))
 
     # ---- text: template removal, masking, TF-IDF and embeddings on unique open roles
     opn["stripped"] = opn.cleaned_description.fillna("").map(strip_templates)
     opn["masked"] = opn.stripped.map(mask)
-    opn["tfidf_text"] = opn.masked.map(to_nlp_text)
+    opn["tfidf_text"] = opn.masked.str.replace(r"\bIT\b", f" {IT_DEPT} ", regex=True).map(to_nlp_text)
     opn["emb_text"] = (opn.masked.str.replace(MASK_ORG, "the company", regex=False)
                        .str.replace(MASK_PRODUCT, "the product", regex=False))
-    vec = TfidfVectorizer(stop_words=[MASK_ORG.lower(), MASK_PRODUCT.lower()], **TFIDF)
+    vec = TfidfVectorizer(stop_words=TFIDF_STOP, **TFIDF)
     X = normalize(vec.fit_transform(opn.tfidf_text))
     vocab = np.array(vec.get_feature_names_out())
     E, emb_info = embed(opn.emb_text.tolist())
@@ -380,7 +395,8 @@ def analyse():
             wb.append(row(view, "within", c, c, within_mean(Wu[c], k[c, c])))
     scores = pd.DataFrame(recs)
 
-    # ---- combined: unweighted mean of the six views (one main metric each), with ranks
+    # ---- combined. Headline: unweighted mean of the five cosine views (all on [0, 1]). Secondary: the
+    # mean of all six, adding the trends Spearman correlation (on [-1, 1], every interval includes zero).
     main_metric = {"skills": "cosine", "role_categories": "cosine", "tech_stack": "cosine",
                    "trends": "spearman_weekly_change", "tfidf": "centroid_cosine", "embedding": "centroid_cosine"}
     # replicate vectors for the combined interval: the same posting resamples as above
@@ -399,24 +415,26 @@ def analyse():
         idx = rng_t.integers(0, len(d), size=(N_BOOT, len(d)))
         trend_boot[a, b] = np.concatenate([[spearmanr(d[:, 0], d[:, 1]).statistic],
                                            [spearmanr(d[i, 0], d[i, 1]).statistic for i in idx]])
+    five = ("skills", "role_categories", "tech_stack", "tfidf", "embedding")
+    stack5 = {(a, b): np.vstack([rep[w, a, b] for w in five]) for a, b in PAIRS}
     for a, b in PAIRS:
-        v = np.nanmean(np.vstack([rep[w, a, b] for w in ("skills", "role_categories", "tech_stack", "tfidf",
-                                                         "embedding")] + [trend_boot[a, b]]), axis=0)
-        recs.append(row("combined", "mean_of_six_views", a, b, v))
+        recs.append(row("combined", "mean_of_five_views", a, b, stack5[a, b].mean(axis=0)))
+    for a, b in PAIRS:
+        recs.append(row("combined_six", "mean_of_six_views", a, b,
+                        np.vstack([stack5[a, b], trend_boot[a, b]]).mean(axis=0)))
     scores = pd.DataFrame(recs)
-    main = scores[(scores.view == "combined") |
+    main = scores[scores.view.isin(["combined", "combined_six"]) |
                   scores.apply(lambda r: r.view in main_metric and r.metric == main_metric[r.view], axis=1)]
     comb = main.pivot_table(index=["company_a", "company_b"], columns="view", values="score")
-    for v in VIEWS:
+    for v in VIEWS + ["combined", "combined_six"]:
         comb[f"rank_{v}"] = comb[v].rank(ascending=False, method="min").astype(int)
-    comb["rank_combined"] = comb["combined"].rank(ascending=False, method="min").astype(int)
-    comb = comb.reset_index()[["company_a", "company_b", "combined", "rank_combined"] +
-                              [x for v in VIEWS for x in (v, f"rank_{v}")]]
+    comb = comb.reset_index()[["company_a", "company_b", "combined", "rank_combined", "combined_six",
+                               "rank_combined_six"] + [x for v in VIEWS for x in (v, f"rank_{v}")]]
     out["similarity_combined"] = comb
 
     # ---- matrices (4x4 per view, diagonal 1: a company is identical to itself)
     mats = []
-    for v in VIEWS + ["combined"]:
+    for v in VIEWS + ["combined", "combined_six"]:
         s = main[main.view == v]
         m = pd.DataFrame(1.0, index=COMPANIES, columns=COMPANIES)
         for r in s.itertuples():
@@ -426,7 +444,7 @@ def analyse():
 
     # ---- closest peer and whether it is clearly separated from the second closest
     cp = []
-    for v in VIEWS + ["combined"]:
+    for v in VIEWS + ["combined", "combined_six"]:
         s = main[main.view == v]
         for c in COMPANIES:
             peers = s[(s.company_a == c) | (s.company_b == c)].copy()
@@ -574,6 +592,10 @@ def analyse():
         "skill_mentions_lost_pct": 100 * g.lost.sum() / g.had.sum(),
         "other_postings": opa[opa.role_category == CATCH_ALL].groupby("company_name").size(),
         "other_unique": opn[opn.role_category == CATCH_ALL].groupby("company_name").size(),
+        # "it" audit: uppercase IT (the department, kept as itdept) against lowercase or capitalised "it"
+        # (the pronoun, now a stop word), counted as word occurrences in the masked text
+        "it_upper_mentions": g.masked.apply(lambda s: s.str.count(r"\bIT\b").sum()),
+        "it_pronoun_mentions": g.masked.apply(lambda s: s.str.count(r"\b(?:it|It)\b").sum()),
     }).reindex(COMPANIES).rename_axis("company_name").reset_index()
     mrows = []
     for name, pat in {**MASK_COMPANIES, **MASK_PRODUCTS}.items():
@@ -593,6 +615,8 @@ def analyse():
     out["docs/similarity_masking"] = pd.DataFrame(mrows)
     info = dict(embedding_model=EMB_MODEL, embedding_revision=EMB_REVISION, **emb_info, seed=SEED, n_boot=N_BOOT,
                 tfidf_min_df=TFIDF["min_df"], tfidf_max_df=TFIDF["max_df"], tfidf_vocabulary=len(vocab),
+                tfidf_stop_words=len(TFIDF_STOP), tfidf_extra_stop_words=" ".join(sorted(EXTRA_STOP)),
+                trends_sensitivity_week=SENSITIVITY_WEEK,
                 min_share_tag_set=MIN_SHARE, min_role_n=MIN_ROLE_N, n_neighbours=N_NEIGHBOURS,
                 k_min=min(K_RANGE), k_max=max(K_RANGE), chosen_k=best_k,
                 chosen_silhouette=float(sil.silhouette.max()), task6_tolerance=TASK6_TOL,
@@ -644,6 +668,10 @@ def checks(out, scores, main, opn, opa, X, E, vocab, n_unique, skills, df):
     bad_vocab = sorted({t for v in vocab for t in v.split()} & MASKED_TOKENS)
     check("no masked term left in the text fed to TF-IDF and embeddings", left == 0 and not bad_vocab,
           f"({left} texts; vocabulary hits {bad_vocab})")
+    tt = out["similarity_top_terms"]
+    stop_hits = sorted({t for term in tt.term for t in str(term).split()} & set(TFIDF_STOP))
+    check("no stop word in similarity_top_terms", not stop_hits, f"({stop_hits})")
+    check(f"IT (the department) kept as '{IT_DEPT}' in the TF-IDF vocabulary", IT_DEPT in set(vocab))
     pop = out["docs/similarity_population"]
     check(f"template removal loses under {MAX_SKILL_LOSS:.0%} of skill mentions per company",
           (pop.skill_mentions_lost_pct < 100 * MAX_SKILL_LOSS).all(), f"(largest {pop.skill_mentions_lost_pct.max():.2f}%)")

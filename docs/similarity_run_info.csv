@@ -12,7 +12,10 @@ seed,8
 n_boot,1000
 tfidf_min_df,5
 tfidf_max_df,0.5
-tfidf_vocabulary,54288
+tfidf_vocabulary,53806
+tfidf_stop_words,321
+tfidf_extra_stop_words,make need
+trends_sensitivity_week,2026-11-23
 min_share_tag_set,0.05
 min_role_n,30
 n_neighbours,10

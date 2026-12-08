@@ -1,5 +1,5 @@
-company_name,open_roles,duplicate_rows_removed,unique_open_roles,template_chars_removed_pct,skill_mentions_lost_pct,other_postings,other_unique
-OpenAI,876,33,843,3.4641,0.0,76,70
-Anthropic,624,9,615,5.6573,0.7188,53,53
-Databricks,891,96,795,5.0324,1.545,33,32
-NVIDIA,2690,88,2602,5.6528,0.3863,142,139
+company_name,open_roles,duplicate_rows_removed,unique_open_roles,template_chars_removed_pct,skill_mentions_lost_pct,other_postings,other_unique,it_upper_mentions,it_pronoun_mentions
+OpenAI,876,33,843,3.4641,0.0,76,70,91,404
+Anthropic,624,9,615,5.6573,0.7188,53,53,206,1012
+Databricks,891,96,795,5.0324,1.545,33,32,156,305
+NVIDIA,2690,88,2602,5.6528,0.3863,142,139,209,664
