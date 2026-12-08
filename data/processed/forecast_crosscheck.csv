@@ -1,5 +1,5 @@
 company_name,model,forecast_next2_mean,snapshot_opened_per_week,ratio,flows_provisional
-OpenAI,ma4,95.8,82.5,1.16,False
-Anthropic,naive,40.5,44.6,0.91,False
-Databricks,ma4,54.4,50.1,1.09,False
-NVIDIA,holt_damped,161.2,145.8,1.11,True
+OpenAI,naive,52.9,73.8,0.72,False
+Anthropic,naive,10.5,36.6,0.29,False
+Databricks,naive,20.5,47.4,0.43,False
+NVIDIA,holt_damped,172.8,145.8,1.19,True
