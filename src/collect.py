@@ -12,6 +12,11 @@ longer than 30 minutes, stops that company for this run. A 429 on robots.txt is 
 way: it is never read as "no robots.txt". Requests to Workday (NVIDIA) are spaced 5 seconds apart.
 This is a bounded retry, not a retry loop, and nothing tries to get around a block (Task 1).
 
+NVIDIA is FROZEN at its 16 Nov snapshot (constant FROZEN below). Its careers site has answered
+every request with a bot-check page (HTTP 429) since 20 Nov, also after the polite fix of 8 Dec,
+so the collector no longer contacts it at all: it logs the skip and moves on. The skip is a
+decision, not a failure, so it does not make the run exit non-zero.
+
 After each company is saved, the snapshot is compared with that company's previous one
 (src/snapshot_check.py). An identical snapshot (same jobs, same fields) is flagged as stale in
 docs/snapshot_checks.csv, trends.py leaves it out, and the run exits non-zero.
@@ -323,6 +328,13 @@ def workday_nvidia(company="NVIDIA"):
     return out
 
 
+# Companies that are no longer contacted, with the reason written to docs/collection_log.csv.
+# Remove an entry only with explicit permission from the site (Task 1); never work around a block.
+FROZEN = {
+    "nvidia": "blocked by bot check since 19 Nov (timeout on 19 Nov, HTTP 429 bot-check page from 20 Nov); "
+              "frozen at 16 Nov",
+}
+
 COMPANIES = {
     "openai":     lambda: ashby("OpenAI", "openai"),
     "anthropic":  lambda: greenhouse("Anthropic", "anthropic"),
@@ -335,6 +347,10 @@ COMPANIES = {
 def main(names):
     failed, saved = [], []
     for name in names:
+        if name in FROZEN:
+            print(f"[{name}] skipped (frozen): {FROZEN[name]}")
+            log_check(name, "-", "-", f"skipped (frozen): {FROZEN[name]}")
+            continue
         try:
             rows = COMPANIES[name]()
         except Skipped as e:

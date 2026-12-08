@@ -1,0 +1,5 @@
+company_name,largest_skill_gap_pp,skill,largest_category_gap_pp,category,reference_pp,above_reference
+OpenAI,2.78,Python,3.65,DevOps & Infrastructure,3,True
+Anthropic,2.79,SQL,1.3,DevOps & Infrastructure,3,False
+Databricks,1.93,Data warehousing,1.47,DevOps & Infrastructure,3,False
+NVIDIA,0.72,Firmware,1.33,Hardware & Semiconductor,3,False

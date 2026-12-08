@@ -1,5 +1,5 @@
 #!/bin/bash
-# Takes one snapshot of all four companies and rebuilds the dataset.
+# Takes one snapshot of OpenAI, Anthropic and Databricks (NVIDIA is frozen at 16 Nov) and rebuilds the dataset.
 # Called by launchd every Monday and Thursday (see scripts/com.cadetx.snapshot.plist).
 cd "$(dirname "$0")/.." || exit 1
 mkdir -p logs
@@ -8,7 +8,7 @@ mkdir -p logs
 # to the job boards (no HTTP request), checking every 15s, for at most 5 minutes.
 network_up() {
   .venv/bin/python -c "import socket
-for h in ('api.ashbyhq.com', 'boards-api.greenhouse.io', 'nvidia.wd5.myworkdayjobs.com'):
+for h in ('api.ashbyhq.com', 'boards-api.greenhouse.io'):   # NVIDIA is frozen (collect.py FROZEN)
     socket.create_connection((h, 443), timeout=5).close()" 2>/dev/null
 }
 

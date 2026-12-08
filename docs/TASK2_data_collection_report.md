@@ -92,10 +92,18 @@ One row per posting, matching the brief's schema.
 7. **Gaps if a snapshot is missed.** The schedule runs on my Mac, so if it's off for days, those snapshots don't happen. Each missed date is visible in `snapshot_summary.csv`, and the time series in Task 5 will be built on actual snapshot dates rather than assuming a fixed interval.
 8. **Fix (20 Nov):** snapshots on 5, 9, 12 and 19 Nov were partly lost to network errors just after the Mac woke and to NVIDIA Workday read timeouts. The console wrongly said "robots.txt disallows". `collect.py` now prints the real reason (disallowed, unreachable, HTTP 429), retries network errors only (max 3 attempts, 30s then 60s wait), stops a company on 429, and retries single NVIDIA list pages with a 120s timeout. A list with a page still missing is not saved, so open jobs are never wrongly marked closed. `run_snapshot.sh` waits up to 5 minutes for the network first.
 
-## 6. How to reproduce
+## 6. Update, 8 December 2026: NVIDIA frozen at 16 Nov
+
+**What happened.** NVIDIA's 19 Nov snapshot hit read timeouts. From 20 Nov every NVIDIA run got HTTP 429. The response is a Cloudflare "Security Check" page that asks the browser to enable JavaScript and cookies, with no Retry-After header, and it is returned for every request, robots.txt included. The likely cause is our own volume from one IP: about 2,900 requests on 4 Nov (mostly detail pages) and about 400 on 16 Nov, one a second.
+
+**Polite fix, then stop.** On 8 Dec `collect.py` was changed to space Workday requests 5 seconds apart, honour Retry-After, and retry a 429 at most once after a long wait (10 minutes when there is no Retry-After). NVIDIA still returned 429 after that one retry. **Decision: NVIDIA is no longer collected.** It is listed in the `FROZEN` constant in `collect.py`, which skips it without any request and logs the reason in `collection_log.csv` ("blocked by bot check since 19 Nov ...; frozen at 16 Nov"). `run_snapshot.sh` no longer checks the NVIDIA host either. No other way of collecting it is used: no browser User-Agent, no solving the JavaScript or cookie check, no proxies. NVIDIA stays in the analysis with its data frozen at the 16 Nov snapshot, and Tasks 5 to 8 say so.
+
+**Disclosure: the 16 Nov run.** On 16 Nov NVIDIA's robots.txt returned HTTP 429. `collect.py` treated it like any other 4xx, which RFC 9309 reads as "robots.txt unavailable, no restrictions", and carried on collecting (249 new detail pages). That was wrong: a 429 means the site is limiting us, not that there are no rules. It is fixed: a 429, a 5xx or a network failure on robots.txt now stops that company for the run. Only a genuine "not available" 4xx (such as 404) is still read as no restrictions, as RFC 9309 says. The 16 Nov data are kept, because robots.txt was checked on 4 Nov and allowed the job-search paths we use.
+
+## 7. How to reproduce
 
 ```bash
 pip install -r requirements.txt
-python src/collect.py          # one snapshot of all four companies
+python src/collect.py          # one snapshot (OpenAI, Anthropic, Databricks; NVIDIA frozen)
 python src/build_dataset.py    # merge snapshots and print quality checks
 ```

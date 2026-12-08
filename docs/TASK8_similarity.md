@@ -204,7 +204,7 @@ On the top pair, yes: OpenAI and Anthropic rank 1 in all six. On the bottom pair
 - **Centroid cosine with self-pairs excluded** instead of the plain centroid cosine (section 2). The plain values are kept in the outputs.
 - **Open roles only.** The scores describe demand today, not hiring history.
 - **The trends view rests on 20 to 25 weekly changes,** survivorship-adjusted estimates (Task 5) with week-to-week dependence that the bootstrap ignores. One week (23 Nov) moves its largest correlation noticeably. Treat it as weak evidence; it is kept out of the headline combined score.
-- **NVIDIA's snapshots lag** (latest 16 Nov, against 8 Dec for the others; NVIDIA's careers site now blocks the collector with HTTP 429), so its open roles and weekly series stop earlier.
+- **NVIDIA is frozen at 16 Nov.** Its careers site has blocked the collector with a bot-check page (HTTP 429) since 20 Nov, after read timeouts on 19 Nov, so NVIDIA is no longer collected (Task 2, section 6). Its open roles and weekly series stay at the 16 Nov snapshot while the others move on (8 Dec).
 - **Task 4's regex skills feed two views** (skills and tech stack), so those two are not independent, and both combined scores count the skill signal twice.
 - **The stop-word list is a judgement call.** "need" and "make" were added after seeing the term lists; other generic words ("bring", "turn", "run") remain and appear among the distinctive terms.
 - **Clusters are weak** (silhouette at most 0.086) and the chosen k is sensitive to small changes; on this snapshot it is the smallest k tried.

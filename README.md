@@ -10,17 +10,17 @@ Predicts competitor hiring demand, skill trends and market direction from public
 | Main specialist | OpenAI | Ashby public Job Posting API |
 | Comparison | Anthropic | Greenhouse Job Board API |
 | Comparison | Databricks | Greenhouse Job Board API |
-| Comparison | NVIDIA | Workday public job search |
+| Comparison | NVIDIA | Workday public job search (frozen at 16 Nov: blocked by a bot check, no longer collected) |
 
 ## Structure
 - `docs/` task write-ups and legal checks
-- `src/collect.py` takes one snapshot of all four job boards (checks robots.txt, removes personal data, waits on HTTP 429 and retries at most once)
+- `src/collect.py` takes one snapshot of the job boards (checks robots.txt, removes personal data, waits on HTTP 429 and retries at most once). NVIDIA is skipped (`FROZEN`), with the reason logged
 - `src/snapshot_check.py` compares each snapshot with the company's previous one and flags stale (identical) snapshots in `docs/snapshot_checks.csv`
 - `src/build_dataset.py` merges snapshots and tracks each job over time (first/last seen, open/closed)
 - `src/preprocess.py` removes boilerplate, flags non-English postings, builds NLP-ready text and seniority levels
 - `src/extract_skills.py` + `src/skill_taxonomy.py` extract skills (shared 158-skill taxonomy), role categories and feature tables
 - `src/trends.py` weekly and monthly new-role series (raw, unique, survivorship-adjusted), snapshot flows, velocity and role growth tables
-- `src/compare.py` shared four-company comparison (skills, role mix, velocity, tech stack, strategic gaps)
+- `src/compare.py` shared four-company comparison (skills, role mix, velocity, tech stack, strategic gaps; reports the share gap against Task 4 as a drift metric)
 - `src/forecast.py` 8-week forecasts of weekly new roles (model comparison by rolling-origin backtest)
 - `src/similarity.py` company similarity on six views (skills, role mix, tech stack, hiring trends, TF-IDF, sentence embeddings) with bootstrap intervals, role-matched similarity and role clusters
 - `scripts/` twice-weekly snapshot schedule (macOS launchd)
@@ -47,7 +47,7 @@ Predicts competitor hiring demand, skill trends and market direction from public
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python src/collect.py          # one snapshot, then the stale-snapshot check (NVIDIA requests 5s apart)
+python src/collect.py          # one snapshot, then the stale-snapshot check (NVIDIA skipped: frozen)
 python src/build_dataset.py    # merge snapshots, print data-quality checks
 python src/preprocess.py       # clean text for NLP (Task 3)
 python src/extract_skills.py   # skills and feature tables (Task 4)

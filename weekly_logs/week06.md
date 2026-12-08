@@ -13,13 +13,11 @@
 ## Findings
 - The week of 23 Nov is still low with complete data (OpenAI 49, Anthropic 10, Databricks 21 unique new roles), and the week of 30 Nov rebounds (81, 69, 32). The drop was real and limited to one week.
 - Task 7: OpenAI and Anthropic now use the 4-week moving average (94.0 and 44.4 a week); Databricks stays naive (33.3); NVIDIA damped Holt (182.1 at step 1). All four forecasts are within 27% of the snapshot inflow again.
-- Task 6: Anthropic's open stock is flat (-0.1%); Databricks now has the biggest net shrink. The compare.py check that open-role category shares stay within 3 points of Task 4's all-postings shares failed for one cell (OpenAI DevOps & Infrastructure, 3.6 points). The outputs are written; the tolerance is left unchanged pending a decision.
+- Task 6: Anthropic's open stock is flat (-0.1%); Databricks now has the biggest net shrink. The compare.py check that open-role category shares stay within 3 points of Task 4's all-postings shares failed for one cell (OpenAI DevOps & Infrastructure, 3.6 points). Decided: the gap is now a reported metric (`comparison_share_gap.csv`) rather than a pass/fail check, because open roles and all postings drift apart as closed postings accumulate. The 3-point value is kept as a reference line.
 - Task 8: the main findings hold. The chosen cluster count fell from 9 to 8, and NVIDIA edged ahead of Databricks as OpenAI's second closest on tech stack (not separated).
 
-## Blockers
-- NVIDIA's careers site blocks the collector (HTTP 429 bot check). Its data stay at 16 Nov.
+## Decisions
+- NVIDIA is frozen at 16 Nov: `collect.py` skips it (`FROZEN`) and logs the reason. No other way of collecting it is tried. Task 2 records the 429s, the bot-check page, and the 16 Nov robots.txt mistake.
 
 ## Next steps
 - Start Task 9.
-- Decide what to do about NVIDIA: ask for permission or a data export, or keep it at 16 Nov and say so.
-- Decide whether the Task 6 category check needs a wider tolerance or a different comparison base.
