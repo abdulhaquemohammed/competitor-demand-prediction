@@ -178,133 +178,133 @@ Anthropic,2026-06,Stakeholder management,1,29,0.0345
 Anthropic,2026-06,Tableau,1,29,0.0345
 Anthropic,2026-06,Threat modelling,2,29,0.069
 Anthropic,2026-06,Triton,1,29,0.0345
-Anthropic,2026-07,AI agents,10,47,0.2128
-Anthropic,2026-07,AI safety / alignment,5,47,0.1064
-Anthropic,2026-07,AWS,6,47,0.1277
-Anthropic,2026-07,Azure,4,47,0.0851
-Anthropic,2026-07,BigQuery,3,47,0.0638
-Anthropic,2026-07,C++,1,47,0.0213
-Anthropic,2026-07,CI/CD,3,47,0.0638
-Anthropic,2026-07,Distributed systems,10,47,0.2128
-Anthropic,2026-07,Distributed training,1,47,0.0213
-Anthropic,2026-07,Docker,1,47,0.0213
-Anthropic,2026-07,DynamoDB,1,47,0.0213
-Anthropic,2026-07,ETL / ELT,4,47,0.0851
-Anthropic,2026-07,Enterprise sales,1,47,0.0213
-Anthropic,2026-07,Evals,3,47,0.0638
-Anthropic,2026-07,Excel,1,47,0.0213
-Anthropic,2026-07,Firmware,1,47,0.0213
-Anthropic,2026-07,GCP,6,47,0.1277
-Anthropic,2026-07,GPU,3,47,0.0638
-Anthropic,2026-07,Generative AI,7,47,0.1489
-Anthropic,2026-07,Go,3,47,0.0638
-Anthropic,2026-07,Go-to-market,8,47,0.1702
-Anthropic,2026-07,Grafana,1,47,0.0213
-Anthropic,2026-07,IAM,1,47,0.0213
-Anthropic,2026-07,Incident response,4,47,0.0851
-Anthropic,2026-07,Inference,3,47,0.0638
-Anthropic,2026-07,Interpretability,1,47,0.0213
-Anthropic,2026-07,Java,2,47,0.0426
-Anthropic,2026-07,Kubernetes,3,47,0.0638
-Anthropic,2026-07,LLMs,15,47,0.3191
-Anthropic,2026-07,Linux,2,47,0.0426
-Anthropic,2026-07,MCP,2,47,0.0426
-Anthropic,2026-07,Machine learning,15,47,0.3191
-Anthropic,2026-07,MySQL,1,47,0.0213
-Anthropic,2026-07,OAuth,1,47,0.0213
-Anthropic,2026-07,OLTP,1,47,0.0213
-Anthropic,2026-07,Observability,4,47,0.0851
-Anthropic,2026-07,PostgreSQL,1,47,0.0213
-Anthropic,2026-07,Product management,1,47,0.0213
-Anthropic,2026-07,Prometheus,1,47,0.0213
-Anthropic,2026-07,Python,17,47,0.3617
-Anthropic,2026-07,React,1,47,0.0213
-Anthropic,2026-07,Redis,2,47,0.0426
-Anthropic,2026-07,Reinforcement learning,4,47,0.0851
-Anthropic,2026-07,Rust,4,47,0.0851
-Anthropic,2026-07,SQL,12,47,0.2553
-Anthropic,2026-07,Salesforce,1,47,0.0213
-Anthropic,2026-07,Security engineering,2,47,0.0426
-Anthropic,2026-07,Spark,1,47,0.0213
-Anthropic,2026-07,Stakeholder management,1,47,0.0213
-Anthropic,2026-07,Statistics,2,47,0.0426
-Anthropic,2026-07,Threat modelling,1,47,0.0213
-Anthropic,2026-07,Transformers,1,47,0.0213
-Anthropic,2026-07,TypeScript,2,47,0.0426
-Anthropic,2026-07,Vector databases,1,47,0.0213
-Anthropic,2026-08,AI agents,15,117,0.1282
-Anthropic,2026-08,AI safety / alignment,11,117,0.094
-Anthropic,2026-08,ASIC,2,117,0.0171
-Anthropic,2026-08,AWS,11,117,0.094
-Anthropic,2026-08,Airflow,1,117,0.0085
-Anthropic,2026-08,Azure,7,117,0.0598
-Anthropic,2026-08,Bash / Shell,3,117,0.0256
-Anthropic,2026-08,BigQuery,2,117,0.0171
-Anthropic,2026-08,C++,1,117,0.0085
-Anthropic,2026-08,CI/CD,3,117,0.0256
-Anthropic,2026-08,Compilers,1,117,0.0085
-Anthropic,2026-08,"Compliance (SOC 2, FedRAMP, ISO)",2,117,0.0171
-Anthropic,2026-08,DFT,2,117,0.0171
-Anthropic,2026-08,DNS,3,117,0.0256
-Anthropic,2026-08,Data warehousing,3,117,0.0256
-Anthropic,2026-08,Databricks,1,117,0.0085
-Anthropic,2026-08,Distributed systems,9,117,0.0769
-Anthropic,2026-08,Distributed training,4,117,0.0342
-Anthropic,2026-08,ETL / ELT,7,117,0.0598
-Anthropic,2026-08,Embedded systems,1,117,0.0085
-Anthropic,2026-08,Enterprise sales,12,117,0.1026
-Anthropic,2026-08,Ethernet,1,117,0.0085
-Anthropic,2026-08,Evals,13,117,0.1111
-Anthropic,2026-08,Excel,4,117,0.0342
-Anthropic,2026-08,Firmware,4,117,0.0342
-Anthropic,2026-08,GCP,10,117,0.0855
-Anthropic,2026-08,GPU,5,117,0.0427
-Anthropic,2026-08,Generative AI,2,117,0.0171
-Anthropic,2026-08,GitHub,3,117,0.0256
-Anthropic,2026-08,Go,8,117,0.0684
-Anthropic,2026-08,Go-to-market,35,117,0.2991
-Anthropic,2026-08,GraphQL,1,117,0.0085
-Anthropic,2026-08,HPC,4,117,0.0342
-Anthropic,2026-08,HTML / CSS,1,117,0.0085
-Anthropic,2026-08,IAM,5,117,0.0427
-Anthropic,2026-08,Incident response,8,117,0.0684
-Anthropic,2026-08,Inference,12,117,0.1026
-Anthropic,2026-08,InfiniBand,1,117,0.0085
-Anthropic,2026-08,Java,3,117,0.0256
-Anthropic,2026-08,JavaScript,2,117,0.0171
-Anthropic,2026-08,Kubernetes,5,117,0.0427
-Anthropic,2026-08,LLMs,32,117,0.2735
-Anthropic,2026-08,Linux,5,117,0.0427
-Anthropic,2026-08,Looker,2,117,0.0171
-Anthropic,2026-08,MCP,4,117,0.0342
-Anthropic,2026-08,Machine learning,11,117,0.094
-Anthropic,2026-08,NCCL,1,117,0.0085
-Anthropic,2026-08,OAuth,3,117,0.0256
-Anthropic,2026-08,Observability,10,117,0.0855
-Anthropic,2026-08,PCB design,1,117,0.0085
-Anthropic,2026-08,PCIe,1,117,0.0085
-Anthropic,2026-08,Physical design,1,117,0.0085
-Anthropic,2026-08,Power BI,4,117,0.0342
-Anthropic,2026-08,Product management,4,117,0.0342
-Anthropic,2026-08,Python,32,117,0.2735
-Anthropic,2026-08,RLHF,2,117,0.0171
-Anthropic,2026-08,RTL,1,117,0.0085
-Anthropic,2026-08,React,6,117,0.0513
-Anthropic,2026-08,Reinforcement learning,4,117,0.0342
-Anthropic,2026-08,Rust,7,117,0.0598
-Anthropic,2026-08,SQL,13,117,0.1111
-Anthropic,2026-08,Salesforce,6,117,0.0513
-Anthropic,2026-08,Security engineering,6,117,0.0513
-Anthropic,2026-08,Signal integrity,2,117,0.0171
-Anthropic,2026-08,Snowflake,1,117,0.0085
-Anthropic,2026-08,Stakeholder management,4,117,0.0342
-Anthropic,2026-08,Statistics,1,117,0.0085
-Anthropic,2026-08,Swift,1,117,0.0085
-Anthropic,2026-08,Tableau,2,117,0.0171
-Anthropic,2026-08,Terraform,3,117,0.0256
-Anthropic,2026-08,Threat modelling,2,117,0.0171
-Anthropic,2026-08,TypeScript,10,117,0.0855
-Anthropic,2026-08,pandas,2,117,0.0171
+Anthropic,2026-07,AI agents,10,48,0.2083
+Anthropic,2026-07,AI safety / alignment,5,48,0.1042
+Anthropic,2026-07,AWS,6,48,0.125
+Anthropic,2026-07,Azure,4,48,0.0833
+Anthropic,2026-07,BigQuery,3,48,0.0625
+Anthropic,2026-07,C++,1,48,0.0208
+Anthropic,2026-07,CI/CD,3,48,0.0625
+Anthropic,2026-07,Distributed systems,10,48,0.2083
+Anthropic,2026-07,Distributed training,1,48,0.0208
+Anthropic,2026-07,Docker,1,48,0.0208
+Anthropic,2026-07,DynamoDB,1,48,0.0208
+Anthropic,2026-07,ETL / ELT,4,48,0.0833
+Anthropic,2026-07,Enterprise sales,1,48,0.0208
+Anthropic,2026-07,Evals,3,48,0.0625
+Anthropic,2026-07,Excel,1,48,0.0208
+Anthropic,2026-07,Firmware,1,48,0.0208
+Anthropic,2026-07,GCP,6,48,0.125
+Anthropic,2026-07,GPU,3,48,0.0625
+Anthropic,2026-07,Generative AI,7,48,0.1458
+Anthropic,2026-07,Go,3,48,0.0625
+Anthropic,2026-07,Go-to-market,9,48,0.1875
+Anthropic,2026-07,Grafana,1,48,0.0208
+Anthropic,2026-07,IAM,1,48,0.0208
+Anthropic,2026-07,Incident response,4,48,0.0833
+Anthropic,2026-07,Inference,3,48,0.0625
+Anthropic,2026-07,Interpretability,1,48,0.0208
+Anthropic,2026-07,Java,2,48,0.0417
+Anthropic,2026-07,Kubernetes,3,48,0.0625
+Anthropic,2026-07,LLMs,15,48,0.3125
+Anthropic,2026-07,Linux,2,48,0.0417
+Anthropic,2026-07,MCP,2,48,0.0417
+Anthropic,2026-07,Machine learning,15,48,0.3125
+Anthropic,2026-07,MySQL,1,48,0.0208
+Anthropic,2026-07,OAuth,1,48,0.0208
+Anthropic,2026-07,OLTP,1,48,0.0208
+Anthropic,2026-07,Observability,4,48,0.0833
+Anthropic,2026-07,PostgreSQL,1,48,0.0208
+Anthropic,2026-07,Product management,1,48,0.0208
+Anthropic,2026-07,Prometheus,1,48,0.0208
+Anthropic,2026-07,Python,17,48,0.3542
+Anthropic,2026-07,React,1,48,0.0208
+Anthropic,2026-07,Redis,2,48,0.0417
+Anthropic,2026-07,Reinforcement learning,4,48,0.0833
+Anthropic,2026-07,Rust,4,48,0.0833
+Anthropic,2026-07,SQL,12,48,0.25
+Anthropic,2026-07,Salesforce,2,48,0.0417
+Anthropic,2026-07,Security engineering,2,48,0.0417
+Anthropic,2026-07,Spark,1,48,0.0208
+Anthropic,2026-07,Stakeholder management,1,48,0.0208
+Anthropic,2026-07,Statistics,2,48,0.0417
+Anthropic,2026-07,Threat modelling,1,48,0.0208
+Anthropic,2026-07,Transformers,1,48,0.0208
+Anthropic,2026-07,TypeScript,2,48,0.0417
+Anthropic,2026-07,Vector databases,1,48,0.0208
+Anthropic,2026-08,AI agents,15,121,0.124
+Anthropic,2026-08,AI safety / alignment,11,121,0.0909
+Anthropic,2026-08,ASIC,2,121,0.0165
+Anthropic,2026-08,AWS,11,121,0.0909
+Anthropic,2026-08,Airflow,1,121,0.0083
+Anthropic,2026-08,Azure,7,121,0.0579
+Anthropic,2026-08,Bash / Shell,3,121,0.0248
+Anthropic,2026-08,BigQuery,2,121,0.0165
+Anthropic,2026-08,C++,1,121,0.0083
+Anthropic,2026-08,CI/CD,3,121,0.0248
+Anthropic,2026-08,Compilers,1,121,0.0083
+Anthropic,2026-08,"Compliance (SOC 2, FedRAMP, ISO)",2,121,0.0165
+Anthropic,2026-08,DFT,2,121,0.0165
+Anthropic,2026-08,DNS,3,121,0.0248
+Anthropic,2026-08,Data warehousing,3,121,0.0248
+Anthropic,2026-08,Databricks,1,121,0.0083
+Anthropic,2026-08,Distributed systems,9,121,0.0744
+Anthropic,2026-08,Distributed training,4,121,0.0331
+Anthropic,2026-08,ETL / ELT,7,121,0.0579
+Anthropic,2026-08,Embedded systems,1,121,0.0083
+Anthropic,2026-08,Enterprise sales,12,121,0.0992
+Anthropic,2026-08,Ethernet,1,121,0.0083
+Anthropic,2026-08,Evals,13,121,0.1074
+Anthropic,2026-08,Excel,4,121,0.0331
+Anthropic,2026-08,Firmware,4,121,0.0331
+Anthropic,2026-08,GCP,10,121,0.0826
+Anthropic,2026-08,GPU,5,121,0.0413
+Anthropic,2026-08,Generative AI,2,121,0.0165
+Anthropic,2026-08,GitHub,3,121,0.0248
+Anthropic,2026-08,Go,8,121,0.0661
+Anthropic,2026-08,Go-to-market,34,121,0.281
+Anthropic,2026-08,GraphQL,1,121,0.0083
+Anthropic,2026-08,HPC,4,121,0.0331
+Anthropic,2026-08,HTML / CSS,1,121,0.0083
+Anthropic,2026-08,IAM,5,121,0.0413
+Anthropic,2026-08,Incident response,8,121,0.0661
+Anthropic,2026-08,Inference,12,121,0.0992
+Anthropic,2026-08,InfiniBand,1,121,0.0083
+Anthropic,2026-08,Java,4,121,0.0331
+Anthropic,2026-08,JavaScript,2,121,0.0165
+Anthropic,2026-08,Kubernetes,5,121,0.0413
+Anthropic,2026-08,LLMs,33,121,0.2727
+Anthropic,2026-08,Linux,5,121,0.0413
+Anthropic,2026-08,Looker,2,121,0.0165
+Anthropic,2026-08,MCP,5,121,0.0413
+Anthropic,2026-08,Machine learning,11,121,0.0909
+Anthropic,2026-08,NCCL,1,121,0.0083
+Anthropic,2026-08,OAuth,3,121,0.0248
+Anthropic,2026-08,Observability,10,121,0.0826
+Anthropic,2026-08,PCB design,1,121,0.0083
+Anthropic,2026-08,PCIe,1,121,0.0083
+Anthropic,2026-08,Physical design,1,121,0.0083
+Anthropic,2026-08,Power BI,4,121,0.0331
+Anthropic,2026-08,Product management,4,121,0.0331
+Anthropic,2026-08,Python,33,121,0.2727
+Anthropic,2026-08,RLHF,2,121,0.0165
+Anthropic,2026-08,RTL,1,121,0.0083
+Anthropic,2026-08,React,6,121,0.0496
+Anthropic,2026-08,Reinforcement learning,4,121,0.0331
+Anthropic,2026-08,Rust,7,121,0.0579
+Anthropic,2026-08,SQL,13,121,0.1074
+Anthropic,2026-08,Salesforce,6,121,0.0496
+Anthropic,2026-08,Security engineering,6,121,0.0496
+Anthropic,2026-08,Signal integrity,2,121,0.0165
+Anthropic,2026-08,Snowflake,1,121,0.0083
+Anthropic,2026-08,Stakeholder management,4,121,0.0331
+Anthropic,2026-08,Statistics,1,121,0.0083
+Anthropic,2026-08,Swift,1,121,0.0083
+Anthropic,2026-08,Tableau,2,121,0.0165
+Anthropic,2026-08,Terraform,3,121,0.0248
+Anthropic,2026-08,Threat modelling,2,121,0.0165
+Anthropic,2026-08,TypeScript,11,121,0.0909
+Anthropic,2026-08,pandas,2,121,0.0165
 Anthropic,2026-09,AI agents,17,146,0.1164
 Anthropic,2026-09,AI safety / alignment,11,146,0.0753
 Anthropic,2026-09,AWS,13,146,0.089
@@ -372,153 +372,208 @@ Anthropic,2026-09,Threat modelling,1,146,0.0068
 Anthropic,2026-09,Transformers,4,146,0.0274
 Anthropic,2026-09,TypeScript,2,146,0.0137
 Anthropic,2026-09,dbt,3,146,0.0205
-Anthropic,2026-10,AI agents,25,176,0.142
-Anthropic,2026-10,AI safety / alignment,22,176,0.125
-Anthropic,2026-10,ASIC,1,176,0.0057
-Anthropic,2026-10,AWS,14,176,0.0795
-Anthropic,2026-10,Airflow,2,176,0.0114
-Anthropic,2026-10,Azure,8,176,0.0455
-Anthropic,2026-10,Bash / Shell,6,176,0.0341
-Anthropic,2026-10,BigQuery,6,176,0.0341
-Anthropic,2026-10,C,1,176,0.0057
-Anthropic,2026-10,C++,6,176,0.0341
-Anthropic,2026-10,CI/CD,6,176,0.0341
-Anthropic,2026-10,Compilers,1,176,0.0057
-Anthropic,2026-10,"Compliance (SOC 2, FedRAMP, ISO)",10,176,0.0568
-Anthropic,2026-10,Cryptography,5,176,0.0284
-Anthropic,2026-10,DFT,1,176,0.0057
-Anthropic,2026-10,DNS,2,176,0.0114
-Anthropic,2026-10,Data warehousing,2,176,0.0114
-Anthropic,2026-10,Deep learning,1,176,0.0057
-Anthropic,2026-10,Distributed systems,8,176,0.0455
-Anthropic,2026-10,Distributed training,3,176,0.017
-Anthropic,2026-10,EDA tools,1,176,0.0057
-Anthropic,2026-10,ETL / ELT,12,176,0.0682
-Anthropic,2026-10,Enterprise sales,13,176,0.0739
-Anthropic,2026-10,Evals,5,176,0.0284
-Anthropic,2026-10,Excel,4,176,0.0227
-Anthropic,2026-10,FPGA,1,176,0.0057
-Anthropic,2026-10,Fine-tuning,1,176,0.0057
-Anthropic,2026-10,Firmware,3,176,0.017
-Anthropic,2026-10,GCP,14,176,0.0795
-Anthropic,2026-10,GPU,13,176,0.0739
-Anthropic,2026-10,Generative AI,3,176,0.017
-Anthropic,2026-10,Git,4,176,0.0227
-Anthropic,2026-10,GitHub,5,176,0.0284
-Anthropic,2026-10,Go,8,176,0.0455
-Anthropic,2026-10,Go-to-market,48,176,0.2727
-Anthropic,2026-10,Grafana,4,176,0.0227
-Anthropic,2026-10,HTML / CSS,1,176,0.0057
-Anthropic,2026-10,IAM,7,176,0.0398
-Anthropic,2026-10,Incident response,9,176,0.0511
-Anthropic,2026-10,Inference,18,176,0.1023
-Anthropic,2026-10,Interpretability,3,176,0.017
-Anthropic,2026-10,Java,3,176,0.017
-Anthropic,2026-10,JavaScript,1,176,0.0057
-Anthropic,2026-10,Kafka,2,176,0.0114
-Anthropic,2026-10,Kernel optimisation,1,176,0.0057
-Anthropic,2026-10,Kubernetes,11,176,0.0625
-Anthropic,2026-10,LLMs,58,176,0.3295
-Anthropic,2026-10,Linux,4,176,0.0227
-Anthropic,2026-10,Looker,1,176,0.0057
-Anthropic,2026-10,MCP,12,176,0.0682
-Anthropic,2026-10,Machine learning,25,176,0.142
-Anthropic,2026-10,NLP,2,176,0.0114
-Anthropic,2026-10,OAuth,2,176,0.0114
-Anthropic,2026-10,Observability,9,176,0.0511
-Anthropic,2026-10,Physical design,2,176,0.0114
-Anthropic,2026-10,Power BI,1,176,0.0057
-Anthropic,2026-10,Product management,4,176,0.0227
-Anthropic,2026-10,Prometheus,4,176,0.0227
-Anthropic,2026-10,Python,46,176,0.2614
-Anthropic,2026-10,R,6,176,0.0341
-Anthropic,2026-10,REST APIs,1,176,0.0057
-Anthropic,2026-10,RTL,1,176,0.0057
-Anthropic,2026-10,React,1,176,0.0057
-Anthropic,2026-10,Reinforcement learning,10,176,0.0568
-Anthropic,2026-10,Rust,9,176,0.0511
-Anthropic,2026-10,SQL,28,176,0.1591
-Anthropic,2026-10,SRE,1,176,0.0057
-Anthropic,2026-10,Salesforce,7,176,0.0398
-Anthropic,2026-10,Security engineering,10,176,0.0568
-Anthropic,2026-10,Snowflake,1,176,0.0057
-Anthropic,2026-10,Stakeholder management,5,176,0.0284
-Anthropic,2026-10,Statistics,6,176,0.0341
-Anthropic,2026-10,Tableau,1,176,0.0057
-Anthropic,2026-10,Terraform,3,176,0.017
-Anthropic,2026-10,Threat modelling,3,176,0.017
-Anthropic,2026-10,Triton,1,176,0.0057
-Anthropic,2026-10,TypeScript,8,176,0.0455
-Anthropic,2026-10,UVM,1,176,0.0057
-Anthropic,2026-10,Vector databases,2,176,0.0114
-Anthropic,2026-10,dbt,2,176,0.0114
-Anthropic,2026-11,AI agents,19,144,0.1319
-Anthropic,2026-11,AI safety / alignment,12,144,0.0833
-Anthropic,2026-11,AWS,20,144,0.1389
-Anthropic,2026-11,Airflow,2,144,0.0139
-Anthropic,2026-11,Ansible,1,144,0.0069
-Anthropic,2026-11,Azure,10,144,0.0694
-Anthropic,2026-11,BGP,1,144,0.0069
-Anthropic,2026-11,BigQuery,5,144,0.0347
-Anthropic,2026-11,C++,2,144,0.0139
-Anthropic,2026-11,CI/CD,3,144,0.0208
-Anthropic,2026-11,Cryptography,1,144,0.0069
-Anthropic,2026-11,Databricks,1,144,0.0069
-Anthropic,2026-11,Deep learning,1,144,0.0069
-Anthropic,2026-11,Distributed systems,6,144,0.0417
-Anthropic,2026-11,Distributed training,4,144,0.0278
-Anthropic,2026-11,ETL / ELT,13,144,0.0903
-Anthropic,2026-11,Embedded systems,1,144,0.0069
-Anthropic,2026-11,Enterprise sales,15,144,0.1042
-Anthropic,2026-11,Evals,22,144,0.1528
-Anthropic,2026-11,Excel,1,144,0.0069
-Anthropic,2026-11,Fine-tuning,4,144,0.0278
-Anthropic,2026-11,Firmware,1,144,0.0069
-Anthropic,2026-11,GCP,21,144,0.1458
-Anthropic,2026-11,GPU,7,144,0.0486
-Anthropic,2026-11,Generative AI,8,144,0.0556
-Anthropic,2026-11,Git,1,144,0.0069
-Anthropic,2026-11,Go,4,144,0.0278
-Anthropic,2026-11,Go-to-market,40,144,0.2778
-Anthropic,2026-11,Grafana,4,144,0.0278
-Anthropic,2026-11,HPC,3,144,0.0208
-Anthropic,2026-11,IAM,1,144,0.0069
-Anthropic,2026-11,Incident response,5,144,0.0347
-Anthropic,2026-11,Inference,12,144,0.0833
-Anthropic,2026-11,Interpretability,1,144,0.0069
-Anthropic,2026-11,JAX,1,144,0.0069
-Anthropic,2026-11,Java,3,144,0.0208
-Anthropic,2026-11,Kubernetes,7,144,0.0486
-Anthropic,2026-11,LLMs,52,144,0.3611
-Anthropic,2026-11,Looker,2,144,0.0139
-Anthropic,2026-11,MCP,7,144,0.0486
-Anthropic,2026-11,Machine learning,22,144,0.1528
-Anthropic,2026-11,NLP,1,144,0.0069
-Anthropic,2026-11,Node.js,1,144,0.0069
-Anthropic,2026-11,Observability,7,144,0.0486
-Anthropic,2026-11,Power BI,1,144,0.0069
-Anthropic,2026-11,Product management,5,144,0.0347
-Anthropic,2026-11,Prometheus,4,144,0.0278
-Anthropic,2026-11,PyTorch,2,144,0.0139
-Anthropic,2026-11,Python,29,144,0.2014
-Anthropic,2026-11,R,1,144,0.0069
-Anthropic,2026-11,RLHF,1,144,0.0069
-Anthropic,2026-11,React,1,144,0.0069
-Anthropic,2026-11,Reinforcement learning,9,144,0.0625
-Anthropic,2026-11,Rust,2,144,0.0139
-Anthropic,2026-11,SQL,14,144,0.0972
-Anthropic,2026-11,Salesforce,14,144,0.0972
-Anthropic,2026-11,Security engineering,5,144,0.0347
-Anthropic,2026-11,Snowflake,1,144,0.0069
-Anthropic,2026-11,Spark,1,144,0.0069
-Anthropic,2026-11,Stakeholder management,6,144,0.0417
-Anthropic,2026-11,Statistics,3,144,0.0208
-Anthropic,2026-11,Tableau,2,144,0.0139
-Anthropic,2026-11,Terraform,3,144,0.0208
-Anthropic,2026-11,Threat modelling,1,144,0.0069
-Anthropic,2026-11,Transformers,1,144,0.0069
-Anthropic,2026-11,TypeScript,3,144,0.0208
-Anthropic,2026-11,dbt,2,144,0.0139
+Anthropic,2026-10,AI agents,25,180,0.1389
+Anthropic,2026-10,AI safety / alignment,22,180,0.1222
+Anthropic,2026-10,ASIC,1,180,0.0056
+Anthropic,2026-10,AWS,14,180,0.0778
+Anthropic,2026-10,Airflow,2,180,0.0111
+Anthropic,2026-10,Azure,8,180,0.0444
+Anthropic,2026-10,Bash / Shell,6,180,0.0333
+Anthropic,2026-10,BigQuery,6,180,0.0333
+Anthropic,2026-10,C,1,180,0.0056
+Anthropic,2026-10,C++,6,180,0.0333
+Anthropic,2026-10,CI/CD,6,180,0.0333
+Anthropic,2026-10,Compilers,1,180,0.0056
+Anthropic,2026-10,"Compliance (SOC 2, FedRAMP, ISO)",10,180,0.0556
+Anthropic,2026-10,Cryptography,5,180,0.0278
+Anthropic,2026-10,DFT,1,180,0.0056
+Anthropic,2026-10,DNS,2,180,0.0111
+Anthropic,2026-10,Data warehousing,2,180,0.0111
+Anthropic,2026-10,Deep learning,1,180,0.0056
+Anthropic,2026-10,Distributed systems,8,180,0.0444
+Anthropic,2026-10,Distributed training,3,180,0.0167
+Anthropic,2026-10,EDA tools,1,180,0.0056
+Anthropic,2026-10,ETL / ELT,12,180,0.0667
+Anthropic,2026-10,Enterprise sales,14,180,0.0778
+Anthropic,2026-10,Evals,5,180,0.0278
+Anthropic,2026-10,Excel,5,180,0.0278
+Anthropic,2026-10,FPGA,1,180,0.0056
+Anthropic,2026-10,Fine-tuning,1,180,0.0056
+Anthropic,2026-10,Firmware,3,180,0.0167
+Anthropic,2026-10,GCP,14,180,0.0778
+Anthropic,2026-10,GPU,13,180,0.0722
+Anthropic,2026-10,Generative AI,3,180,0.0167
+Anthropic,2026-10,Git,4,180,0.0222
+Anthropic,2026-10,GitHub,5,180,0.0278
+Anthropic,2026-10,Go,8,180,0.0444
+Anthropic,2026-10,Go-to-market,48,180,0.2667
+Anthropic,2026-10,Grafana,4,180,0.0222
+Anthropic,2026-10,HTML / CSS,1,180,0.0056
+Anthropic,2026-10,IAM,7,180,0.0389
+Anthropic,2026-10,Incident response,9,180,0.05
+Anthropic,2026-10,Inference,18,180,0.1
+Anthropic,2026-10,Interpretability,3,180,0.0167
+Anthropic,2026-10,Java,3,180,0.0167
+Anthropic,2026-10,JavaScript,1,180,0.0056
+Anthropic,2026-10,Kafka,2,180,0.0111
+Anthropic,2026-10,Kernel optimisation,1,180,0.0056
+Anthropic,2026-10,Kubernetes,11,180,0.0611
+Anthropic,2026-10,LLMs,59,180,0.3278
+Anthropic,2026-10,Linux,4,180,0.0222
+Anthropic,2026-10,Looker,1,180,0.0056
+Anthropic,2026-10,MCP,12,180,0.0667
+Anthropic,2026-10,Machine learning,25,180,0.1389
+Anthropic,2026-10,NLP,2,180,0.0111
+Anthropic,2026-10,OAuth,2,180,0.0111
+Anthropic,2026-10,Observability,9,180,0.05
+Anthropic,2026-10,Physical design,2,180,0.0111
+Anthropic,2026-10,Power BI,1,180,0.0056
+Anthropic,2026-10,Product management,4,180,0.0222
+Anthropic,2026-10,Prometheus,4,180,0.0222
+Anthropic,2026-10,Python,46,180,0.2556
+Anthropic,2026-10,R,6,180,0.0333
+Anthropic,2026-10,REST APIs,1,180,0.0056
+Anthropic,2026-10,RTL,1,180,0.0056
+Anthropic,2026-10,React,1,180,0.0056
+Anthropic,2026-10,Reinforcement learning,10,180,0.0556
+Anthropic,2026-10,Rust,9,180,0.05
+Anthropic,2026-10,SQL,28,180,0.1556
+Anthropic,2026-10,SRE,1,180,0.0056
+Anthropic,2026-10,Salesforce,8,180,0.0444
+Anthropic,2026-10,Security engineering,10,180,0.0556
+Anthropic,2026-10,Snowflake,1,180,0.0056
+Anthropic,2026-10,Stakeholder management,6,180,0.0333
+Anthropic,2026-10,Statistics,6,180,0.0333
+Anthropic,2026-10,Tableau,1,180,0.0056
+Anthropic,2026-10,Terraform,3,180,0.0167
+Anthropic,2026-10,Threat modelling,3,180,0.0167
+Anthropic,2026-10,Triton,1,180,0.0056
+Anthropic,2026-10,TypeScript,8,180,0.0444
+Anthropic,2026-10,UVM,1,180,0.0056
+Anthropic,2026-10,Vector databases,2,180,0.0111
+Anthropic,2026-10,dbt,2,180,0.0111
+Anthropic,2026-11,AI agents,20,146,0.137
+Anthropic,2026-11,AI safety / alignment,12,146,0.0822
+Anthropic,2026-11,AWS,20,146,0.137
+Anthropic,2026-11,Airflow,2,146,0.0137
+Anthropic,2026-11,Ansible,1,146,0.0068
+Anthropic,2026-11,Azure,10,146,0.0685
+Anthropic,2026-11,BGP,1,146,0.0068
+Anthropic,2026-11,Bash / Shell,1,146,0.0068
+Anthropic,2026-11,BigQuery,5,146,0.0342
+Anthropic,2026-11,C++,2,146,0.0137
+Anthropic,2026-11,CI/CD,3,146,0.0205
+Anthropic,2026-11,Cryptography,1,146,0.0068
+Anthropic,2026-11,DNS,1,146,0.0068
+Anthropic,2026-11,Databricks,1,146,0.0068
+Anthropic,2026-11,Deep learning,1,146,0.0068
+Anthropic,2026-11,Distributed systems,6,146,0.0411
+Anthropic,2026-11,Distributed training,4,146,0.0274
+Anthropic,2026-11,ETL / ELT,13,146,0.089
+Anthropic,2026-11,Embedded systems,1,146,0.0068
+Anthropic,2026-11,Enterprise sales,15,146,0.1027
+Anthropic,2026-11,Evals,22,146,0.1507
+Anthropic,2026-11,Excel,1,146,0.0068
+Anthropic,2026-11,Fine-tuning,4,146,0.0274
+Anthropic,2026-11,Firmware,1,146,0.0068
+Anthropic,2026-11,GCP,21,146,0.1438
+Anthropic,2026-11,GPU,7,146,0.0479
+Anthropic,2026-11,Generative AI,8,146,0.0548
+Anthropic,2026-11,Git,1,146,0.0068
+Anthropic,2026-11,GitHub,1,146,0.0068
+Anthropic,2026-11,Go,4,146,0.0274
+Anthropic,2026-11,Go-to-market,41,146,0.2808
+Anthropic,2026-11,Grafana,4,146,0.0274
+Anthropic,2026-11,HPC,3,146,0.0205
+Anthropic,2026-11,IAM,2,146,0.0137
+Anthropic,2026-11,Incident response,5,146,0.0342
+Anthropic,2026-11,Inference,12,146,0.0822
+Anthropic,2026-11,Interpretability,1,146,0.0068
+Anthropic,2026-11,JAX,1,146,0.0068
+Anthropic,2026-11,Java,3,146,0.0205
+Anthropic,2026-11,Kubernetes,7,146,0.0479
+Anthropic,2026-11,LLMs,52,146,0.3562
+Anthropic,2026-11,Looker,2,146,0.0137
+Anthropic,2026-11,MCP,7,146,0.0479
+Anthropic,2026-11,Machine learning,22,146,0.1507
+Anthropic,2026-11,NLP,1,146,0.0068
+Anthropic,2026-11,Node.js,1,146,0.0068
+Anthropic,2026-11,Observability,7,146,0.0479
+Anthropic,2026-11,Power BI,1,146,0.0068
+Anthropic,2026-11,Product management,5,146,0.0342
+Anthropic,2026-11,Prometheus,4,146,0.0274
+Anthropic,2026-11,PyTorch,2,146,0.0137
+Anthropic,2026-11,Python,30,146,0.2055
+Anthropic,2026-11,R,1,146,0.0068
+Anthropic,2026-11,RLHF,1,146,0.0068
+Anthropic,2026-11,React,1,146,0.0068
+Anthropic,2026-11,Reinforcement learning,9,146,0.0616
+Anthropic,2026-11,Rust,2,146,0.0137
+Anthropic,2026-11,SQL,14,146,0.0959
+Anthropic,2026-11,Salesforce,14,146,0.0959
+Anthropic,2026-11,Security engineering,5,146,0.0342
+Anthropic,2026-11,Snowflake,1,146,0.0068
+Anthropic,2026-11,Spark,1,146,0.0068
+Anthropic,2026-11,Stakeholder management,6,146,0.0411
+Anthropic,2026-11,Statistics,3,146,0.0205
+Anthropic,2026-11,Tableau,2,146,0.0137
+Anthropic,2026-11,Terraform,3,146,0.0205
+Anthropic,2026-11,Threat modelling,1,146,0.0068
+Anthropic,2026-11,Transformers,1,146,0.0068
+Anthropic,2026-11,TypeScript,3,146,0.0205
+Anthropic,2026-11,dbt,2,146,0.0137
+Anthropic,2026-12,AI agents,4,91,0.044
+Anthropic,2026-12,AI safety / alignment,9,91,0.0989
+Anthropic,2026-12,ASIC,1,91,0.011
+Anthropic,2026-12,AWS,6,91,0.0659
+Anthropic,2026-12,Azure,2,91,0.022
+Anthropic,2026-12,BigQuery,1,91,0.011
+Anthropic,2026-12,C,1,91,0.011
+Anthropic,2026-12,C++,1,91,0.011
+Anthropic,2026-12,Computer vision,1,91,0.011
+Anthropic,2026-12,Cryptography,2,91,0.022
+Anthropic,2026-12,Distributed systems,3,91,0.033
+Anthropic,2026-12,Distributed training,1,91,0.011
+Anthropic,2026-12,ETL / ELT,1,91,0.011
+Anthropic,2026-12,Embedded systems,1,91,0.011
+Anthropic,2026-12,Enterprise sales,16,91,0.1758
+Anthropic,2026-12,Evals,10,91,0.1099
+Anthropic,2026-12,Fine-tuning,1,91,0.011
+Anthropic,2026-12,Firmware,2,91,0.022
+Anthropic,2026-12,GCP,6,91,0.0659
+Anthropic,2026-12,Generative AI,6,91,0.0659
+Anthropic,2026-12,Go,2,91,0.022
+Anthropic,2026-12,Go-to-market,32,91,0.3516
+Anthropic,2026-12,HPC,1,91,0.011
+Anthropic,2026-12,HTML / CSS,1,91,0.011
+Anthropic,2026-12,IAM,1,91,0.011
+Anthropic,2026-12,Incident response,4,91,0.044
+Anthropic,2026-12,Inference,3,91,0.033
+Anthropic,2026-12,Interpretability,1,91,0.011
+Anthropic,2026-12,Java,2,91,0.022
+Anthropic,2026-12,Kubernetes,1,91,0.011
+Anthropic,2026-12,LLMs,24,91,0.2637
+Anthropic,2026-12,Linux,1,91,0.011
+Anthropic,2026-12,Looker,2,91,0.022
+Anthropic,2026-12,MCP,5,91,0.0549
+Anthropic,2026-12,Machine learning,11,91,0.1209
+Anthropic,2026-12,Observability,1,91,0.011
+Anthropic,2026-12,Physical design,1,91,0.011
+Anthropic,2026-12,PostgreSQL,1,91,0.011
+Anthropic,2026-12,Product management,4,91,0.044
+Anthropic,2026-12,Python,6,91,0.0659
+Anthropic,2026-12,RTL,1,91,0.011
+Anthropic,2026-12,Redis,1,91,0.011
+Anthropic,2026-12,Reinforcement learning,2,91,0.022
+Anthropic,2026-12,Rust,3,91,0.033
+Anthropic,2026-12,SQL,8,91,0.0879
+Anthropic,2026-12,Salesforce,5,91,0.0549
+Anthropic,2026-12,Security engineering,3,91,0.033
+Anthropic,2026-12,SoC,1,91,0.011
+Anthropic,2026-12,Tableau,2,91,0.022
+Anthropic,2026-12,Threat modelling,1,91,0.011
+Anthropic,2026-12,TypeScript,4,91,0.044
+Anthropic,2026-12,Verilog / SystemVerilog,1,91,0.011
 Databricks,2025-10,AI agents,2,21,0.0952
 Databricks,2025-10,AWS,1,21,0.0476
 Databricks,2025-10,Azure,1,21,0.0476
@@ -569,7 +624,7 @@ Databricks,2026-02,Cassandra,1,23,0.0435
 Databricks,2026-02,"Compliance (SOC 2, FedRAMP, ISO)",1,23,0.0435
 Databricks,2026-02,Data warehousing,1,23,0.0435
 Databricks,2026-02,Deep learning,1,23,0.0435
-Databricks,2026-02,Delta Lake,1,23,0.0435
+Databricks,2026-02,Delta Lake,2,23,0.087
 Databricks,2026-02,Distributed systems,6,23,0.2609
 Databricks,2026-02,Distributed training,2,23,0.087
 Databricks,2026-02,Docker,1,23,0.0435
@@ -582,6 +637,7 @@ Databricks,2026-02,Fine-tuning,2,23,0.087
 Databricks,2026-02,GCP,6,23,0.2609
 Databricks,2026-02,GPU,1,23,0.0435
 Databricks,2026-02,Generative AI,3,23,0.1304
+Databricks,2026-02,GitHub,1,23,0.0435
 Databricks,2026-02,Go-to-market,2,23,0.087
 Databricks,2026-02,HTML / CSS,1,23,0.0435
 Databricks,2026-02,Hadoop,2,23,0.087
@@ -593,7 +649,7 @@ Databricks,2026-02,LLMs,4,23,0.1739
 Databricks,2026-02,MCP,1,23,0.0435
 Databricks,2026-02,MEDDPICC / MEDDIC,1,23,0.0435
 Databricks,2026-02,MLOps,2,23,0.087
-Databricks,2026-02,MLflow,1,23,0.0435
+Databricks,2026-02,MLflow,2,23,0.087
 Databricks,2026-02,Machine learning,3,23,0.1304
 Databricks,2026-02,Observability,2,23,0.087
 Databricks,2026-02,PostgreSQL,1,23,0.0435
@@ -607,23 +663,24 @@ Databricks,2026-02,SQL,4,23,0.1739
 Databricks,2026-02,Salesforce,1,23,0.0435
 Databricks,2026-02,Scala,4,23,0.1739
 Databricks,2026-02,Security engineering,2,23,0.087
-Databricks,2026-02,Spark,5,23,0.2174
+Databricks,2026-02,Spark,6,23,0.2609
 Databricks,2026-02,Stakeholder management,1,23,0.0435
 Databricks,2026-02,TensorFlow,1,23,0.0435
-Databricks,2026-02,TypeScript,2,23,0.087
+Databricks,2026-02,TypeScript,1,23,0.0435
 Databricks,2026-02,Vector databases,3,23,0.1304
 Databricks,2026-03,AI agents,4,41,0.0976
-Databricks,2026-03,AWS,21,41,0.5122
-Databricks,2026-03,Azure,23,41,0.561
+Databricks,2026-03,AWS,20,41,0.4878
+Databricks,2026-03,Azure,22,41,0.5366
+Databricks,2026-03,BigQuery,1,41,0.0244
 Databricks,2026-03,C++,1,41,0.0244
-Databricks,2026-03,CI/CD,15,41,0.3659
+Databricks,2026-03,CI/CD,14,41,0.3415
 Databricks,2026-03,Data warehousing,8,41,0.1951
 Databricks,2026-03,Delta Lake,5,41,0.122
 Databricks,2026-03,Distributed systems,10,41,0.2439
-Databricks,2026-03,ETL / ELT,16,41,0.3902
+Databricks,2026-03,ETL / ELT,15,41,0.3659
 Databricks,2026-03,Enterprise sales,1,41,0.0244
 Databricks,2026-03,Fine-tuning,1,41,0.0244
-Databricks,2026-03,GCP,21,41,0.5122
+Databricks,2026-03,GCP,20,41,0.4878
 Databricks,2026-03,GPU,3,41,0.0732
 Databricks,2026-03,Generative AI,4,41,0.0976
 Databricks,2026-03,Go,1,41,0.0244
@@ -631,13 +688,13 @@ Databricks,2026-03,Go-to-market,3,41,0.0732
 Databricks,2026-03,HTML / CSS,1,41,0.0244
 Databricks,2026-03,Hadoop,1,41,0.0244
 Databricks,2026-03,Inference,1,41,0.0244
-Databricks,2026-03,Java,3,41,0.0732
+Databricks,2026-03,Java,4,41,0.0976
 Databricks,2026-03,JavaScript,15,41,0.3659
 Databricks,2026-03,Kafka,1,41,0.0244
 Databricks,2026-03,LLMs,1,41,0.0244
 Databricks,2026-03,MCP,1,41,0.0244
 Databricks,2026-03,MEDDPICC / MEDDIC,1,41,0.0244
-Databricks,2026-03,MLOps,16,41,0.3902
+Databricks,2026-03,MLOps,15,41,0.3659
 Databricks,2026-03,MLflow,3,41,0.0732
 Databricks,2026-03,Machine learning,2,41,0.0488
 Databricks,2026-03,Microservices,1,41,0.0244
@@ -654,9 +711,10 @@ Databricks,2026-03,Rust,2,41,0.0488
 Databricks,2026-03,SQL,4,41,0.0976
 Databricks,2026-03,SRE,2,41,0.0488
 Databricks,2026-03,Salesforce,2,41,0.0488
-Databricks,2026-03,Scala,21,41,0.5122
-Databricks,2026-03,Spark,21,41,0.5122
-Databricks,2026-03,Stakeholder management,1,41,0.0244
+Databricks,2026-03,Scala,20,41,0.4878
+Databricks,2026-03,Snowflake,1,41,0.0244
+Databricks,2026-03,Spark,20,41,0.4878
+Databricks,2026-03,Stakeholder management,2,41,0.0488
 Databricks,2026-03,Statistics,1,41,0.0244
 Databricks,2026-03,TypeScript,14,41,0.3415
 Databricks,2026-03,Vector databases,3,41,0.0732
@@ -788,150 +846,150 @@ Databricks,2026-05,TypeScript,1,29,0.0345
 Databricks,2026-05,Vector databases,1,29,0.0345
 Databricks,2026-05,pandas,1,29,0.0345
 Databricks,2026-05,scikit-learn,1,29,0.0345
-Databricks,2026-06,AI agents,14,71,0.1972
-Databricks,2026-06,AWS,43,71,0.6056
-Databricks,2026-06,Azure,42,71,0.5915
-Databricks,2026-06,Bash / Shell,3,71,0.0423
-Databricks,2026-06,C++,1,71,0.0141
-Databricks,2026-06,CI/CD,11,71,0.1549
-Databricks,2026-06,Data warehousing,29,71,0.4085
-Databricks,2026-06,Delta Lake,2,71,0.0282
-Databricks,2026-06,Distributed systems,11,71,0.1549
-Databricks,2026-06,Docker,3,71,0.0423
-Databricks,2026-06,ETL / ELT,25,71,0.3521
-Databricks,2026-06,Elasticsearch,1,71,0.0141
-Databricks,2026-06,Enterprise sales,4,71,0.0563
-Databricks,2026-06,Fine-tuning,5,71,0.0704
-Databricks,2026-06,GCP,42,71,0.5915
-Databricks,2026-06,GPU,3,71,0.0423
-Databricks,2026-06,Generative AI,6,71,0.0845
-Databricks,2026-06,Go,3,71,0.0423
-Databricks,2026-06,Go-to-market,27,71,0.3803
-Databricks,2026-06,Grafana,1,71,0.0141
-Databricks,2026-06,GraphQL,1,71,0.0141
-Databricks,2026-06,HPC,2,71,0.0282
-Databricks,2026-06,Hadoop,1,71,0.0141
-Databricks,2026-06,Hugging Face,3,71,0.0423
-Databricks,2026-06,Incident response,1,71,0.0141
-Databricks,2026-06,Inference,2,71,0.0282
-Databricks,2026-06,Java,9,71,0.1268
-Databricks,2026-06,JavaScript,9,71,0.1268
-Databricks,2026-06,Kafka,1,71,0.0141
-Databricks,2026-06,Kubernetes,3,71,0.0423
-Databricks,2026-06,LLMs,7,71,0.0986
-Databricks,2026-06,LangChain,5,71,0.0704
-Databricks,2026-06,Linux,3,71,0.0423
-Databricks,2026-06,MCP,2,71,0.0282
-Databricks,2026-06,MEDDPICC / MEDDIC,4,71,0.0563
-Databricks,2026-06,MLOps,11,71,0.1549
-Databricks,2026-06,MLflow,1,71,0.0141
-Databricks,2026-06,Machine learning,4,71,0.0563
-Databricks,2026-06,Microservices,17,71,0.2394
-Databricks,2026-06,MySQL,15,71,0.2113
-Databricks,2026-06,Node.js,1,71,0.0141
-Databricks,2026-06,OLTP,20,71,0.2817
-Databricks,2026-06,Observability,9,71,0.1268
-Databricks,2026-06,PostgreSQL,15,71,0.2113
-Databricks,2026-06,Product management,20,71,0.2817
-Databricks,2026-06,Prometheus,1,71,0.0141
-Databricks,2026-06,PyTorch,1,71,0.0141
-Databricks,2026-06,Python,27,71,0.3803
-Databricks,2026-06,R,2,71,0.0282
-Databricks,2026-06,RAG,7,71,0.0986
-Databricks,2026-06,React,1,71,0.0141
-Databricks,2026-06,Recommender systems,1,71,0.0141
-Databricks,2026-06,SQL,12,71,0.169
-Databricks,2026-06,SRE,1,71,0.0141
-Databricks,2026-06,Salesforce,2,71,0.0282
-Databricks,2026-06,Scala,16,71,0.2254
-Databricks,2026-06,Snowflake,1,71,0.0141
-Databricks,2026-06,Spark,18,71,0.2535
-Databricks,2026-06,Stakeholder management,2,71,0.0282
-Databricks,2026-06,Statistics,4,71,0.0563
-Databricks,2026-06,Terraform,2,71,0.0282
-Databricks,2026-06,TypeScript,10,71,0.1408
-Databricks,2026-06,Vector databases,4,71,0.0563
-Databricks,2026-06,pandas,1,71,0.0141
-Databricks,2026-06,scikit-learn,1,71,0.0141
-Databricks,2026-07,AI agents,8,60,0.1333
-Databricks,2026-07,AWS,24,60,0.4
-Databricks,2026-07,Azure,25,60,0.4167
-Databricks,2026-07,CI/CD,16,60,0.2667
-Databricks,2026-07,"Compliance (SOC 2, FedRAMP, ISO)",1,60,0.0167
-Databricks,2026-07,Data warehousing,11,60,0.1833
-Databricks,2026-07,Delta Lake,3,60,0.05
-Databricks,2026-07,Distributed systems,8,60,0.1333
-Databricks,2026-07,ETL / ELT,17,60,0.2833
-Databricks,2026-07,Enterprise sales,3,60,0.05
-Databricks,2026-07,Fine-tuning,1,60,0.0167
-Databricks,2026-07,GCP,24,60,0.4
-Databricks,2026-07,GPU,1,60,0.0167
-Databricks,2026-07,Generative AI,5,60,0.0833
-Databricks,2026-07,Git,1,60,0.0167
-Databricks,2026-07,GitHub,1,60,0.0167
-Databricks,2026-07,Go,1,60,0.0167
-Databricks,2026-07,Go-to-market,5,60,0.0833
-Databricks,2026-07,Hadoop,2,60,0.0333
-Databricks,2026-07,Hugging Face,1,60,0.0167
-Databricks,2026-07,Incident response,2,60,0.0333
-Databricks,2026-07,Inference,2,60,0.0333
-Databricks,2026-07,Java,10,60,0.1667
-Databricks,2026-07,JavaScript,13,60,0.2167
-Databricks,2026-07,Kafka,3,60,0.05
-Databricks,2026-07,Kubernetes,1,60,0.0167
-Databricks,2026-07,LLMs,9,60,0.15
-Databricks,2026-07,LangChain,1,60,0.0167
-Databricks,2026-07,MCP,1,60,0.0167
-Databricks,2026-07,MEDDPICC / MEDDIC,5,60,0.0833
-Databricks,2026-07,MLOps,13,60,0.2167
-Databricks,2026-07,MLflow,3,60,0.05
-Databricks,2026-07,Machine learning,7,60,0.1167
-Databricks,2026-07,Microservices,3,60,0.05
-Databricks,2026-07,MySQL,1,60,0.0167
-Databricks,2026-07,Node.js,1,60,0.0167
-Databricks,2026-07,OLTP,4,60,0.0667
-Databricks,2026-07,Observability,5,60,0.0833
-Databricks,2026-07,PostgreSQL,3,60,0.05
-Databricks,2026-07,Product management,6,60,0.1
-Databricks,2026-07,PyTorch,1,60,0.0167
-Databricks,2026-07,Python,27,60,0.45
-Databricks,2026-07,R,2,60,0.0333
-Databricks,2026-07,RAG,2,60,0.0333
-Databricks,2026-07,Ray,1,60,0.0167
-Databricks,2026-07,React,1,60,0.0167
-Databricks,2026-07,Rust,2,60,0.0333
-Databricks,2026-07,SGLang,1,60,0.0167
-Databricks,2026-07,SQL,9,60,0.15
-Databricks,2026-07,Salesforce,3,60,0.05
-Databricks,2026-07,Scala,22,60,0.3667
-Databricks,2026-07,Snowflake,1,60,0.0167
-Databricks,2026-07,Spark,22,60,0.3667
-Databricks,2026-07,Stakeholder management,5,60,0.0833
-Databricks,2026-07,Statistics,3,60,0.05
-Databricks,2026-07,Tableau,2,60,0.0333
-Databricks,2026-07,TypeScript,14,60,0.2333
-Databricks,2026-07,Vector databases,2,60,0.0333
-Databricks,2026-07,vLLM,1,60,0.0167
+Databricks,2026-06,AI agents,14,72,0.1944
+Databricks,2026-06,AWS,43,72,0.5972
+Databricks,2026-06,Azure,42,72,0.5833
+Databricks,2026-06,Bash / Shell,3,72,0.0417
+Databricks,2026-06,C++,1,72,0.0139
+Databricks,2026-06,CI/CD,11,72,0.1528
+Databricks,2026-06,Data warehousing,29,72,0.4028
+Databricks,2026-06,Delta Lake,2,72,0.0278
+Databricks,2026-06,Distributed systems,11,72,0.1528
+Databricks,2026-06,Docker,3,72,0.0417
+Databricks,2026-06,ETL / ELT,25,72,0.3472
+Databricks,2026-06,Elasticsearch,1,72,0.0139
+Databricks,2026-06,Enterprise sales,5,72,0.0694
+Databricks,2026-06,Fine-tuning,5,72,0.0694
+Databricks,2026-06,GCP,42,72,0.5833
+Databricks,2026-06,GPU,3,72,0.0417
+Databricks,2026-06,Generative AI,6,72,0.0833
+Databricks,2026-06,Go,3,72,0.0417
+Databricks,2026-06,Go-to-market,28,72,0.3889
+Databricks,2026-06,Grafana,1,72,0.0139
+Databricks,2026-06,GraphQL,1,72,0.0139
+Databricks,2026-06,HPC,2,72,0.0278
+Databricks,2026-06,Hadoop,1,72,0.0139
+Databricks,2026-06,Hugging Face,3,72,0.0417
+Databricks,2026-06,Incident response,1,72,0.0139
+Databricks,2026-06,Inference,2,72,0.0278
+Databricks,2026-06,Java,9,72,0.125
+Databricks,2026-06,JavaScript,9,72,0.125
+Databricks,2026-06,Kafka,1,72,0.0139
+Databricks,2026-06,Kubernetes,3,72,0.0417
+Databricks,2026-06,LLMs,7,72,0.0972
+Databricks,2026-06,LangChain,5,72,0.0694
+Databricks,2026-06,Linux,3,72,0.0417
+Databricks,2026-06,MCP,2,72,0.0278
+Databricks,2026-06,MEDDPICC / MEDDIC,4,72,0.0556
+Databricks,2026-06,MLOps,11,72,0.1528
+Databricks,2026-06,MLflow,1,72,0.0139
+Databricks,2026-06,Machine learning,4,72,0.0556
+Databricks,2026-06,Microservices,18,72,0.25
+Databricks,2026-06,MySQL,15,72,0.2083
+Databricks,2026-06,Node.js,1,72,0.0139
+Databricks,2026-06,OLTP,20,72,0.2778
+Databricks,2026-06,Observability,9,72,0.125
+Databricks,2026-06,PostgreSQL,15,72,0.2083
+Databricks,2026-06,Product management,20,72,0.2778
+Databricks,2026-06,Prometheus,1,72,0.0139
+Databricks,2026-06,PyTorch,1,72,0.0139
+Databricks,2026-06,Python,27,72,0.375
+Databricks,2026-06,R,2,72,0.0278
+Databricks,2026-06,RAG,7,72,0.0972
+Databricks,2026-06,React,1,72,0.0139
+Databricks,2026-06,Recommender systems,1,72,0.0139
+Databricks,2026-06,SQL,12,72,0.1667
+Databricks,2026-06,SRE,1,72,0.0139
+Databricks,2026-06,Salesforce,2,72,0.0278
+Databricks,2026-06,Scala,16,72,0.2222
+Databricks,2026-06,Snowflake,1,72,0.0139
+Databricks,2026-06,Spark,18,72,0.25
+Databricks,2026-06,Stakeholder management,2,72,0.0278
+Databricks,2026-06,Statistics,4,72,0.0556
+Databricks,2026-06,Terraform,2,72,0.0278
+Databricks,2026-06,TypeScript,10,72,0.1389
+Databricks,2026-06,Vector databases,4,72,0.0556
+Databricks,2026-06,pandas,1,72,0.0139
+Databricks,2026-06,scikit-learn,1,72,0.0139
+Databricks,2026-07,AI agents,8,61,0.1311
+Databricks,2026-07,AWS,24,61,0.3934
+Databricks,2026-07,Azure,25,61,0.4098
+Databricks,2026-07,CI/CD,16,61,0.2623
+Databricks,2026-07,"Compliance (SOC 2, FedRAMP, ISO)",1,61,0.0164
+Databricks,2026-07,Data warehousing,11,61,0.1803
+Databricks,2026-07,Delta Lake,3,61,0.0492
+Databricks,2026-07,Distributed systems,8,61,0.1311
+Databricks,2026-07,ETL / ELT,17,61,0.2787
+Databricks,2026-07,Enterprise sales,3,61,0.0492
+Databricks,2026-07,Fine-tuning,1,61,0.0164
+Databricks,2026-07,GCP,24,61,0.3934
+Databricks,2026-07,GPU,1,61,0.0164
+Databricks,2026-07,Generative AI,5,61,0.082
+Databricks,2026-07,Git,1,61,0.0164
+Databricks,2026-07,GitHub,1,61,0.0164
+Databricks,2026-07,Go,1,61,0.0164
+Databricks,2026-07,Go-to-market,6,61,0.0984
+Databricks,2026-07,Hadoop,2,61,0.0328
+Databricks,2026-07,Hugging Face,1,61,0.0164
+Databricks,2026-07,Incident response,2,61,0.0328
+Databricks,2026-07,Inference,2,61,0.0328
+Databricks,2026-07,Java,10,61,0.1639
+Databricks,2026-07,JavaScript,13,61,0.2131
+Databricks,2026-07,Kafka,3,61,0.0492
+Databricks,2026-07,Kubernetes,1,61,0.0164
+Databricks,2026-07,LLMs,9,61,0.1475
+Databricks,2026-07,LangChain,1,61,0.0164
+Databricks,2026-07,MCP,1,61,0.0164
+Databricks,2026-07,MEDDPICC / MEDDIC,5,61,0.082
+Databricks,2026-07,MLOps,13,61,0.2131
+Databricks,2026-07,MLflow,3,61,0.0492
+Databricks,2026-07,Machine learning,7,61,0.1148
+Databricks,2026-07,Microservices,3,61,0.0492
+Databricks,2026-07,MySQL,1,61,0.0164
+Databricks,2026-07,Node.js,1,61,0.0164
+Databricks,2026-07,OLTP,4,61,0.0656
+Databricks,2026-07,Observability,5,61,0.082
+Databricks,2026-07,PostgreSQL,3,61,0.0492
+Databricks,2026-07,Product management,6,61,0.0984
+Databricks,2026-07,PyTorch,1,61,0.0164
+Databricks,2026-07,Python,27,61,0.4426
+Databricks,2026-07,R,2,61,0.0328
+Databricks,2026-07,RAG,2,61,0.0328
+Databricks,2026-07,Ray,1,61,0.0164
+Databricks,2026-07,React,1,61,0.0164
+Databricks,2026-07,Rust,2,61,0.0328
+Databricks,2026-07,SGLang,1,61,0.0164
+Databricks,2026-07,SQL,9,61,0.1475
+Databricks,2026-07,Salesforce,3,61,0.0492
+Databricks,2026-07,Scala,22,61,0.3607
+Databricks,2026-07,Snowflake,1,61,0.0164
+Databricks,2026-07,Spark,22,61,0.3607
+Databricks,2026-07,Stakeholder management,5,61,0.082
+Databricks,2026-07,Statistics,3,61,0.0492
+Databricks,2026-07,Tableau,2,61,0.0328
+Databricks,2026-07,TypeScript,14,61,0.2295
+Databricks,2026-07,Vector databases,2,61,0.0328
+Databricks,2026-07,vLLM,1,61,0.0164
 Databricks,2026-08,AI agents,20,106,0.1887
-Databricks,2026-08,AWS,48,106,0.4528
-Databricks,2026-08,Azure,43,106,0.4057
-Databricks,2026-08,BigQuery,2,106,0.0189
+Databricks,2026-08,AWS,47,106,0.4434
+Databricks,2026-08,Azure,42,106,0.3962
+Databricks,2026-08,BigQuery,3,106,0.0283
 Databricks,2026-08,C++,1,106,0.0094
-Databricks,2026-08,CI/CD,15,106,0.1415
+Databricks,2026-08,CI/CD,14,106,0.1321
 Databricks,2026-08,Cassandra,3,106,0.0283
 Databricks,2026-08,"Compliance (SOC 2, FedRAMP, ISO)",1,106,0.0094
 Databricks,2026-08,Data warehousing,41,106,0.3868
 Databricks,2026-08,Deep learning,2,106,0.0189
-Databricks,2026-08,Delta Lake,15,106,0.1415
+Databricks,2026-08,Delta Lake,16,106,0.1509
 Databricks,2026-08,Distributed systems,7,106,0.066
 Databricks,2026-08,Docker,1,106,0.0094
 Databricks,2026-08,ETL / ELT,22,106,0.2075
 Databricks,2026-08,Enterprise sales,8,106,0.0755
 Databricks,2026-08,Excel,1,106,0.0094
 Databricks,2026-08,Fine-tuning,4,106,0.0377
-Databricks,2026-08,GCP,42,106,0.3962
+Databricks,2026-08,GCP,41,106,0.3868
 Databricks,2026-08,GPU,2,106,0.0189
-Databricks,2026-08,Generative AI,16,106,0.1509
+Databricks,2026-08,Generative AI,17,106,0.1604
 Databricks,2026-08,Git,1,106,0.0094
 Databricks,2026-08,GitHub,2,106,0.0189
 Databricks,2026-08,Go-to-market,20,106,0.1887
@@ -942,17 +1000,17 @@ Databricks,2026-08,Hugging Face,4,106,0.0377
 Databricks,2026-08,IAM,1,106,0.0094
 Databricks,2026-08,Incident response,2,106,0.0189
 Databricks,2026-08,Inference,2,106,0.0189
-Databricks,2026-08,Java,13,106,0.1226
+Databricks,2026-08,Java,14,106,0.1321
 Databricks,2026-08,JavaScript,12,106,0.1132
 Databricks,2026-08,Kafka,3,106,0.0283
 Databricks,2026-08,Kubernetes,2,106,0.0189
-Databricks,2026-08,LLMs,9,106,0.0849
+Databricks,2026-08,LLMs,10,106,0.0943
 Databricks,2026-08,LangChain,5,106,0.0472
 Databricks,2026-08,Linux,3,106,0.0283
 Databricks,2026-08,MCP,1,106,0.0094
 Databricks,2026-08,MEDDPICC / MEDDIC,5,106,0.0472
-Databricks,2026-08,MLOps,15,106,0.1415
-Databricks,2026-08,MLflow,12,106,0.1132
+Databricks,2026-08,MLOps,14,106,0.1321
+Databricks,2026-08,MLflow,13,106,0.1226
 Databricks,2026-08,Machine learning,27,106,0.2547
 Databricks,2026-08,Microservices,3,106,0.0283
 Databricks,2026-08,MySQL,2,106,0.0189
@@ -972,10 +1030,10 @@ Databricks,2026-08,React,1,106,0.0094
 Databricks,2026-08,SQL,31,106,0.2925
 Databricks,2026-08,SRE,1,106,0.0094
 Databricks,2026-08,Salesforce,11,106,0.1038
-Databricks,2026-08,Scala,28,106,0.2642
-Databricks,2026-08,Snowflake,19,106,0.1792
-Databricks,2026-08,Spark,44,106,0.4151
-Databricks,2026-08,Stakeholder management,6,106,0.0566
+Databricks,2026-08,Scala,27,106,0.2547
+Databricks,2026-08,Snowflake,20,106,0.1887
+Databricks,2026-08,Spark,43,106,0.4057
+Databricks,2026-08,Stakeholder management,7,106,0.066
 Databricks,2026-08,Statistics,3,106,0.0283
 Databricks,2026-08,TensorFlow,2,106,0.0189
 Databricks,2026-08,Terraform,2,106,0.0189
@@ -1083,7 +1141,7 @@ Databricks,2026-10,Generative AI,14,196,0.0714
 Databricks,2026-10,Git,1,196,0.0051
 Databricks,2026-10,GitHub,2,196,0.0102
 Databricks,2026-10,Go,2,196,0.0102
-Databricks,2026-10,Go-to-market,35,196,0.1786
+Databricks,2026-10,Go-to-market,36,196,0.1837
 Databricks,2026-10,Grafana,2,196,0.0102
 Databricks,2026-10,HPC,1,196,0.0051
 Databricks,2026-10,Hadoop,9,196,0.0459
@@ -1108,7 +1166,7 @@ Databricks,2026-10,OAuth,3,196,0.0153
 Databricks,2026-10,OLTP,11,196,0.0561
 Databricks,2026-10,Observability,9,196,0.0459
 Databricks,2026-10,PostgreSQL,8,196,0.0408
-Databricks,2026-10,Product management,15,196,0.0765
+Databricks,2026-10,Product management,16,196,0.0816
 Databricks,2026-10,Prometheus,2,196,0.0102
 Databricks,2026-10,PyTorch,5,196,0.0255
 Databricks,2026-10,Python,80,196,0.4082
@@ -1130,74 +1188,111 @@ Databricks,2026-10,TypeScript,7,196,0.0357
 Databricks,2026-10,Vector databases,7,196,0.0357
 Databricks,2026-10,pandas,3,196,0.0153
 Databricks,2026-10,scikit-learn,3,196,0.0153
-Databricks,2026-11,AI agents,24,168,0.1429
-Databricks,2026-11,AWS,78,168,0.4643
-Databricks,2026-11,Azure,71,168,0.4226
-Databricks,2026-11,C++,3,168,0.0179
-Databricks,2026-11,CI/CD,8,168,0.0476
-Databricks,2026-11,"Compliance (SOC 2, FedRAMP, ISO)",1,168,0.006
-Databricks,2026-11,Data warehousing,46,168,0.2738
-Databricks,2026-11,Deep learning,1,168,0.006
-Databricks,2026-11,Delta Lake,18,168,0.1071
-Databricks,2026-11,Distributed systems,21,168,0.125
-Databricks,2026-11,Docker,4,168,0.0238
-Databricks,2026-11,ETL / ELT,25,168,0.1488
-Databricks,2026-11,Enterprise sales,18,168,0.1071
-Databricks,2026-11,Evals,2,168,0.0119
-Databricks,2026-11,Excel,2,168,0.0119
-Databricks,2026-11,Fine-tuning,7,168,0.0417
-Databricks,2026-11,GCP,67,168,0.3988
-Databricks,2026-11,GPU,3,168,0.0179
-Databricks,2026-11,Generative AI,31,168,0.1845
-Databricks,2026-11,Git,1,168,0.006
-Databricks,2026-11,GitHub,1,168,0.006
-Databricks,2026-11,Go,2,168,0.0119
-Databricks,2026-11,Go-to-market,34,168,0.2024
-Databricks,2026-11,Hadoop,8,168,0.0476
-Databricks,2026-11,Hugging Face,7,168,0.0417
-Databricks,2026-11,IAM,3,168,0.0179
-Databricks,2026-11,Incident response,2,168,0.0119
-Databricks,2026-11,Inference,1,168,0.006
-Databricks,2026-11,Java,16,168,0.0952
-Databricks,2026-11,JavaScript,5,168,0.0298
-Databricks,2026-11,Kafka,9,168,0.0536
-Databricks,2026-11,Kubernetes,5,168,0.0298
-Databricks,2026-11,LLMs,12,168,0.0714
-Databricks,2026-11,LangChain,7,168,0.0417
-Databricks,2026-11,MCP,5,168,0.0298
-Databricks,2026-11,MEDDPICC / MEDDIC,13,168,0.0774
-Databricks,2026-11,MLOps,14,168,0.0833
-Databricks,2026-11,MLflow,12,168,0.0714
-Databricks,2026-11,Machine learning,34,168,0.2024
-Databricks,2026-11,Microservices,3,168,0.0179
-Databricks,2026-11,MySQL,2,168,0.0119
-Databricks,2026-11,OAuth,4,168,0.0238
-Databricks,2026-11,OLTP,4,168,0.0238
-Databricks,2026-11,Observability,8,168,0.0476
-Databricks,2026-11,PostgreSQL,2,168,0.0119
-Databricks,2026-11,Product management,8,168,0.0476
-Databricks,2026-11,PyTorch,8,168,0.0476
-Databricks,2026-11,Python,66,168,0.3929
-Databricks,2026-11,RAG,8,168,0.0476
-Databricks,2026-11,RLHF,1,168,0.006
-Databricks,2026-11,React,2,168,0.0119
-Databricks,2026-11,Reinforcement learning,1,168,0.006
-Databricks,2026-11,Rust,1,168,0.006
-Databricks,2026-11,SQL,61,168,0.3631
-Databricks,2026-11,Salesforce,21,168,0.125
-Databricks,2026-11,Scala,16,168,0.0952
-Databricks,2026-11,Security engineering,2,168,0.0119
-Databricks,2026-11,Snowflake,31,168,0.1845
-Databricks,2026-11,Spark,47,168,0.2798
-Databricks,2026-11,Stakeholder management,10,168,0.0595
-Databricks,2026-11,Statistics,10,168,0.0595
-Databricks,2026-11,Tableau,1,168,0.006
-Databricks,2026-11,TensorFlow,3,168,0.0179
-Databricks,2026-11,Terraform,7,168,0.0417
-Databricks,2026-11,TypeScript,7,168,0.0417
-Databricks,2026-11,Vector databases,1,168,0.006
-Databricks,2026-11,pandas,9,168,0.0536
-Databricks,2026-11,scikit-learn,9,168,0.0536
+Databricks,2026-11,AI agents,24,171,0.1404
+Databricks,2026-11,AWS,77,171,0.4503
+Databricks,2026-11,Azure,70,171,0.4094
+Databricks,2026-11,BigQuery,1,171,0.0058
+Databricks,2026-11,C++,3,171,0.0175
+Databricks,2026-11,CI/CD,7,171,0.0409
+Databricks,2026-11,"Compliance (SOC 2, FedRAMP, ISO)",1,171,0.0058
+Databricks,2026-11,Data warehousing,46,171,0.269
+Databricks,2026-11,Deep learning,1,171,0.0058
+Databricks,2026-11,Delta Lake,19,171,0.1111
+Databricks,2026-11,Distributed systems,21,171,0.1228
+Databricks,2026-11,Docker,4,171,0.0234
+Databricks,2026-11,ETL / ELT,25,171,0.1462
+Databricks,2026-11,Enterprise sales,20,171,0.117
+Databricks,2026-11,Evals,2,171,0.0117
+Databricks,2026-11,Excel,2,171,0.0117
+Databricks,2026-11,Fine-tuning,7,171,0.0409
+Databricks,2026-11,GCP,66,171,0.386
+Databricks,2026-11,GPU,3,171,0.0175
+Databricks,2026-11,Generative AI,32,171,0.1871
+Databricks,2026-11,Git,1,171,0.0058
+Databricks,2026-11,GitHub,1,171,0.0058
+Databricks,2026-11,Go,2,171,0.0117
+Databricks,2026-11,Go-to-market,35,171,0.2047
+Databricks,2026-11,Hadoop,8,171,0.0468
+Databricks,2026-11,Hugging Face,7,171,0.0409
+Databricks,2026-11,IAM,3,171,0.0175
+Databricks,2026-11,Incident response,2,171,0.0117
+Databricks,2026-11,Inference,1,171,0.0058
+Databricks,2026-11,Java,17,171,0.0994
+Databricks,2026-11,JavaScript,5,171,0.0292
+Databricks,2026-11,Kafka,9,171,0.0526
+Databricks,2026-11,Kubernetes,5,171,0.0292
+Databricks,2026-11,LLMs,12,171,0.0702
+Databricks,2026-11,LangChain,7,171,0.0409
+Databricks,2026-11,MCP,5,171,0.0292
+Databricks,2026-11,MEDDPICC / MEDDIC,13,171,0.076
+Databricks,2026-11,MLOps,13,171,0.076
+Databricks,2026-11,MLflow,12,171,0.0702
+Databricks,2026-11,Machine learning,35,171,0.2047
+Databricks,2026-11,Microservices,3,171,0.0175
+Databricks,2026-11,MySQL,2,171,0.0117
+Databricks,2026-11,OAuth,4,171,0.0234
+Databricks,2026-11,OLTP,4,171,0.0234
+Databricks,2026-11,Observability,8,171,0.0468
+Databricks,2026-11,PostgreSQL,2,171,0.0117
+Databricks,2026-11,Product management,8,171,0.0468
+Databricks,2026-11,PyTorch,8,171,0.0468
+Databricks,2026-11,Python,66,171,0.386
+Databricks,2026-11,RAG,8,171,0.0468
+Databricks,2026-11,RLHF,1,171,0.0058
+Databricks,2026-11,React,2,171,0.0117
+Databricks,2026-11,Reinforcement learning,1,171,0.0058
+Databricks,2026-11,Rust,1,171,0.0058
+Databricks,2026-11,SQL,61,171,0.3567
+Databricks,2026-11,Salesforce,23,171,0.1345
+Databricks,2026-11,Scala,15,171,0.0877
+Databricks,2026-11,Security engineering,2,171,0.0117
+Databricks,2026-11,Snowflake,32,171,0.1871
+Databricks,2026-11,Spark,48,171,0.2807
+Databricks,2026-11,Stakeholder management,11,171,0.0643
+Databricks,2026-11,Statistics,10,171,0.0585
+Databricks,2026-11,Tableau,1,171,0.0058
+Databricks,2026-11,TensorFlow,3,171,0.0175
+Databricks,2026-11,Terraform,7,171,0.0409
+Databricks,2026-11,TypeScript,7,171,0.0409
+Databricks,2026-11,Vector databases,1,171,0.0058
+Databricks,2026-11,pandas,9,171,0.0526
+Databricks,2026-11,scikit-learn,9,171,0.0526
+Databricks,2026-12,AI agents,7,31,0.2258
+Databricks,2026-12,AWS,16,31,0.5161
+Databricks,2026-12,Azure,15,31,0.4839
+Databricks,2026-12,BigQuery,1,31,0.0323
+Databricks,2026-12,CI/CD,1,31,0.0323
+Databricks,2026-12,Cassandra,2,31,0.0645
+Databricks,2026-12,Cryptography,1,31,0.0323
+Databricks,2026-12,Data warehousing,11,31,0.3548
+Databricks,2026-12,Delta Lake,6,31,0.1935
+Databricks,2026-12,ETL / ELT,9,31,0.2903
+Databricks,2026-12,Enterprise sales,3,31,0.0968
+Databricks,2026-12,Excel,2,31,0.0645
+Databricks,2026-12,GCP,15,31,0.4839
+Databricks,2026-12,Generative AI,1,31,0.0323
+Databricks,2026-12,Go-to-market,7,31,0.2258
+Databricks,2026-12,Hadoop,5,31,0.1613
+Databricks,2026-12,Java,4,31,0.129
+Databricks,2026-12,JavaScript,3,31,0.0968
+Databricks,2026-12,Kafka,4,31,0.129
+Databricks,2026-12,LLMs,1,31,0.0323
+Databricks,2026-12,MEDDPICC / MEDDIC,1,31,0.0323
+Databricks,2026-12,MLOps,4,31,0.129
+Databricks,2026-12,MLflow,5,31,0.1613
+Databricks,2026-12,Machine learning,5,31,0.1613
+Databricks,2026-12,Python,11,31,0.3548
+Databricks,2026-12,R,2,31,0.0645
+Databricks,2026-12,SQL,15,31,0.4839
+Databricks,2026-12,Salesforce,10,31,0.3226
+Databricks,2026-12,Scala,3,31,0.0968
+Databricks,2026-12,Security engineering,1,31,0.0323
+Databricks,2026-12,Snowflake,4,31,0.129
+Databricks,2026-12,Spark,13,31,0.4194
+Databricks,2026-12,Stakeholder management,1,31,0.0323
+Databricks,2026-12,Tableau,1,31,0.0323
+Databricks,2026-12,Threat modelling,1,31,0.0323
+Databricks,2026-12,TypeScript,3,31,0.0968
 NVIDIA,2026-04,AI agents,4,37,0.1081
 NVIDIA,2026-04,ASIC,3,37,0.0811
 NVIDIA,2026-04,Ansible,1,37,0.027
@@ -2253,321 +2348,363 @@ OpenAI,2026-07,Threat modelling,2,50,0.04
 OpenAI,2026-07,Triton,1,50,0.02
 OpenAI,2026-07,TypeScript,6,50,0.12
 OpenAI,2026-07,vLLM,1,50,0.02
-OpenAI,2026-08,AI agents,21,107,0.1963
-OpenAI,2026-08,AI safety / alignment,7,107,0.0654
-OpenAI,2026-08,AWS,3,107,0.028
-OpenAI,2026-08,Ansible,1,107,0.0093
-OpenAI,2026-08,Azure,1,107,0.0093
-OpenAI,2026-08,BGP,1,107,0.0093
-OpenAI,2026-08,Bash / Shell,2,107,0.0187
-OpenAI,2026-08,C,1,107,0.0093
-OpenAI,2026-08,C++,6,107,0.0561
-OpenAI,2026-08,CI/CD,2,107,0.0187
-OpenAI,2026-08,Compilers,2,107,0.0187
-OpenAI,2026-08,"Compliance (SOC 2, FedRAMP, ISO)",4,107,0.0374
-OpenAI,2026-08,Computer vision,1,107,0.0093
-OpenAI,2026-08,DFT,1,107,0.0093
-OpenAI,2026-08,Deep learning,3,107,0.028
-OpenAI,2026-08,Distributed systems,16,107,0.1495
-OpenAI,2026-08,Distributed training,3,107,0.028
-OpenAI,2026-08,ETL / ELT,3,107,0.028
-OpenAI,2026-08,Ethernet,2,107,0.0187
-OpenAI,2026-08,Evals,10,107,0.0935
-OpenAI,2026-08,Fine-tuning,2,107,0.0187
-OpenAI,2026-08,Firmware,6,107,0.0561
-OpenAI,2026-08,GPU,3,107,0.028
-OpenAI,2026-08,Generative AI,3,107,0.028
-OpenAI,2026-08,Git,2,107,0.0187
-OpenAI,2026-08,Go,8,107,0.0748
-OpenAI,2026-08,Go-to-market,38,107,0.3551
-OpenAI,2026-08,Grafana,1,107,0.0093
-OpenAI,2026-08,HPC,1,107,0.0093
-OpenAI,2026-08,IAM,2,107,0.0187
-OpenAI,2026-08,Incident response,16,107,0.1495
-OpenAI,2026-08,Inference,10,107,0.0935
-OpenAI,2026-08,Interpretability,2,107,0.0187
-OpenAI,2026-08,JavaScript,8,107,0.0748
-OpenAI,2026-08,Kubernetes,2,107,0.0187
-OpenAI,2026-08,LLMs,15,107,0.1402
-OpenAI,2026-08,MCP,1,107,0.0093
-OpenAI,2026-08,Machine learning,10,107,0.0935
-OpenAI,2026-08,MySQL,1,107,0.0093
-OpenAI,2026-08,NCCL,1,107,0.0093
-OpenAI,2026-08,Network protocols,1,107,0.0093
-OpenAI,2026-08,OAuth,1,107,0.0093
-OpenAI,2026-08,OSPF,1,107,0.0093
-OpenAI,2026-08,Observability,21,107,0.1963
-OpenAI,2026-08,PCB design,2,107,0.0187
-OpenAI,2026-08,PCIe,1,107,0.0093
-OpenAI,2026-08,PostgreSQL,1,107,0.0093
-OpenAI,2026-08,Product management,12,107,0.1121
-OpenAI,2026-08,PyTorch,3,107,0.028
-OpenAI,2026-08,Python,32,107,0.2991
-OpenAI,2026-08,R,2,107,0.0187
-OpenAI,2026-08,RAG,1,107,0.0093
-OpenAI,2026-08,RDMA,1,107,0.0093
-OpenAI,2026-08,RLHF,1,107,0.0093
-OpenAI,2026-08,React,2,107,0.0187
-OpenAI,2026-08,Reinforcement learning,7,107,0.0654
-OpenAI,2026-08,Rust,10,107,0.0935
-OpenAI,2026-08,SGLang,1,107,0.0093
-OpenAI,2026-08,SQL,8,107,0.0748
-OpenAI,2026-08,SRE,3,107,0.028
-OpenAI,2026-08,Salesforce,2,107,0.0187
-OpenAI,2026-08,Security engineering,2,107,0.0187
-OpenAI,2026-08,Signal integrity,1,107,0.0093
-OpenAI,2026-08,Stakeholder management,1,107,0.0093
-OpenAI,2026-08,Statistics,5,107,0.0467
-OpenAI,2026-08,TensorFlow,2,107,0.0187
-OpenAI,2026-08,Terraform,1,107,0.0093
-OpenAI,2026-08,Threat modelling,1,107,0.0093
-OpenAI,2026-08,Transformers,2,107,0.0187
-OpenAI,2026-08,TypeScript,5,107,0.0467
-OpenAI,2026-08,vLLM,1,107,0.0093
-OpenAI,2026-09,AI agents,27,184,0.1467
-OpenAI,2026-09,AI safety / alignment,6,184,0.0326
-OpenAI,2026-09,ASIC,2,184,0.0109
-OpenAI,2026-09,AWS,3,184,0.0163
-OpenAI,2026-09,Azure,3,184,0.0163
-OpenAI,2026-09,BGP,1,184,0.0054
-OpenAI,2026-09,Bash / Shell,2,184,0.0109
-OpenAI,2026-09,C++,3,184,0.0163
-OpenAI,2026-09,CI/CD,6,184,0.0326
-OpenAI,2026-09,Cryptography,2,184,0.0109
-OpenAI,2026-09,DFT,2,184,0.0109
-OpenAI,2026-09,DGX,1,184,0.0054
-OpenAI,2026-09,DNS,3,184,0.0163
-OpenAI,2026-09,Data warehousing,4,184,0.0217
-OpenAI,2026-09,Deep learning,2,184,0.0109
-OpenAI,2026-09,Distributed systems,29,184,0.1576
-OpenAI,2026-09,Distributed training,3,184,0.0163
-OpenAI,2026-09,EDA tools,3,184,0.0163
-OpenAI,2026-09,ETL / ELT,7,184,0.038
-OpenAI,2026-09,Embedded systems,4,184,0.0217
-OpenAI,2026-09,Enterprise sales,7,184,0.038
-OpenAI,2026-09,Ethernet,2,184,0.0109
-OpenAI,2026-09,Evals,12,184,0.0652
-OpenAI,2026-09,Excel,1,184,0.0054
-OpenAI,2026-09,Fine-tuning,1,184,0.0054
-OpenAI,2026-09,Firmware,5,184,0.0272
-OpenAI,2026-09,GCP,2,184,0.0109
-OpenAI,2026-09,GPU,6,184,0.0326
-OpenAI,2026-09,Generative AI,7,184,0.038
-OpenAI,2026-09,Git,1,184,0.0054
-OpenAI,2026-09,GitHub,2,184,0.0109
-OpenAI,2026-09,Go,3,184,0.0163
-OpenAI,2026-09,Go-to-market,66,184,0.3587
-OpenAI,2026-09,Grafana,1,184,0.0054
-OpenAI,2026-09,HPC,7,184,0.038
-OpenAI,2026-09,IAM,3,184,0.0163
-OpenAI,2026-09,Incident response,13,184,0.0707
-OpenAI,2026-09,Inference,8,184,0.0435
-OpenAI,2026-09,Interpretability,1,184,0.0054
-OpenAI,2026-09,JavaScript,31,184,0.1685
-OpenAI,2026-09,Kafka,1,184,0.0054
-OpenAI,2026-09,Kotlin,2,184,0.0109
-OpenAI,2026-09,Kubernetes,5,184,0.0272
-OpenAI,2026-09,LLMs,18,184,0.0978
-OpenAI,2026-09,Linux,5,184,0.0272
-OpenAI,2026-09,MCP,1,184,0.0054
-OpenAI,2026-09,Machine learning,6,184,0.0326
-OpenAI,2026-09,MySQL,1,184,0.0054
-OpenAI,2026-09,OAuth,1,184,0.0054
-OpenAI,2026-09,OSPF,1,184,0.0054
-OpenAI,2026-09,Observability,27,184,0.1467
-OpenAI,2026-09,PCB design,1,184,0.0054
-OpenAI,2026-09,PCIe,1,184,0.0054
-OpenAI,2026-09,Physical design,3,184,0.0163
-OpenAI,2026-09,PostgreSQL,1,184,0.0054
-OpenAI,2026-09,Product management,11,184,0.0598
-OpenAI,2026-09,Prometheus,1,184,0.0054
-OpenAI,2026-09,PyTorch,1,184,0.0054
-OpenAI,2026-09,Python,50,184,0.2717
-OpenAI,2026-09,RDMA,1,184,0.0054
-OpenAI,2026-09,REST APIs,2,184,0.0109
-OpenAI,2026-09,RTL,3,184,0.0163
-OpenAI,2026-09,React,2,184,0.0109
-OpenAI,2026-09,Reinforcement learning,3,184,0.0163
-OpenAI,2026-09,RoCE,1,184,0.0054
-OpenAI,2026-09,Rust,4,184,0.0217
-OpenAI,2026-09,SQL,13,184,0.0707
-OpenAI,2026-09,SRE,1,184,0.0054
-OpenAI,2026-09,Salesforce,1,184,0.0054
-OpenAI,2026-09,Scala,1,184,0.0054
-OpenAI,2026-09,Security engineering,1,184,0.0054
-OpenAI,2026-09,Signal integrity,1,184,0.0054
-OpenAI,2026-09,Spark,2,184,0.0109
-OpenAI,2026-09,Stakeholder management,9,184,0.0489
-OpenAI,2026-09,Statistics,3,184,0.0163
-OpenAI,2026-09,Tableau,1,184,0.0054
-OpenAI,2026-09,Tcl,1,184,0.0054
-OpenAI,2026-09,TensorFlow,1,184,0.0054
-OpenAI,2026-09,Terraform,2,184,0.0109
-OpenAI,2026-09,Threat modelling,1,184,0.0054
-OpenAI,2026-09,TypeScript,13,184,0.0707
-OpenAI,2026-09,Verilog / SystemVerilog,2,184,0.0109
-OpenAI,2026-10,AI agents,32,211,0.1517
-OpenAI,2026-10,AI safety / alignment,8,211,0.0379
-OpenAI,2026-10,ASIC,1,211,0.0047
-OpenAI,2026-10,AWS,3,211,0.0142
-OpenAI,2026-10,Airflow,2,211,0.0095
-OpenAI,2026-10,Ansible,1,211,0.0047
-OpenAI,2026-10,Azure,2,211,0.0095
-OpenAI,2026-10,BGP,1,211,0.0047
-OpenAI,2026-10,Bash / Shell,1,211,0.0047
-OpenAI,2026-10,C++,4,211,0.019
-OpenAI,2026-10,CI/CD,4,211,0.019
-OpenAI,2026-10,Compilers,1,211,0.0047
-OpenAI,2026-10,"Compliance (SOC 2, FedRAMP, ISO)",3,211,0.0142
-OpenAI,2026-10,Cryptography,1,211,0.0047
-OpenAI,2026-10,DNS,2,211,0.0095
-OpenAI,2026-10,Data warehousing,2,211,0.0095
-OpenAI,2026-10,Distributed systems,15,211,0.0711
-OpenAI,2026-10,Distributed training,2,211,0.0095
-OpenAI,2026-10,Docker,3,211,0.0142
-OpenAI,2026-10,ETL / ELT,10,211,0.0474
-OpenAI,2026-10,Elasticsearch,1,211,0.0047
-OpenAI,2026-10,Embedded systems,3,211,0.0142
-OpenAI,2026-10,Enterprise sales,3,211,0.0142
-OpenAI,2026-10,Ethernet,5,211,0.0237
-OpenAI,2026-10,Evals,13,211,0.0616
-OpenAI,2026-10,Excel,1,211,0.0047
-OpenAI,2026-10,Fine-tuning,1,211,0.0047
-OpenAI,2026-10,Firmware,6,211,0.0284
-OpenAI,2026-10,GCP,2,211,0.0095
-OpenAI,2026-10,GPU,3,211,0.0142
-OpenAI,2026-10,Generative AI,8,211,0.0379
-OpenAI,2026-10,Go,7,211,0.0332
-OpenAI,2026-10,Go-to-market,53,211,0.2512
-OpenAI,2026-10,HPC,2,211,0.0095
-OpenAI,2026-10,Hadoop,1,211,0.0047
-OpenAI,2026-10,IAM,2,211,0.0095
-OpenAI,2026-10,Incident response,11,211,0.0521
-OpenAI,2026-10,Inference,13,211,0.0616
-OpenAI,2026-10,Interpretability,1,211,0.0047
-OpenAI,2026-10,Java,3,211,0.0142
-OpenAI,2026-10,JavaScript,14,211,0.0664
-OpenAI,2026-10,Kafka,2,211,0.0095
-OpenAI,2026-10,Kotlin,1,211,0.0047
-OpenAI,2026-10,Kubernetes,4,211,0.019
-OpenAI,2026-10,LLMs,16,211,0.0758
-OpenAI,2026-10,Linux,1,211,0.0047
-OpenAI,2026-10,MATLAB,2,211,0.0095
-OpenAI,2026-10,MCP,5,211,0.0237
-OpenAI,2026-10,Machine learning,11,211,0.0521
-OpenAI,2026-10,Microservices,1,211,0.0047
-OpenAI,2026-10,OAuth,3,211,0.0142
-OpenAI,2026-10,Observability,18,211,0.0853
-OpenAI,2026-10,PCB design,4,211,0.019
-OpenAI,2026-10,PCIe,2,211,0.0095
-OpenAI,2026-10,Physical design,1,211,0.0047
-OpenAI,2026-10,PostgreSQL,1,211,0.0047
-OpenAI,2026-10,Product management,11,211,0.0521
-OpenAI,2026-10,PyTorch,1,211,0.0047
-OpenAI,2026-10,Python,37,211,0.1754
-OpenAI,2026-10,REST APIs,1,211,0.0047
-OpenAI,2026-10,RLHF,1,211,0.0047
-OpenAI,2026-10,RTL,1,211,0.0047
-OpenAI,2026-10,React,3,211,0.0142
-OpenAI,2026-10,Recommender systems,1,211,0.0047
-OpenAI,2026-10,Redis,1,211,0.0047
-OpenAI,2026-10,Reinforcement learning,2,211,0.0095
-OpenAI,2026-10,Rust,6,211,0.0284
-OpenAI,2026-10,SQL,10,211,0.0474
-OpenAI,2026-10,SRE,1,211,0.0047
-OpenAI,2026-10,Salesforce,3,211,0.0142
-OpenAI,2026-10,Scala,1,211,0.0047
-OpenAI,2026-10,Security engineering,4,211,0.019
-OpenAI,2026-10,Signal integrity,4,211,0.019
-OpenAI,2026-10,SoC,2,211,0.0095
-OpenAI,2026-10,Spark,4,211,0.019
-OpenAI,2026-10,Stakeholder management,9,211,0.0427
-OpenAI,2026-10,Statistics,9,211,0.0427
-OpenAI,2026-10,TCP/IP,3,211,0.0142
-OpenAI,2026-10,TensorFlow,1,211,0.0047
-OpenAI,2026-10,Terraform,2,211,0.0095
-OpenAI,2026-10,TypeScript,8,211,0.0379
-OpenAI,2026-10,Verilog / SystemVerilog,1,211,0.0047
-OpenAI,2026-10,dbt,1,211,0.0047
-OpenAI,2026-10,gRPC,1,211,0.0047
-OpenAI,2026-10,scikit-learn,1,211,0.0047
-OpenAI,2026-11,AI agents,42,326,0.1288
-OpenAI,2026-11,AI safety / alignment,8,326,0.0245
-OpenAI,2026-11,ASIC,2,326,0.0061
-OpenAI,2026-11,AWS,5,326,0.0153
-OpenAI,2026-11,Airflow,2,326,0.0061
-OpenAI,2026-11,Azure,5,326,0.0153
-OpenAI,2026-11,BigQuery,1,326,0.0031
-OpenAI,2026-11,C,2,326,0.0061
-OpenAI,2026-11,C++,5,326,0.0153
-OpenAI,2026-11,CI/CD,8,326,0.0245
-OpenAI,2026-11,Compilers,1,326,0.0031
-OpenAI,2026-11,Data warehousing,6,326,0.0184
-OpenAI,2026-11,Databricks,3,326,0.0092
-OpenAI,2026-11,Deep learning,1,326,0.0031
-OpenAI,2026-11,Distributed systems,14,326,0.0429
-OpenAI,2026-11,Distributed training,4,326,0.0123
-OpenAI,2026-11,EDA tools,2,326,0.0061
-OpenAI,2026-11,ETL / ELT,10,326,0.0307
-OpenAI,2026-11,Embedded systems,7,326,0.0215
-OpenAI,2026-11,Enterprise sales,22,326,0.0675
-OpenAI,2026-11,Ethernet,2,326,0.0061
-OpenAI,2026-11,Evals,16,326,0.0491
-OpenAI,2026-11,Excel,1,326,0.0031
-OpenAI,2026-11,Fine-tuning,1,326,0.0031
-OpenAI,2026-11,Firmware,10,326,0.0307
-OpenAI,2026-11,GCP,5,326,0.0153
-OpenAI,2026-11,GPU,8,326,0.0245
-OpenAI,2026-11,Generative AI,10,326,0.0307
-OpenAI,2026-11,Git,2,326,0.0061
-OpenAI,2026-11,GitHub,3,326,0.0092
-OpenAI,2026-11,Go,1,326,0.0031
-OpenAI,2026-11,Go-to-market,117,326,0.3589
-OpenAI,2026-11,HPC,4,326,0.0123
-OpenAI,2026-11,HTML / CSS,1,326,0.0031
-OpenAI,2026-11,IAM,6,326,0.0184
-OpenAI,2026-11,Incident response,11,326,0.0337
-OpenAI,2026-11,Inference,11,326,0.0337
-OpenAI,2026-11,JavaScript,18,326,0.0552
-OpenAI,2026-11,Kafka,3,326,0.0092
-OpenAI,2026-11,Kernel optimisation,1,326,0.0031
-OpenAI,2026-11,Kotlin,2,326,0.0061
-OpenAI,2026-11,Kubernetes,5,326,0.0153
-OpenAI,2026-11,LLMs,20,326,0.0613
-OpenAI,2026-11,Linux,3,326,0.0092
-OpenAI,2026-11,MCP,1,326,0.0031
-OpenAI,2026-11,Machine learning,8,326,0.0245
-OpenAI,2026-11,MySQL,1,326,0.0031
-OpenAI,2026-11,Node.js,1,326,0.0031
-OpenAI,2026-11,OAuth,1,326,0.0031
-OpenAI,2026-11,Observability,27,326,0.0828
-OpenAI,2026-11,Physical design,2,326,0.0061
-OpenAI,2026-11,PostgreSQL,1,326,0.0031
-OpenAI,2026-11,Product management,16,326,0.0491
-OpenAI,2026-11,Python,36,326,0.1104
-OpenAI,2026-11,R,1,326,0.0031
-OpenAI,2026-11,RAG,1,326,0.0031
-OpenAI,2026-11,RLHF,1,326,0.0031
-OpenAI,2026-11,RTL,4,326,0.0123
-OpenAI,2026-11,React,2,326,0.0061
-OpenAI,2026-11,Recommender systems,1,326,0.0031
-OpenAI,2026-11,Reinforcement learning,9,326,0.0276
-OpenAI,2026-11,Rust,5,326,0.0153
-OpenAI,2026-11,SQL,21,326,0.0644
-OpenAI,2026-11,SRE,4,326,0.0123
-OpenAI,2026-11,Salesforce,1,326,0.0031
-OpenAI,2026-11,Scala,1,326,0.0031
-OpenAI,2026-11,Security engineering,7,326,0.0215
-OpenAI,2026-11,Slurm,1,326,0.0031
-OpenAI,2026-11,Snowflake,1,326,0.0031
-OpenAI,2026-11,SoC,2,326,0.0061
-OpenAI,2026-11,Spark,5,326,0.0153
-OpenAI,2026-11,Stakeholder management,10,326,0.0307
-OpenAI,2026-11,Statistics,3,326,0.0092
-OpenAI,2026-11,Swift,1,326,0.0031
-OpenAI,2026-11,TCP/IP,1,326,0.0031
-OpenAI,2026-11,Terraform,3,326,0.0092
-OpenAI,2026-11,Threat modelling,5,326,0.0153
-OpenAI,2026-11,TypeScript,9,326,0.0276
-OpenAI,2026-11,Verilog / SystemVerilog,2,326,0.0061
-OpenAI,2026-11,dbt,1,326,0.0031
+OpenAI,2026-08,AI agents,21,106,0.1981
+OpenAI,2026-08,AI safety / alignment,7,106,0.066
+OpenAI,2026-08,AWS,3,106,0.0283
+OpenAI,2026-08,Ansible,1,106,0.0094
+OpenAI,2026-08,Azure,1,106,0.0094
+OpenAI,2026-08,BGP,1,106,0.0094
+OpenAI,2026-08,Bash / Shell,2,106,0.0189
+OpenAI,2026-08,C,1,106,0.0094
+OpenAI,2026-08,C++,6,106,0.0566
+OpenAI,2026-08,CI/CD,2,106,0.0189
+OpenAI,2026-08,Compilers,2,106,0.0189
+OpenAI,2026-08,"Compliance (SOC 2, FedRAMP, ISO)",4,106,0.0377
+OpenAI,2026-08,Computer vision,1,106,0.0094
+OpenAI,2026-08,DFT,1,106,0.0094
+OpenAI,2026-08,Deep learning,3,106,0.0283
+OpenAI,2026-08,Distributed systems,16,106,0.1509
+OpenAI,2026-08,Distributed training,3,106,0.0283
+OpenAI,2026-08,ETL / ELT,3,106,0.0283
+OpenAI,2026-08,Ethernet,2,106,0.0189
+OpenAI,2026-08,Evals,10,106,0.0943
+OpenAI,2026-08,Fine-tuning,2,106,0.0189
+OpenAI,2026-08,Firmware,6,106,0.0566
+OpenAI,2026-08,GPU,3,106,0.0283
+OpenAI,2026-08,Generative AI,3,106,0.0283
+OpenAI,2026-08,Git,2,106,0.0189
+OpenAI,2026-08,Go,8,106,0.0755
+OpenAI,2026-08,Go-to-market,37,106,0.3491
+OpenAI,2026-08,Grafana,1,106,0.0094
+OpenAI,2026-08,HPC,1,106,0.0094
+OpenAI,2026-08,IAM,2,106,0.0189
+OpenAI,2026-08,Incident response,16,106,0.1509
+OpenAI,2026-08,Inference,10,106,0.0943
+OpenAI,2026-08,Interpretability,2,106,0.0189
+OpenAI,2026-08,JavaScript,7,106,0.066
+OpenAI,2026-08,Kubernetes,2,106,0.0189
+OpenAI,2026-08,LLMs,14,106,0.1321
+OpenAI,2026-08,MCP,1,106,0.0094
+OpenAI,2026-08,Machine learning,10,106,0.0943
+OpenAI,2026-08,MySQL,1,106,0.0094
+OpenAI,2026-08,NCCL,1,106,0.0094
+OpenAI,2026-08,Network protocols,1,106,0.0094
+OpenAI,2026-08,OAuth,1,106,0.0094
+OpenAI,2026-08,OSPF,1,106,0.0094
+OpenAI,2026-08,Observability,21,106,0.1981
+OpenAI,2026-08,PCB design,2,106,0.0189
+OpenAI,2026-08,PCIe,1,106,0.0094
+OpenAI,2026-08,PostgreSQL,1,106,0.0094
+OpenAI,2026-08,Product management,12,106,0.1132
+OpenAI,2026-08,PyTorch,3,106,0.0283
+OpenAI,2026-08,Python,31,106,0.2925
+OpenAI,2026-08,R,2,106,0.0189
+OpenAI,2026-08,RAG,1,106,0.0094
+OpenAI,2026-08,RDMA,1,106,0.0094
+OpenAI,2026-08,RLHF,1,106,0.0094
+OpenAI,2026-08,React,2,106,0.0189
+OpenAI,2026-08,Reinforcement learning,7,106,0.066
+OpenAI,2026-08,Rust,10,106,0.0943
+OpenAI,2026-08,SGLang,1,106,0.0094
+OpenAI,2026-08,SQL,8,106,0.0755
+OpenAI,2026-08,SRE,3,106,0.0283
+OpenAI,2026-08,Salesforce,2,106,0.0189
+OpenAI,2026-08,Security engineering,2,106,0.0189
+OpenAI,2026-08,Signal integrity,1,106,0.0094
+OpenAI,2026-08,Stakeholder management,1,106,0.0094
+OpenAI,2026-08,Statistics,5,106,0.0472
+OpenAI,2026-08,TensorFlow,2,106,0.0189
+OpenAI,2026-08,Terraform,1,106,0.0094
+OpenAI,2026-08,Threat modelling,1,106,0.0094
+OpenAI,2026-08,Transformers,2,106,0.0189
+OpenAI,2026-08,TypeScript,5,106,0.0472
+OpenAI,2026-08,vLLM,1,106,0.0094
+OpenAI,2026-09,AI agents,27,183,0.1475
+OpenAI,2026-09,AI safety / alignment,6,183,0.0328
+OpenAI,2026-09,ASIC,2,183,0.0109
+OpenAI,2026-09,AWS,3,183,0.0164
+OpenAI,2026-09,Azure,3,183,0.0164
+OpenAI,2026-09,BGP,1,183,0.0055
+OpenAI,2026-09,Bash / Shell,2,183,0.0109
+OpenAI,2026-09,C++,3,183,0.0164
+OpenAI,2026-09,CI/CD,6,183,0.0328
+OpenAI,2026-09,Cryptography,2,183,0.0109
+OpenAI,2026-09,DFT,2,183,0.0109
+OpenAI,2026-09,DGX,1,183,0.0055
+OpenAI,2026-09,DNS,3,183,0.0164
+OpenAI,2026-09,Data warehousing,4,183,0.0219
+OpenAI,2026-09,Deep learning,2,183,0.0109
+OpenAI,2026-09,Distributed systems,29,183,0.1585
+OpenAI,2026-09,Distributed training,3,183,0.0164
+OpenAI,2026-09,EDA tools,3,183,0.0164
+OpenAI,2026-09,ETL / ELT,7,183,0.0383
+OpenAI,2026-09,Embedded systems,4,183,0.0219
+OpenAI,2026-09,Enterprise sales,7,183,0.0383
+OpenAI,2026-09,Ethernet,2,183,0.0109
+OpenAI,2026-09,Evals,12,183,0.0656
+OpenAI,2026-09,Excel,1,183,0.0055
+OpenAI,2026-09,Fine-tuning,1,183,0.0055
+OpenAI,2026-09,Firmware,5,183,0.0273
+OpenAI,2026-09,GCP,2,183,0.0109
+OpenAI,2026-09,GPU,6,183,0.0328
+OpenAI,2026-09,Generative AI,7,183,0.0383
+OpenAI,2026-09,Git,1,183,0.0055
+OpenAI,2026-09,GitHub,2,183,0.0109
+OpenAI,2026-09,Go,3,183,0.0164
+OpenAI,2026-09,Go-to-market,66,183,0.3607
+OpenAI,2026-09,Grafana,1,183,0.0055
+OpenAI,2026-09,HPC,7,183,0.0383
+OpenAI,2026-09,IAM,3,183,0.0164
+OpenAI,2026-09,Incident response,13,183,0.071
+OpenAI,2026-09,Inference,8,183,0.0437
+OpenAI,2026-09,Interpretability,1,183,0.0055
+OpenAI,2026-09,JavaScript,31,183,0.1694
+OpenAI,2026-09,Kafka,1,183,0.0055
+OpenAI,2026-09,Kotlin,2,183,0.0109
+OpenAI,2026-09,Kubernetes,5,183,0.0273
+OpenAI,2026-09,LLMs,18,183,0.0984
+OpenAI,2026-09,Linux,5,183,0.0273
+OpenAI,2026-09,MCP,1,183,0.0055
+OpenAI,2026-09,Machine learning,6,183,0.0328
+OpenAI,2026-09,MySQL,1,183,0.0055
+OpenAI,2026-09,OAuth,1,183,0.0055
+OpenAI,2026-09,OSPF,1,183,0.0055
+OpenAI,2026-09,Observability,27,183,0.1475
+OpenAI,2026-09,PCB design,1,183,0.0055
+OpenAI,2026-09,PCIe,1,183,0.0055
+OpenAI,2026-09,Physical design,3,183,0.0164
+OpenAI,2026-09,PostgreSQL,1,183,0.0055
+OpenAI,2026-09,Product management,11,183,0.0601
+OpenAI,2026-09,Prometheus,1,183,0.0055
+OpenAI,2026-09,PyTorch,1,183,0.0055
+OpenAI,2026-09,Python,50,183,0.2732
+OpenAI,2026-09,RDMA,1,183,0.0055
+OpenAI,2026-09,REST APIs,2,183,0.0109
+OpenAI,2026-09,RTL,3,183,0.0164
+OpenAI,2026-09,React,2,183,0.0109
+OpenAI,2026-09,Reinforcement learning,3,183,0.0164
+OpenAI,2026-09,RoCE,1,183,0.0055
+OpenAI,2026-09,Rust,4,183,0.0219
+OpenAI,2026-09,SQL,13,183,0.071
+OpenAI,2026-09,SRE,1,183,0.0055
+OpenAI,2026-09,Salesforce,1,183,0.0055
+OpenAI,2026-09,Scala,1,183,0.0055
+OpenAI,2026-09,Security engineering,1,183,0.0055
+OpenAI,2026-09,Signal integrity,1,183,0.0055
+OpenAI,2026-09,Spark,2,183,0.0109
+OpenAI,2026-09,Stakeholder management,9,183,0.0492
+OpenAI,2026-09,Statistics,3,183,0.0164
+OpenAI,2026-09,Tableau,1,183,0.0055
+OpenAI,2026-09,Tcl,1,183,0.0055
+OpenAI,2026-09,TensorFlow,1,183,0.0055
+OpenAI,2026-09,Terraform,2,183,0.0109
+OpenAI,2026-09,Threat modelling,1,183,0.0055
+OpenAI,2026-09,TypeScript,13,183,0.071
+OpenAI,2026-09,Verilog / SystemVerilog,2,183,0.0109
+OpenAI,2026-10,AI agents,31,208,0.149
+OpenAI,2026-10,AI safety / alignment,8,208,0.0385
+OpenAI,2026-10,ASIC,1,208,0.0048
+OpenAI,2026-10,AWS,3,208,0.0144
+OpenAI,2026-10,Airflow,2,208,0.0096
+OpenAI,2026-10,Ansible,1,208,0.0048
+OpenAI,2026-10,Azure,2,208,0.0096
+OpenAI,2026-10,BGP,1,208,0.0048
+OpenAI,2026-10,Bash / Shell,1,208,0.0048
+OpenAI,2026-10,C++,4,208,0.0192
+OpenAI,2026-10,CI/CD,4,208,0.0192
+OpenAI,2026-10,Compilers,1,208,0.0048
+OpenAI,2026-10,"Compliance (SOC 2, FedRAMP, ISO)",3,208,0.0144
+OpenAI,2026-10,Cryptography,1,208,0.0048
+OpenAI,2026-10,DNS,2,208,0.0096
+OpenAI,2026-10,Data warehousing,2,208,0.0096
+OpenAI,2026-10,Distributed systems,15,208,0.0721
+OpenAI,2026-10,Distributed training,2,208,0.0096
+OpenAI,2026-10,Docker,3,208,0.0144
+OpenAI,2026-10,ETL / ELT,10,208,0.0481
+OpenAI,2026-10,Elasticsearch,1,208,0.0048
+OpenAI,2026-10,Embedded systems,3,208,0.0144
+OpenAI,2026-10,Enterprise sales,3,208,0.0144
+OpenAI,2026-10,Ethernet,5,208,0.024
+OpenAI,2026-10,Evals,12,208,0.0577
+OpenAI,2026-10,Excel,1,208,0.0048
+OpenAI,2026-10,Fine-tuning,1,208,0.0048
+OpenAI,2026-10,Firmware,6,208,0.0288
+OpenAI,2026-10,GCP,2,208,0.0096
+OpenAI,2026-10,GPU,3,208,0.0144
+OpenAI,2026-10,Generative AI,8,208,0.0385
+OpenAI,2026-10,Go,7,208,0.0337
+OpenAI,2026-10,Go-to-market,53,208,0.2548
+OpenAI,2026-10,HPC,2,208,0.0096
+OpenAI,2026-10,Hadoop,1,208,0.0048
+OpenAI,2026-10,IAM,2,208,0.0096
+OpenAI,2026-10,Incident response,11,208,0.0529
+OpenAI,2026-10,Inference,12,208,0.0577
+OpenAI,2026-10,Interpretability,1,208,0.0048
+OpenAI,2026-10,Java,3,208,0.0144
+OpenAI,2026-10,JavaScript,14,208,0.0673
+OpenAI,2026-10,Kafka,2,208,0.0096
+OpenAI,2026-10,Kotlin,1,208,0.0048
+OpenAI,2026-10,Kubernetes,4,208,0.0192
+OpenAI,2026-10,LLMs,15,208,0.0721
+OpenAI,2026-10,Linux,1,208,0.0048
+OpenAI,2026-10,MATLAB,2,208,0.0096
+OpenAI,2026-10,MCP,5,208,0.024
+OpenAI,2026-10,Machine learning,9,208,0.0433
+OpenAI,2026-10,Microservices,1,208,0.0048
+OpenAI,2026-10,OAuth,3,208,0.0144
+OpenAI,2026-10,Observability,18,208,0.0865
+OpenAI,2026-10,PCB design,4,208,0.0192
+OpenAI,2026-10,PCIe,2,208,0.0096
+OpenAI,2026-10,Physical design,1,208,0.0048
+OpenAI,2026-10,PostgreSQL,1,208,0.0048
+OpenAI,2026-10,Product management,11,208,0.0529
+OpenAI,2026-10,PyTorch,1,208,0.0048
+OpenAI,2026-10,Python,37,208,0.1779
+OpenAI,2026-10,REST APIs,1,208,0.0048
+OpenAI,2026-10,RLHF,1,208,0.0048
+OpenAI,2026-10,RTL,1,208,0.0048
+OpenAI,2026-10,React,3,208,0.0144
+OpenAI,2026-10,Recommender systems,1,208,0.0048
+OpenAI,2026-10,Redis,1,208,0.0048
+OpenAI,2026-10,Reinforcement learning,2,208,0.0096
+OpenAI,2026-10,Rust,6,208,0.0288
+OpenAI,2026-10,SQL,10,208,0.0481
+OpenAI,2026-10,SRE,1,208,0.0048
+OpenAI,2026-10,Salesforce,3,208,0.0144
+OpenAI,2026-10,Scala,1,208,0.0048
+OpenAI,2026-10,Security engineering,4,208,0.0192
+OpenAI,2026-10,Signal integrity,4,208,0.0192
+OpenAI,2026-10,SoC,2,208,0.0096
+OpenAI,2026-10,Spark,4,208,0.0192
+OpenAI,2026-10,Stakeholder management,9,208,0.0433
+OpenAI,2026-10,Statistics,9,208,0.0433
+OpenAI,2026-10,TCP/IP,3,208,0.0144
+OpenAI,2026-10,TensorFlow,1,208,0.0048
+OpenAI,2026-10,Terraform,2,208,0.0096
+OpenAI,2026-10,TypeScript,8,208,0.0385
+OpenAI,2026-10,Verilog / SystemVerilog,1,208,0.0048
+OpenAI,2026-10,dbt,1,208,0.0048
+OpenAI,2026-10,gRPC,1,208,0.0048
+OpenAI,2026-10,scikit-learn,1,208,0.0048
+OpenAI,2026-11,AI agents,44,328,0.1341
+OpenAI,2026-11,AI safety / alignment,8,328,0.0244
+OpenAI,2026-11,ASIC,2,328,0.0061
+OpenAI,2026-11,AWS,5,328,0.0152
+OpenAI,2026-11,Airflow,2,328,0.0061
+OpenAI,2026-11,Azure,5,328,0.0152
+OpenAI,2026-11,BigQuery,1,328,0.003
+OpenAI,2026-11,C,2,328,0.0061
+OpenAI,2026-11,C++,5,328,0.0152
+OpenAI,2026-11,CI/CD,8,328,0.0244
+OpenAI,2026-11,Compilers,1,328,0.003
+OpenAI,2026-11,Data warehousing,4,328,0.0122
+OpenAI,2026-11,Databricks,3,328,0.0091
+OpenAI,2026-11,Deep learning,1,328,0.003
+OpenAI,2026-11,Distributed systems,14,328,0.0427
+OpenAI,2026-11,Distributed training,4,328,0.0122
+OpenAI,2026-11,EDA tools,2,328,0.0061
+OpenAI,2026-11,ETL / ELT,8,328,0.0244
+OpenAI,2026-11,Embedded systems,7,328,0.0213
+OpenAI,2026-11,Enterprise sales,22,328,0.0671
+OpenAI,2026-11,Ethernet,2,328,0.0061
+OpenAI,2026-11,Evals,15,328,0.0457
+OpenAI,2026-11,Excel,1,328,0.003
+OpenAI,2026-11,Fine-tuning,1,328,0.003
+OpenAI,2026-11,Firmware,10,328,0.0305
+OpenAI,2026-11,GCP,5,328,0.0152
+OpenAI,2026-11,GPU,8,328,0.0244
+OpenAI,2026-11,Generative AI,10,328,0.0305
+OpenAI,2026-11,Git,2,328,0.0061
+OpenAI,2026-11,GitHub,3,328,0.0091
+OpenAI,2026-11,Go,1,328,0.003
+OpenAI,2026-11,Go-to-market,117,328,0.3567
+OpenAI,2026-11,HPC,4,328,0.0122
+OpenAI,2026-11,HTML / CSS,1,328,0.003
+OpenAI,2026-11,IAM,6,328,0.0183
+OpenAI,2026-11,Incident response,11,328,0.0335
+OpenAI,2026-11,Inference,11,328,0.0335
+OpenAI,2026-11,JavaScript,18,328,0.0549
+OpenAI,2026-11,Kafka,1,328,0.003
+OpenAI,2026-11,Kernel optimisation,1,328,0.003
+OpenAI,2026-11,Kotlin,2,328,0.0061
+OpenAI,2026-11,Kubernetes,5,328,0.0152
+OpenAI,2026-11,LLMs,20,328,0.061
+OpenAI,2026-11,Linux,3,328,0.0091
+OpenAI,2026-11,MCP,1,328,0.003
+OpenAI,2026-11,Machine learning,8,328,0.0244
+OpenAI,2026-11,MySQL,1,328,0.003
+OpenAI,2026-11,Node.js,1,328,0.003
+OpenAI,2026-11,OAuth,1,328,0.003
+OpenAI,2026-11,Observability,28,328,0.0854
+OpenAI,2026-11,Physical design,2,328,0.0061
+OpenAI,2026-11,PostgreSQL,1,328,0.003
+OpenAI,2026-11,Product management,17,328,0.0518
+OpenAI,2026-11,Python,34,328,0.1037
+OpenAI,2026-11,R,1,328,0.003
+OpenAI,2026-11,RAG,1,328,0.003
+OpenAI,2026-11,RLHF,1,328,0.003
+OpenAI,2026-11,RTL,4,328,0.0122
+OpenAI,2026-11,React,2,328,0.0061
+OpenAI,2026-11,Recommender systems,1,328,0.003
+OpenAI,2026-11,Reinforcement learning,9,328,0.0274
+OpenAI,2026-11,Rust,5,328,0.0152
+OpenAI,2026-11,SQL,19,328,0.0579
+OpenAI,2026-11,SRE,4,328,0.0122
+OpenAI,2026-11,Salesforce,1,328,0.003
+OpenAI,2026-11,Scala,1,328,0.003
+OpenAI,2026-11,Security engineering,7,328,0.0213
+OpenAI,2026-11,Slurm,1,328,0.003
+OpenAI,2026-11,Snowflake,1,328,0.003
+OpenAI,2026-11,SoC,2,328,0.0061
+OpenAI,2026-11,Spark,3,328,0.0091
+OpenAI,2026-11,Stakeholder management,10,328,0.0305
+OpenAI,2026-11,Statistics,3,328,0.0091
+OpenAI,2026-11,Swift,1,328,0.003
+OpenAI,2026-11,TCP/IP,1,328,0.003
+OpenAI,2026-11,Terraform,3,328,0.0091
+OpenAI,2026-11,Threat modelling,5,328,0.0152
+OpenAI,2026-11,TypeScript,7,328,0.0213
+OpenAI,2026-11,Verilog / SystemVerilog,2,328,0.0061
+OpenAI,2026-11,dbt,1,328,0.003
+OpenAI,2026-12,AI agents,13,90,0.1444
+OpenAI,2026-12,AI safety / alignment,3,90,0.0333
+OpenAI,2026-12,ASIC,1,90,0.0111
+OpenAI,2026-12,AWS,1,90,0.0111
+OpenAI,2026-12,CI/CD,1,90,0.0111
+OpenAI,2026-12,Compilers,1,90,0.0111
+OpenAI,2026-12,Data warehousing,2,90,0.0222
+OpenAI,2026-12,Deep learning,1,90,0.0111
+OpenAI,2026-12,Distributed systems,3,90,0.0333
+OpenAI,2026-12,Distributed training,1,90,0.0111
+OpenAI,2026-12,ETL / ELT,3,90,0.0333
+OpenAI,2026-12,Enterprise sales,1,90,0.0111
+OpenAI,2026-12,Ethernet,1,90,0.0111
+OpenAI,2026-12,Evals,5,90,0.0556
+OpenAI,2026-12,GCP,1,90,0.0111
+OpenAI,2026-12,GPU,3,90,0.0333
+OpenAI,2026-12,Generative AI,3,90,0.0333
+OpenAI,2026-12,GitHub,1,90,0.0111
+OpenAI,2026-12,Go-to-market,24,90,0.2667
+OpenAI,2026-12,Incident response,2,90,0.0222
+OpenAI,2026-12,Inference,4,90,0.0444
+OpenAI,2026-12,JavaScript,5,90,0.0556
+OpenAI,2026-12,Kafka,2,90,0.0222
+OpenAI,2026-12,LLMs,7,90,0.0778
+OpenAI,2026-12,Machine learning,4,90,0.0444
+OpenAI,2026-12,Observability,3,90,0.0333
+OpenAI,2026-12,Physical design,1,90,0.0111
+OpenAI,2026-12,Product management,5,90,0.0556
+OpenAI,2026-12,Python,16,90,0.1778
+OpenAI,2026-12,RTL,1,90,0.0111
+OpenAI,2026-12,React,1,90,0.0111
+OpenAI,2026-12,Reinforcement learning,1,90,0.0111
+OpenAI,2026-12,Rust,1,90,0.0111
+OpenAI,2026-12,SQL,9,90,0.1
+OpenAI,2026-12,Salesforce,3,90,0.0333
+OpenAI,2026-12,Security engineering,1,90,0.0111
+OpenAI,2026-12,SoC,1,90,0.0111
+OpenAI,2026-12,Spark,4,90,0.0444
+OpenAI,2026-12,Stakeholder management,3,90,0.0333
+OpenAI,2026-12,Statistics,4,90,0.0444
+OpenAI,2026-12,Threat modelling,1,90,0.0111
+OpenAI,2026-12,TypeScript,4,90,0.0444

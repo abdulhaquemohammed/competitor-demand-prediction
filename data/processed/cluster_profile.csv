@@ -1,10 +1,9 @@
 role_cluster_id,cluster_label,n_postings,dominant_role_category,dominant_share,share_of_all_other,n_OpenAI,n_Anthropic,n_Databricks,n_NVIDIA,n_Corporate,n_Data,n_Hardware Engineering,n_ML / AI Engineering,n_Marketing & Comms,n_Other,n_Product & Design,n_Program & Operations,n_Research,n_Sales & Partnerships,n_Security,n_Software Engineering,n_Solutions & Field
-0,"sales, account, business, executive",864,Sales & Partnerships,0.4896,0.3537,236,216,296,116,79,12,6,0,47,104,19,67,14,423,0,21,72
-1,"infrastructure, distribute, storage, service",602,Software Engineering,0.6146,0.085,93,63,151,295,1,40,12,29,1,25,8,29,13,7,1,370,66
-2,"customer, adoption, enterprise, engagement",824,Solutions & Field,0.5036,0.1599,251,118,283,172,15,5,2,19,12,47,47,19,19,62,0,162,415
-3,"gpu, cuda, deep learn, compiler",401,Software Engineering,0.5536,0.0646,8,2,0,391,0,7,20,83,0,19,6,2,21,1,1,222,19
-4,"manufacturing, test, mechanical, yield",308,Software Engineering,0.461,0.0816,41,12,0,255,0,2,103,5,1,24,4,21,1,0,1,142,4
-5,"network, linux, firmware, debug",464,Software Engineering,0.6703,0.0782,13,2,6,443,0,1,45,21,1,23,3,3,5,6,11,311,34
-6,"research, robotics, model, train",478,Research,0.3013,0.0646,43,65,18,352,2,8,9,102,3,19,10,2,144,4,1,94,80
-7,"security, safety, threat, policy",388,Security,0.268,0.0986,148,135,41,64,19,3,4,12,5,29,11,35,41,11,104,89,25
-8,"verification, chip, silicon, rtl",526,Hardware Engineering,0.6863,0.0136,10,2,0,514,0,0,361,6,0,4,7,1,7,0,5,134,1
+0,"infrastructure, distribute, storage, cloud",605,Software Engineering,0.6182,0.0677,89,57,146,313,1,39,12,30,1,21,10,26,13,7,1,374,70
+1,"adoption, customer, developer, evaluation",909,Solutions & Field,0.4499,0.1516,251,159,244,255,14,8,9,39,11,47,47,20,64,35,0,206,409
+2,"sales, account, revenue, executive",609,Sales & Partnerships,0.6486,0.1645,176,145,228,60,5,3,4,2,31,51,23,13,7,395,0,14,61
+3,"finance, accounting, report, business",490,Corporate,0.1898,0.2903,135,147,97,111,93,7,7,0,17,90,5,82,9,78,3,45,54
+4,"network, linux, firmware, debug",505,Software Engineering,0.6752,0.0871,14,1,6,484,0,1,47,23,1,27,2,6,6,6,12,341,33
+5,"verification, silicon, chip, circuit",754,Hardware Engineering,0.5902,0.0419,38,10,0,706,0,0,445,8,1,13,7,7,8,0,3,258,4
+6,"gpu, deep learn, cuda, learn",641,Software Engineering,0.3573,0.0806,15,19,3,604,0,11,34,160,2,25,11,1,107,2,2,229,57
+7,"security, safety, threat, policy",365,Security,0.2849,0.1161,133,129,34,69,15,4,3,16,4,36,8,24,46,7,104,74,24

@@ -1,57 +1,56 @@
 company_name,skill,category,postings,share,others_mean_share,rank,scope,ratio_to_others
-Anthropic,AI safety / alignment,ML & AI Concepts,66,0.1058,0.0167,11,distinctive,6.3
-Anthropic,Evals,ML & AI Concepts,60,0.0962,0.0321,12,distinctive,3.0
-Anthropic,Enterprise sales,Business & GTM,52,0.0833,0.0355,13,distinctive,2.3
-Anthropic,Reinforcement learning,ML & AI Concepts,50,0.0801,0.0234,14,distinctive,3.4
-Anthropic,Rust,Programming Languages,47,0.0753,0.0333,16,distinctive,2.3
-Anthropic,MCP,LLM & Inference Tools,34,0.0545,0.0142,22,distinctive,3.8
-Databricks,AWS,Cloud,393,0.4411,0.0575,1,distinctive,7.7
-Databricks,Azure,Cloud,376,0.422,0.0364,2,distinctive,11.6
-Databricks,GCP,Cloud,347,0.3895,0.0505,4,distinctive,7.7
-Databricks,Spark,Data Engineering & Analytics,277,0.3109,0.0127,5,distinctive,24.5
-Databricks,SQL,Programming Languages,262,0.2941,0.0682,6,distinctive,4.3
-Databricks,Data warehousing,Data Engineering & Analytics,256,0.2873,0.0087,7,distinctive,33.0
-Databricks,Scala,Programming Languages,222,0.2492,0.0018,8,distinctive,138.4
-Databricks,ETL / ELT,Data Engineering & Analytics,185,0.2076,0.0564,10,distinctive,3.7
-Databricks,Java,Programming Languages,146,0.1639,0.0209,11,distinctive,7.8
-Databricks,Product management,Business & GTM,111,0.1246,0.0492,15,distinctive,2.5
-Databricks,CI/CD,DevOps & Infrastructure,106,0.119,0.0554,16,distinctive,2.1
-Databricks,MLOps,ML & AI Concepts,102,0.1145,0.0049,17,distinctive,23.4
-Databricks,Generative AI,ML & AI Concepts,94,0.1055,0.0496,18,distinctive,2.1
-Databricks,JavaScript,Programming Languages,87,0.0976,0.0391,19,distinctive,2.5
-Databricks,Snowflake,Data Engineering & Analytics,85,0.0954,0.0023,20,distinctive,41.5
-Databricks,TypeScript,Programming Languages,81,0.0909,0.0378,21,distinctive,2.4
-Databricks,Salesforce,Business & GTM,75,0.0842,0.0189,22,distinctive,4.5
-Databricks,Delta Lake,Data Engineering & Analytics,74,0.0831,0.0009,23,distinctive,92.3
-Databricks,MEDDPICC / MEDDIC,Business & GTM,52,0.0584,0.0,29,distinctive,
-Databricks,MLflow,ML Frameworks,48,0.0539,0.0001,30,distinctive,539.0
-Databricks,Stakeholder management,Business & GTM,46,0.0516,0.0238,31,distinctive,2.2
-NVIDIA,GPU,GPU & HPC,1560,0.5799,0.0413,1,distinctive,14.0
-NVIDIA,C++,Programming Languages,787,0.2926,0.0486,3,distinctive,6.0
-NVIDIA,Deep learning,ML & AI Concepts,692,0.2572,0.0131,4,distinctive,19.6
-NVIDIA,HPC,GPU & HPC,667,0.248,0.014,5,distinctive,17.7
-NVIDIA,Linux,DevOps & Infrastructure,631,0.2346,0.0228,6,distinctive,10.3
-NVIDIA,CUDA,GPU & HPC,461,0.1714,0.0027,8,distinctive,63.5
-NVIDIA,Firmware,Hardware & Semiconductor,415,0.1543,0.02,10,distinctive,7.7
-NVIDIA,C,Programming Languages,385,0.1431,0.0058,11,distinctive,24.7
-NVIDIA,Inference,ML & AI Concepts,375,0.1394,0.0653,12,distinctive,2.1
-NVIDIA,ASIC,Hardware & Semiconductor,319,0.1186,0.0043,14,distinctive,27.6
-NVIDIA,SoC,Hardware & Semiconductor,289,0.1074,0.0027,16,distinctive,39.8
-NVIDIA,Ethernet,Networking,249,0.0926,0.0056,17,distinctive,16.5
-NVIDIA,InfiniBand,GPU & HPC,248,0.0922,0.0021,18,distinctive,43.9
-NVIDIA,PyTorch,ML Frameworks,243,0.0903,0.0202,19,distinctive,4.5
+Anthropic,Evals,ML & AI Concepts,69,0.1027,0.0313,7,distinctive,3.3
+Anthropic,AI safety / alignment,ML & AI Concepts,69,0.1027,0.0173,7,distinctive,5.9
+Anthropic,Enterprise sales,Business & GTM,60,0.0893,0.0365,13,distinctive,2.4
+Anthropic,Reinforcement learning,ML & AI Concepts,53,0.0789,0.0233,14,distinctive,3.4
+Anthropic,Rust,Programming Languages,49,0.0729,0.0329,15,distinctive,2.2
+Anthropic,MCP,LLM & Inference Tools,38,0.0565,0.0145,21,distinctive,3.9
+Databricks,AWS,Cloud,357,0.4281,0.0518,1,distinctive,8.3
+Databricks,Azure,Cloud,340,0.4077,0.0302,2,distinctive,13.5
+Databricks,GCP,Cloud,317,0.3801,0.0452,4,distinctive,8.4
+Databricks,Spark,Data Engineering & Analytics,258,0.3094,0.0117,5,distinctive,26.4
+Databricks,Data warehousing,Data Engineering & Analytics,248,0.2974,0.0067,6,distinctive,44.4
+Databricks,SQL,Programming Languages,246,0.295,0.0589,7,distinctive,5.0
+Databricks,Scala,Programming Languages,196,0.235,0.0014,8,distinctive,167.9
+Databricks,ETL / ELT,Data Engineering & Analytics,164,0.1966,0.0485,10,distinctive,4.1
+Databricks,Java,Programming Languages,143,0.1715,0.0206,11,distinctive,8.3
+Databricks,Product management,Business & GTM,104,0.1247,0.05,15,distinctive,2.5
+Databricks,Generative AI,ML & AI Concepts,88,0.1055,0.051,16,distinctive,2.1
+Databricks,Snowflake,Data Engineering & Analytics,87,0.1043,0.0017,17,distinctive,61.4
+Databricks,MLOps,ML & AI Concepts,81,0.0971,0.0048,18,distinctive,20.2
+Databricks,Delta Lake,Data Engineering & Analytics,79,0.0947,0.0009,20,distinctive,105.2
+Databricks,Salesforce,Business & GTM,79,0.0947,0.0199,20,distinctive,4.8
+Databricks,JavaScript,Programming Languages,69,0.0827,0.039,23,distinctive,2.1
+Databricks,MLflow,ML Frameworks,52,0.0624,0.0001,28,distinctive,624.0
+Databricks,Hadoop,Data Engineering & Analytics,45,0.054,0.0008,30,distinctive,67.5
+Databricks,MEDDPICC / MEDDIC,Business & GTM,45,0.054,0.0,30,distinctive,
+NVIDIA,GPU,GPU & HPC,1560,0.5799,0.0359,1,distinctive,16.2
+NVIDIA,C++,Programming Languages,787,0.2926,0.0487,3,distinctive,6.0
+NVIDIA,Deep learning,ML & AI Concepts,692,0.2572,0.0134,4,distinctive,19.2
+NVIDIA,HPC,GPU & HPC,667,0.248,0.0145,5,distinctive,17.1
+NVIDIA,Linux,DevOps & Infrastructure,631,0.2346,0.0231,6,distinctive,10.2
+NVIDIA,CUDA,GPU & HPC,461,0.1714,0.0026,8,distinctive,65.9
+NVIDIA,Firmware,Hardware & Semiconductor,415,0.1543,0.019,10,distinctive,8.1
+NVIDIA,C,Programming Languages,385,0.1431,0.0062,11,distinctive,23.1
+NVIDIA,Inference,ML & AI Concepts,375,0.1394,0.0595,12,distinctive,2.3
+NVIDIA,Kubernetes,DevOps & Infrastructure,321,0.1193,0.0553,13,distinctive,2.2
+NVIDIA,ASIC,Hardware & Semiconductor,319,0.1186,0.005,14,distinctive,23.7
+NVIDIA,SoC,Hardware & Semiconductor,289,0.1074,0.0031,16,distinctive,34.6
+NVIDIA,Ethernet,Networking,249,0.0926,0.0059,17,distinctive,15.7
+NVIDIA,InfiniBand,GPU & HPC,248,0.0922,0.002,18,distinctive,46.1
+NVIDIA,PyTorch,ML Frameworks,243,0.0903,0.0197,19,distinctive,4.6
 NVIDIA,Perl,Programming Languages,233,0.0866,0.0,20,distinctive,
 NVIDIA,Embedded systems,Hardware & Semiconductor,216,0.0803,0.0083,22,distinctive,9.7
-NVIDIA,RTL,Hardware & Semiconductor,215,0.0799,0.0041,23,distinctive,19.5
-NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,184,0.0684,0.0019,28,distinctive,36.0
+NVIDIA,RTL,Hardware & Semiconductor,215,0.0799,0.0049,23,distinctive,16.3
+NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,184,0.0684,0.0024,28,distinctive,28.5
 NVIDIA,PCIe,Hardware & Semiconductor,184,0.0684,0.0043,28,distinctive,15.9
-NVIDIA,Bash / Shell,Programming Languages,179,0.0665,0.0099,30,distinctive,6.7
-NVIDIA,Compilers,GPU & HPC,160,0.0595,0.0048,31,distinctive,12.4
+NVIDIA,Bash / Shell,Programming Languages,179,0.0665,0.0096,30,distinctive,6.9
+NVIDIA,Compilers,GPU & HPC,160,0.0595,0.0046,31,distinctive,12.9
 NVIDIA,NVLink,GPU & HPC,155,0.0576,0.0004,32,distinctive,144.0
 NVIDIA,Docker,DevOps & Infrastructure,152,0.0565,0.0179,33,distinctive,3.2
-NVIDIA,Physical design,Hardware & Semiconductor,149,0.0554,0.0034,34,distinctive,16.3
-NVIDIA,EDA tools,Hardware & Semiconductor,147,0.0546,0.0039,35,distinctive,14.0
-NVIDIA,Signal integrity,Hardware & Semiconductor,139,0.0517,0.0041,36,distinctive,12.6
-NVIDIA,DFT,Hardware & Semiconductor,135,0.0502,0.0027,37,distinctive,18.6
-OpenAI,JavaScript,Programming Languages,88,0.1005,0.0382,7,distinctive,2.6
-OpenAI,Incident response,Security,65,0.0742,0.0359,9,distinctive,2.1
+NVIDIA,Physical design,Hardware & Semiconductor,149,0.0554,0.0041,34,distinctive,13.5
+NVIDIA,EDA tools,Hardware & Semiconductor,147,0.0546,0.0036,35,distinctive,15.2
+NVIDIA,Signal integrity,Hardware & Semiconductor,139,0.0517,0.004,36,distinctive,12.9
+NVIDIA,DFT,Hardware & Semiconductor,135,0.0502,0.0026,37,distinctive,19.3
+OpenAI,JavaScript,Programming Languages,89,0.1006,0.033,7,distinctive,3.0
+OpenAI,Incident response,Security,63,0.0712,0.0354,9,distinctive,2.0

@@ -1,61 +1,61 @@
 company_name,kind,name,postings,share_of_open,share_of_tech_roles,share_of_cloud_roles,top_tags
-Anthropic,category,Cloud,75,0.1202,0.1989,,AWS; GCP; Azure
-Databricks,category,Cloud,400,0.4489,0.5442,,AWS; Azure; GCP
+Anthropic,category,Cloud,70,0.1042,0.1842,,AWS; GCP; Azure
+Databricks,category,Cloud,364,0.4365,0.5291,,AWS; Azure; GCP
 NVIDIA,category,Cloud,77,0.0286,0.0312,,AWS; Azure; GCP
-OpenAI,category,Cloud,38,0.0434,0.0823,,Azure; AWS; GCP
-Anthropic,category,Data Engineering & Analytics,73,0.117,0.1936,,ETL / ELT; BigQuery; Airflow
-Databricks,category,Data Engineering & Analytics,508,0.5701,0.6912,,Spark; Data warehousing; ETL / ELT
+OpenAI,category,Cloud,36,0.0407,0.0786,,Azure; AWS; GCP
+Anthropic,category,Data Engineering & Analytics,65,0.0967,0.1711,,ETL / ELT; BigQuery; Data warehousing
+Databricks,category,Data Engineering & Analytics,481,0.5767,0.6991,,Spark; Data warehousing; ETL / ELT
 NVIDIA,category,Data Engineering & Analytics,203,0.0755,0.0824,,ETL / ELT; Spark; Excel
-OpenAI,category,Data Engineering & Analytics,57,0.0651,0.1234,,ETL / ELT; Spark; Data warehousing
-Anthropic,category,Databases,4,0.0064,0.0106,,PostgreSQL; Redis; MySQL
-Databricks,category,Databases,56,0.0629,0.0762,,OLTP; PostgreSQL; MySQL
+OpenAI,category,Data Engineering & Analytics,51,0.0576,0.1114,,ETL / ELT; Spark; Data warehousing
+Anthropic,category,Databases,5,0.0074,0.0132,,PostgreSQL; Redis; MySQL
+Databricks,category,Databases,51,0.0612,0.0741,,OLTP; PostgreSQL; MySQL
 NVIDIA,category,Databases,26,0.0097,0.0106,,MongoDB; MySQL; Elasticsearch
-OpenAI,category,Databases,14,0.016,0.0303,,PostgreSQL; MySQL; Redis
-Anthropic,category,DevOps & Infrastructure,142,0.2276,0.3767,,Distributed systems; Observability; Kubernetes
-Databricks,category,DevOps & Infrastructure,351,0.3939,0.4776,,Distributed systems; CI/CD; Observability
+OpenAI,category,Databases,14,0.0158,0.0306,,PostgreSQL; MySQL; Redis
+Anthropic,category,DevOps & Infrastructure,138,0.2054,0.3632,,Distributed systems; Observability; Kubernetes
+Databricks,category,DevOps & Infrastructure,300,0.3597,0.436,,Distributed systems; CI/CD; Observability
 NVIDIA,category,DevOps & Infrastructure,1003,0.3729,0.4071,,Linux; Kubernetes; CI/CD
-OpenAI,category,DevOps & Infrastructure,243,0.2774,0.526,,Observability; Distributed systems; Kubernetes
-Anthropic,category,GPU & HPC,45,0.0721,0.1194,,GPU; HPC; Compilers
-Databricks,category,GPU & HPC,21,0.0236,0.0286,,GPU; HPC; CUDA
+OpenAI,category,DevOps & Infrastructure,243,0.2746,0.5306,,Observability; Distributed systems; Kubernetes
+Anthropic,category,GPU & HPC,39,0.058,0.1026,,GPU; HPC; Compilers
+Databricks,category,GPU & HPC,19,0.0228,0.0276,,GPU; HPC; CUDA
 NVIDIA,category,GPU & HPC,1876,0.6974,0.7614,,GPU; HPC; CUDA
-OpenAI,category,GPU & HPC,52,0.0594,0.1126,,GPU; HPC; Compilers
-Anthropic,category,Hardware & Semiconductor,15,0.024,0.0398,,Firmware; DFT; ASIC
-Databricks,category,Hardware & Semiconductor,4,0.0045,0.0054,,EDA tools
+OpenAI,category,GPU & HPC,53,0.0599,0.1157,,GPU; HPC; Compilers
+Anthropic,category,Hardware & Semiconductor,16,0.0238,0.0421,,Firmware; ASIC; RTL
+Databricks,category,Hardware & Semiconductor,3,0.0036,0.0044,,EDA tools
 NVIDIA,category,Hardware & Semiconductor,1211,0.4502,0.4915,,Firmware; ASIC; SoC
-OpenAI,category,Hardware & Semiconductor,59,0.0674,0.1277,,Firmware; Embedded systems; PCIe
-Anthropic,category,LLM & Inference Tools,40,0.0641,0.1061,,MCP; Vector databases; Triton
-Databricks,category,LLM & Inference Tools,46,0.0516,0.0626,,Vector databases; LangChain; MCP
+OpenAI,category,Hardware & Semiconductor,59,0.0667,0.1288,,Firmware; Embedded systems; PCIe
+Anthropic,category,LLM & Inference Tools,44,0.0655,0.1158,,MCP; Vector databases; Triton
+Databricks,category,LLM & Inference Tools,43,0.0516,0.0625,,Vector databases; LangChain; MCP
 NVIDIA,category,LLM & Inference Tools,305,0.1134,0.1238,,TensorRT; vLLM; NeMo
-OpenAI,category,LLM & Inference Tools,12,0.0137,0.026,,MCP; Vector databases; vLLM
-Anthropic,category,ML Frameworks,19,0.0304,0.0504,,PyTorch; JAX; TensorFlow
-Databricks,category,ML Frameworks,69,0.0774,0.0939,,MLflow; PyTorch; scikit-learn
+OpenAI,category,LLM & Inference Tools,12,0.0136,0.0262,,MCP; Vector databases; vLLM
+Anthropic,category,ML Frameworks,19,0.0283,0.05,,PyTorch; JAX; pandas
+Databricks,category,ML Frameworks,72,0.0863,0.1047,,MLflow; PyTorch; scikit-learn
 NVIDIA,category,ML Frameworks,264,0.0981,0.1071,,PyTorch; TensorFlow; JAX
-OpenAI,category,ML Frameworks,10,0.0114,0.0216,,PyTorch; TensorFlow; pandas
-Anthropic,category,Networking,8,0.0128,0.0212,,DNS; BGP; Ethernet
-Databricks,category,Networking,4,0.0045,0.0054,,DNS; TCP/IP; Network protocols
+OpenAI,category,ML Frameworks,10,0.0113,0.0218,,PyTorch; TensorFlow; pandas
+Anthropic,category,Networking,8,0.0119,0.0211,,DNS; BGP; Ethernet
+Databricks,category,Networking,4,0.0048,0.0058,,DNS; TCP/IP; Network protocols
 NVIDIA,category,Networking,392,0.1457,0.1591,,Ethernet; Network protocols; RoCE
-OpenAI,category,Networking,24,0.0274,0.0519,,Ethernet; RoCE; BGP
-Anthropic,category,Programming Languages,225,0.3606,0.5968,,Python; SQL; Rust
-Databricks,category,Programming Languages,455,0.5107,0.619,,Python; SQL; Scala
+OpenAI,category,Networking,25,0.0282,0.0546,,Ethernet; RoCE; DNS
+Anthropic,category,Programming Languages,221,0.3289,0.5816,,Python; SQL; Rust
+Databricks,category,Programming Languages,424,0.5084,0.6163,,Python; SQL; Scala
 NVIDIA,category,Programming Languages,1421,0.5283,0.5767,,Python; C++; C
-OpenAI,category,Programming Languages,273,0.3116,0.5909,,Python; JavaScript; Rust
-Anthropic,category,Security,101,0.1619,0.2679,,"Incident response; Security engineering; Compliance (SOC 2, FedRAMP, ISO)"
-Databricks,category,Security,56,0.0629,0.0762,,Security engineering; IAM; Incident response
+OpenAI,category,Programming Languages,275,0.3107,0.6004,,Python; JavaScript; Rust
+Anthropic,category,Security,103,0.1533,0.2711,,"Incident response; Security engineering; Compliance (SOC 2, FedRAMP, ISO)"
+Databricks,category,Security,51,0.0612,0.0741,,IAM; Security engineering; Incident response
 NVIDIA,category,Security,125,0.0465,0.0507,,Incident response; Threat modelling; Cryptography
-OpenAI,category,Security,102,0.1164,0.2208,,Incident response; Security engineering; Threat modelling
-Anthropic,category,Web & APIs,18,0.0288,0.0477,,React; HTML / CSS; Node.js
-Databricks,category,Web & APIs,23,0.0258,0.0313,,React; HTML / CSS; Node.js
+OpenAI,category,Security,96,0.1085,0.2096,,Incident response; Security engineering; Threat modelling
+Anthropic,category,Web & APIs,19,0.0283,0.05,,React; HTML / CSS; Node.js
+Databricks,category,Web & APIs,21,0.0252,0.0305,,React; HTML / CSS; Node.js
 NVIDIA,category,Web & APIs,68,0.0253,0.0276,,REST APIs; React; gRPC
-OpenAI,category,Web & APIs,22,0.0251,0.0476,,React; Node.js; REST APIs
-Anthropic,cloud_provider,AWS,72,0.1154,0.191,0.96,
-Databricks,cloud_provider,AWS,393,0.4411,0.5347,0.9825,
+OpenAI,category,Web & APIs,21,0.0237,0.0459,,React; Node.js; REST APIs
+Anthropic,cloud_provider,AWS,67,0.0997,0.1763,0.9571,
+Databricks,cloud_provider,AWS,357,0.4281,0.5189,0.9808,
 NVIDIA,cloud_provider,AWS,71,0.0264,0.0288,0.9221,
-OpenAI,cloud_provider,AWS,27,0.0308,0.0584,0.7105,
-Anthropic,cloud_provider,Azure,34,0.0545,0.0902,0.4533,
-Databricks,cloud_provider,Azure,376,0.422,0.5116,0.94,
+OpenAI,cloud_provider,AWS,26,0.0294,0.0568,0.7222,
+Anthropic,cloud_provider,Azure,26,0.0387,0.0684,0.3714,
+Databricks,cloud_provider,Azure,340,0.4077,0.4942,0.9341,
 NVIDIA,cloud_provider,Azure,61,0.0227,0.0248,0.7922,
-OpenAI,cloud_provider,Azure,28,0.032,0.0606,0.7368,
-Anthropic,cloud_provider,GCP,71,0.1138,0.1883,0.9467,
-Databricks,cloud_provider,GCP,347,0.3895,0.4721,0.8675,
+OpenAI,cloud_provider,Azure,26,0.0294,0.0568,0.7222,
+Anthropic,cloud_provider,GCP,66,0.0982,0.1737,0.9429,
+Databricks,cloud_provider,GCP,317,0.3801,0.4608,0.8709,
 NVIDIA,cloud_provider,GCP,55,0.0204,0.0223,0.7143,
-OpenAI,cloud_provider,GCP,15,0.0171,0.0325,0.3947,
+OpenAI,cloud_provider,GCP,15,0.0169,0.0328,0.4167,

@@ -46,3 +46,7 @@ timestamp_utc,company,url,robots_allowed,note,jobs_collected
 2026-11-30T09:00:05+00:00,Anthropic,https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true,True,robots.txt HTTP 200: allowed for /v1/boards/anthropic/jobs,634
 2026-11-30T09:00:05+00:00,Databricks,https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true,True,robots.txt HTTP 200: allowed for /v1/boards/databricks/jobs,893
 2026-11-30T09:00:05+00:00,nvidia,-,-,"stopped: HTTP 429 from nvidia.wd5.myworkdayjobs.com, not retried",
+2026-12-08T11:18:01+00:00,OpenAI,https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true,True,"robots.txt HTTP 401: unavailable, no restrictions (RFC 9309)",885
+2026-12-08T11:18:01+00:00,Anthropic,https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true,True,robots.txt HTTP 200: allowed for /v1/boards/anthropic/jobs,680
+2026-12-08T11:18:01+00:00,Databricks,https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true,True,robots.txt HTTP 200: allowed for /v1/boards/databricks/jobs,836
+2026-12-08T11:18:01+00:00,nvidia,-,-,"stopped: HTTP 429 from nvidia.wd5.myworkdayjobs.com on /wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (Retry-After: none); after one retry (robots.txt 429, waited 600s)",

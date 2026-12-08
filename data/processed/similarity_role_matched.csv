@@ -1,40 +1,38 @@
 role_category,view,metric,company_a,company_b,score,ci_low,ci_high,n_a,n_b,catch_all,n_categories,coverage_a,coverage_b,unadjusted_score,mix_effect,plain_centroid_cosine
-Corporate,embedding,centroid_cosine,OpenAI,Anthropic,0.9814,0.9357,1.0,34,37,False,,,,,,0.9563
-Hardware Engineering,embedding,centroid_cosine,OpenAI,NVIDIA,0.934,0.8912,0.9582,30,526,False,,,,,,0.9178
-Other,embedding,centroid_cosine,OpenAI,Anthropic,0.9688,0.9404,0.9853,70,53,True,,,,,,0.9551
-Other,embedding,centroid_cosine,OpenAI,Databricks,0.97,0.9501,0.9832,70,32,True,,,,,,0.9542
-Other,embedding,centroid_cosine,OpenAI,NVIDIA,0.9035,0.8783,0.9243,70,139,True,,,,,,0.8955
-Other,embedding,centroid_cosine,Anthropic,Databricks,0.9424,0.9084,0.9624,53,32,True,,,,,,0.9236
-Other,embedding,centroid_cosine,Anthropic,NVIDIA,0.8856,0.8587,0.9094,53,139,True,,,,,,0.8745
-Other,embedding,centroid_cosine,Databricks,NVIDIA,0.9099,0.8707,0.939,32,139,True,,,,,,0.8965
-Program & Operations,embedding,centroid_cosine,OpenAI,Anthropic,0.9746,0.9578,0.9866,61,40,False,,,,,,0.9584
-Program & Operations,embedding,centroid_cosine,OpenAI,NVIDIA,0.9364,0.9156,0.9518,61,67,False,,,,,,0.9265
-Program & Operations,embedding,centroid_cosine,Anthropic,NVIDIA,0.9293,0.9067,0.9476,40,67,False,,,,,,0.9135
-Research,embedding,centroid_cosine,OpenAI,Anthropic,0.9672,0.9472,0.9813,68,76,False,,,,,,0.9572
-Research,embedding,centroid_cosine,OpenAI,NVIDIA,0.824,0.7952,0.8529,68,114,False,,,,,,0.817
-Research,embedding,centroid_cosine,Anthropic,NVIDIA,0.8742,0.8529,0.8937,76,114,False,,,,,,0.8674
-Sales & Partnerships,embedding,centroid_cosine,OpenAI,Anthropic,0.9658,0.9542,0.9738,110,131,False,,,,,,0.9613
-Sales & Partnerships,embedding,centroid_cosine,OpenAI,Databricks,0.9156,0.9017,0.9279,110,176,False,,,,,,0.9123
-Sales & Partnerships,embedding,centroid_cosine,OpenAI,NVIDIA,0.924,0.9098,0.9363,110,97,False,,,,,,0.9192
-Sales & Partnerships,embedding,centroid_cosine,Anthropic,Databricks,0.9378,0.9257,0.9479,131,176,False,,,,,,0.9344
-Sales & Partnerships,embedding,centroid_cosine,Anthropic,NVIDIA,0.9318,0.919,0.9425,131,97,False,,,,,,0.9269
-Sales & Partnerships,embedding,centroid_cosine,Databricks,NVIDIA,0.9229,0.91,0.9356,176,97,False,,,,,,0.919
-Security,embedding,centroid_cosine,Anthropic,NVIDIA,0.9164,0.8829,0.9421,33,50,False,,,,,,0.9029
-Software Engineering,embedding,centroid_cosine,OpenAI,Anthropic,0.9794,0.9734,0.9847,222,127,False,,,,,,0.9747
-Software Engineering,embedding,centroid_cosine,OpenAI,Databricks,0.9485,0.939,0.9571,222,161,False,,,,,,0.945
-Software Engineering,embedding,centroid_cosine,OpenAI,NVIDIA,0.9053,0.8955,0.9161,222,1035,False,,,,,,0.9035
-Software Engineering,embedding,centroid_cosine,Anthropic,Databricks,0.9496,0.9375,0.9601,127,161,False,,,,,,0.9446
-Software Engineering,embedding,centroid_cosine,Anthropic,NVIDIA,0.8769,0.8639,0.8902,127,1035,False,,,,,,0.8738
-Software Engineering,embedding,centroid_cosine,Databricks,NVIDIA,0.8955,0.8863,0.9042,161,1035,False,,,,,,0.8933
-Solutions & Field,embedding,centroid_cosine,OpenAI,Anthropic,0.9572,0.9456,0.9661,122,58,False,,,,,,0.9531
-Solutions & Field,embedding,centroid_cosine,OpenAI,Databricks,0.9039,0.8931,0.9131,122,306,False,,,,,,0.9021
-Solutions & Field,embedding,centroid_cosine,OpenAI,NVIDIA,0.8784,0.8652,0.8895,122,230,False,,,,,,0.8762
-Solutions & Field,embedding,centroid_cosine,Anthropic,Databricks,0.9121,0.8995,0.9219,58,306,False,,,,,,0.909
-Solutions & Field,embedding,centroid_cosine,Anthropic,NVIDIA,0.9069,0.8944,0.9183,58,230,False,,,,,,0.9034
-Solutions & Field,embedding,centroid_cosine,Databricks,NVIDIA,0.9069,0.8974,0.9143,306,230,False,,,,,,0.9053
-ALL (mix-standardised),embedding,centroid_cosine,OpenAI,Anthropic,0.9848,0.9822,0.9866,617,469,False,6.0,0.7319,0.7626,0.9825,0.0022,
-ALL (mix-standardised),embedding,centroid_cosine,OpenAI,Databricks,0.9384,0.9329,0.9436,454,643,False,3.0,0.5386,0.8088,0.9452,-0.0067,
-ALL (mix-standardised),embedding,centroid_cosine,OpenAI,NVIDIA,0.9197,0.9118,0.927,613,2069,False,6.0,0.7272,0.7952,0.8835,0.0361,
-ALL (mix-standardised),embedding,centroid_cosine,Anthropic,Databricks,0.9433,0.9372,0.9489,316,643,False,3.0,0.5138,0.8088,0.948,-0.0047,
-ALL (mix-standardised),embedding,centroid_cosine,Anthropic,NVIDIA,0.9147,0.9078,0.9206,465,1593,False,6.0,0.7561,0.6122,0.8699,0.0448,
-ALL (mix-standardised),embedding,centroid_cosine,Databricks,NVIDIA,0.9248,0.9192,0.9294,643,1362,False,3.0,0.8088,0.5234,0.8721,0.0527,
+Corporate,embedding,centroid_cosine,OpenAI,Anthropic,0.9636,0.9166,0.9925,39,41,False,,,,,,0.9415
+Hardware Engineering,embedding,centroid_cosine,OpenAI,NVIDIA,0.9411,0.9015,0.962,30,526,False,,,,,,0.9248
+ML / AI Engineering,embedding,centroid_cosine,OpenAI,NVIDIA,0.9108,0.8793,0.9326,30,224,False,,,,,,0.899
+Other,embedding,centroid_cosine,OpenAI,Anthropic,0.9668,0.9438,0.981,77,65,True,,,,,,0.9539
+Other,embedding,centroid_cosine,OpenAI,NVIDIA,0.894,0.8698,0.917,77,139,True,,,,,,0.8861
+Other,embedding,centroid_cosine,Anthropic,NVIDIA,0.8697,0.8409,0.8944,65,139,True,,,,,,0.8596
+Program & Operations,embedding,centroid_cosine,OpenAI,Anthropic,0.9782,0.9605,0.9891,57,44,False,,,,,,0.9628
+Program & Operations,embedding,centroid_cosine,OpenAI,NVIDIA,0.9368,0.9173,0.9536,57,67,False,,,,,,0.9267
+Program & Operations,embedding,centroid_cosine,Anthropic,NVIDIA,0.9322,0.9099,0.9529,44,67,False,,,,,,0.9174
+Research,embedding,centroid_cosine,OpenAI,Anthropic,0.9636,0.9412,0.9782,69,74,False,,,,,,0.9535
+Research,embedding,centroid_cosine,OpenAI,NVIDIA,0.8251,0.793,0.8531,69,114,False,,,,,,0.8181
+Research,embedding,centroid_cosine,Anthropic,NVIDIA,0.8784,0.8568,0.8968,74,114,False,,,,,,0.8714
+Sales & Partnerships,embedding,centroid_cosine,OpenAI,Anthropic,0.9664,0.9564,0.9739,116,155,False,,,,,,0.9624
+Sales & Partnerships,embedding,centroid_cosine,OpenAI,Databricks,0.9112,0.8971,0.9252,116,162,False,,,,,,0.9079
+Sales & Partnerships,embedding,centroid_cosine,OpenAI,NVIDIA,0.9221,0.9062,0.9339,116,97,False,,,,,,0.9174
+Sales & Partnerships,embedding,centroid_cosine,Anthropic,Databricks,0.933,0.9202,0.9434,155,162,False,,,,,,0.9298
+Sales & Partnerships,embedding,centroid_cosine,Anthropic,NVIDIA,0.9311,0.919,0.9408,155,97,False,,,,,,0.9265
+Sales & Partnerships,embedding,centroid_cosine,Databricks,NVIDIA,0.9202,0.9061,0.9322,162,97,False,,,,,,0.9162
+Security,embedding,centroid_cosine,Anthropic,NVIDIA,0.9295,0.8922,0.9557,36,50,False,,,,,,0.9168
+Software Engineering,embedding,centroid_cosine,OpenAI,Anthropic,0.9803,0.9742,0.9853,224,130,False,,,,,,0.9756
+Software Engineering,embedding,centroid_cosine,OpenAI,Databricks,0.9511,0.9402,0.96,224,152,False,,,,,,0.9475
+Software Engineering,embedding,centroid_cosine,OpenAI,NVIDIA,0.9053,0.895,0.9159,224,1035,False,,,,,,0.9035
+Software Engineering,embedding,centroid_cosine,Anthropic,Databricks,0.9477,0.9346,0.9591,130,152,False,,,,,,0.9427
+Software Engineering,embedding,centroid_cosine,Anthropic,NVIDIA,0.8767,0.8648,0.8894,130,1035,False,,,,,,0.8736
+Software Engineering,embedding,centroid_cosine,Databricks,NVIDIA,0.8972,0.8879,0.9058,152,1035,False,,,,,,0.8949
+Solutions & Field,embedding,centroid_cosine,OpenAI,Anthropic,0.9585,0.947,0.9661,119,63,False,,,,,,0.9545
+Solutions & Field,embedding,centroid_cosine,OpenAI,Databricks,0.9037,0.8924,0.9137,119,300,False,,,,,,0.9019
+Solutions & Field,embedding,centroid_cosine,OpenAI,NVIDIA,0.8778,0.8648,0.8889,119,230,False,,,,,,0.8756
+Solutions & Field,embedding,centroid_cosine,Anthropic,Databricks,0.9154,0.9043,0.9246,63,300,False,,,,,,0.9123
+Solutions & Field,embedding,centroid_cosine,Anthropic,NVIDIA,0.9064,0.894,0.917,63,230,False,,,,,,0.9029
+Solutions & Field,embedding,centroid_cosine,Databricks,NVIDIA,0.9056,0.8971,0.9133,300,230,False,,,,,,0.9041
+ALL (mix-standardised),embedding,centroid_cosine,OpenAI,Anthropic,0.9848,0.9819,0.9865,624,507,False,6.0,0.7333,0.7601,0.9824,0.0024,
+ALL (mix-standardised),embedding,centroid_cosine,OpenAI,Databricks,0.9389,0.9331,0.944,459,614,False,3.0,0.5394,0.81,0.9454,-0.0065,
+ALL (mix-standardised),embedding,centroid_cosine,OpenAI,NVIDIA,0.9227,0.9154,0.9299,645,2293,False,7.0,0.7579,0.8812,0.8828,0.0399,
+ALL (mix-standardised),embedding,centroid_cosine,Anthropic,Databricks,0.9422,0.9357,0.9476,348,614,False,3.0,0.5217,0.81,0.9457,-0.0035,
+ALL (mix-standardised),embedding,centroid_cosine,Anthropic,NVIDIA,0.9162,0.9098,0.9222,502,1593,False,6.0,0.7526,0.6122,0.8666,0.0496,
+ALL (mix-standardised),embedding,centroid_cosine,Databricks,NVIDIA,0.9248,0.9204,0.9297,614,1362,False,3.0,0.81,0.5234,0.8726,0.0523,

@@ -1,493 +1,495 @@
 company_name,skill,category,postings,share,others_mean_share,rank,scope
-Anthropic,LLMs,ML & AI Concepts,235,0.3766,0.115,1,common
-Anthropic,Python,Programming Languages,186,0.2981,0.3644,2,common
-Anthropic,Go-to-market,Business & GTM,167,0.2676,0.1707,3,other
-Anthropic,AI agents,ML & AI Concepts,104,0.1667,0.1567,4,common
-Anthropic,Machine learning,ML & AI Concepts,102,0.1635,0.1055,5,common
-Anthropic,SQL,Programming Languages,76,0.1218,0.1256,6,other
-Anthropic,AWS,Cloud,72,0.1154,0.1661,7,other
-Anthropic,GCP,Cloud,71,0.1138,0.1423,8,other
-Anthropic,Distributed systems,DevOps & Infrastructure,71,0.1138,0.148,8,common
-Anthropic,Inference,ML & AI Concepts,69,0.1106,0.0749,10,other
-Anthropic,AI safety / alignment,ML & AI Concepts,66,0.1058,0.0167,11,distinctive
-Anthropic,Evals,ML & AI Concepts,60,0.0962,0.0321,12,distinctive
-Anthropic,Enterprise sales,Business & GTM,52,0.0833,0.0355,13,distinctive
-Anthropic,Reinforcement learning,ML & AI Concepts,50,0.0801,0.0234,14,distinctive
-Anthropic,ETL / ELT,Data Engineering & Analytics,49,0.0785,0.0994,15,other
-Anthropic,Rust,Programming Languages,47,0.0753,0.0333,16,distinctive
-Anthropic,Observability,DevOps & Infrastructure,47,0.0753,0.105,16,common
-Anthropic,Kubernetes,DevOps & Infrastructure,45,0.0721,0.0789,18,other
-Anthropic,Incident response,Security,40,0.0641,0.0393,19,other
-Anthropic,Go,Programming Languages,39,0.0625,0.0383,20,other
-Anthropic,GPU,GPU & HPC,37,0.0593,0.2149,21,other
-Anthropic,MCP,LLM & Inference Tools,34,0.0545,0.0142,22,distinctive
-Anthropic,Azure,Cloud,34,0.0545,0.1589,22,other
-Anthropic,TypeScript,Programming Languages,31,0.0497,0.0516,24,other
-Anthropic,Salesforce,Business & GTM,29,0.0465,0.0314,25,other
-Anthropic,Security engineering,Security,28,0.0449,0.0202,26,other
-Anthropic,Generative AI,ML & AI Concepts,26,0.0417,0.0709,27,other
-Anthropic,Distributed training,ML & AI Concepts,26,0.0417,0.0221,27,other
-Anthropic,"Compliance (SOC 2, FedRAMP, ISO)",Security,26,0.0417,0.008,27,other
-Anthropic,CI/CD,DevOps & Infrastructure,24,0.0385,0.0823,30,other
-Anthropic,Stakeholder management,Business & GTM,23,0.0369,0.0287,31,other
-Anthropic,Java,Programming Languages,18,0.0288,0.0659,32,other
-Anthropic,Fine-tuning,ML & AI Concepts,18,0.0288,0.0262,32,other
-Anthropic,C++,Programming Languages,17,0.0272,0.1371,34,other
-Anthropic,IAM,Security,17,0.0272,0.0137,34,other
-Anthropic,PyTorch,ML Frameworks,16,0.0256,0.0418,36,other
-Anthropic,Statistics,ML & AI Concepts,15,0.024,0.0332,37,other
-Anthropic,Product management,Business & GTM,15,0.024,0.0827,37,other
-Anthropic,BigQuery,Data Engineering & Analytics,14,0.0224,0.0015,39,other
-Anthropic,Linux,DevOps & Infrastructure,13,0.0208,0.0941,40,other
-Anthropic,React,Web & APIs,13,0.0208,0.0151,40,other
-Anthropic,JAX,ML Frameworks,12,0.0192,0.0089,42,other
-Anthropic,HPC,GPU & HPC,12,0.0192,0.0902,42,other
-Anthropic,Interpretability,ML & AI Concepts,11,0.0176,0.0016,44,other
-Anthropic,Terraform,DevOps & Infrastructure,11,0.0176,0.0244,44,other
-Anthropic,GitHub,DevOps & Infrastructure,11,0.0176,0.012,44,other
-Anthropic,Firmware,Hardware & Semiconductor,11,0.0176,0.0655,44,other
-Anthropic,Threat modelling,Security,11,0.0176,0.0095,44,other
-Anthropic,Bash / Shell,Programming Languages,10,0.016,0.0267,49,other
-Anthropic,Deep learning,ML & AI Concepts,9,0.0144,0.0941,50,other
-Anthropic,Airflow,Data Engineering & Analytics,9,0.0144,0.0034,50,other
-Anthropic,dbt,Data Engineering & Analytics,8,0.0128,0.0013,52,other
-Anthropic,Data warehousing,Data Engineering & Analytics,8,0.0128,0.1002,52,other
-Anthropic,OAuth,Security,8,0.0128,0.0078,52,other
-Anthropic,Cryptography,Security,8,0.0128,0.01,52,other
-Anthropic,R,Programming Languages,7,0.0112,0.0083,56,other
-Anthropic,RLHF,ML & AI Concepts,7,0.0112,0.005,56,other
-Anthropic,Transformers,ML & AI Concepts,7,0.0112,0.0056,56,other
-Anthropic,Grafana,DevOps & Infrastructure,7,0.0112,0.0112,56,other
-Anthropic,Spark,Data Engineering & Analytics,6,0.0096,0.1131,60,other
-Anthropic,Excel,Data Engineering & Analytics,6,0.0096,0.0068,60,other
-Anthropic,Prometheus,DevOps & Infrastructure,6,0.0096,0.011,60,other
-Anthropic,Git,DevOps & Infrastructure,5,0.008,0.0177,63,other
-Anthropic,JavaScript,Programming Languages,4,0.0064,0.0695,64,other
-Anthropic,Vector databases,LLM & Inference Tools,4,0.0064,0.0128,64,other
-Anthropic,Kafka,Data Engineering & Analytics,4,0.0064,0.0161,64,other
-Anthropic,Tableau,Data Engineering & Analytics,4,0.0064,0.0044,64,other
-Anthropic,Looker,Data Engineering & Analytics,4,0.0064,0.0007,64,other
-Anthropic,Power BI,Data Engineering & Analytics,4,0.0064,0.0024,64,other
-Anthropic,Docker,DevOps & Infrastructure,4,0.0064,0.0346,64,other
-Anthropic,Compilers,GPU & HPC,4,0.0064,0.0225,64,other
-Anthropic,DNS,Networking,4,0.0064,0.0065,64,other
-Anthropic,C,Programming Languages,3,0.0048,0.0519,73,other
-Anthropic,TensorFlow,ML Frameworks,3,0.0048,0.0152,73,other
-Anthropic,pandas,ML Frameworks,3,0.0048,0.0082,73,other
-Anthropic,NLP,ML & AI Concepts,3,0.0048,0.005,73,other
-Anthropic,PostgreSQL,Databases,3,0.0048,0.0145,73,other
-Anthropic,CUDA,GPU & HPC,3,0.0048,0.0583,73,other
-Anthropic,ASIC,Hardware & Semiconductor,3,0.0048,0.0422,73,other
-Anthropic,DFT,Hardware & Semiconductor,3,0.0048,0.0179,73,other
-Anthropic,HTML / CSS,Web & APIs,3,0.0048,0.0052,73,other
-Anthropic,Swift,Programming Languages,2,0.0032,0.001,82,other
-Anthropic,Computer vision,ML & AI Concepts,2,0.0032,0.0136,82,other
-Anthropic,Triton,LLM & Inference Tools,2,0.0032,0.0102,82,other
-Anthropic,Databricks,Data Engineering & Analytics,2,0.0032,0.004,82,other
-Anthropic,Snowflake,Data Engineering & Analytics,2,0.0032,0.033,82,other
-Anthropic,Redis,Databases,2,0.0032,0.0014,82,other
-Anthropic,SRE,DevOps & Infrastructure,2,0.0032,0.017,82,other
-Anthropic,NCCL,GPU & HPC,2,0.0032,0.015,82,other
-Anthropic,Kernel optimisation,GPU & HPC,2,0.0032,0.0083,82,other
-Anthropic,RTL,Hardware & Semiconductor,2,0.0032,0.0297,82,other
-Anthropic,Embedded systems,Hardware & Semiconductor,2,0.0032,0.034,82,other
-Anthropic,Physical design,Hardware & Semiconductor,2,0.0032,0.0207,82,other
-Anthropic,Signal integrity,Hardware & Semiconductor,2,0.0032,0.0203,82,other
-Anthropic,Ethernet,Networking,2,0.0032,0.0354,82,other
-Anthropic,BGP,Networking,2,0.0032,0.0079,82,other
-Anthropic,Node.js,Web & APIs,2,0.0032,0.0056,82,other
-Anthropic,REST APIs,Web & APIs,2,0.0032,0.0075,82,other
-Anthropic,Kotlin,Programming Languages,1,0.0016,0.0019,99,other
-Anthropic,RAG,ML & AI Concepts,1,0.0016,0.0285,99,other
-Anthropic,MLOps,ML & AI Concepts,1,0.0016,0.0425,99,other
-Anthropic,MySQL,Databases,1,0.0016,0.0126,99,other
-Anthropic,DynamoDB,Databases,1,0.0016,0.0,99,other
-Anthropic,OLTP,Databases,1,0.0016,0.0153,99,other
-Anthropic,Ansible,DevOps & Infrastructure,1,0.0016,0.0116,99,other
-Anthropic,RDMA,GPU & HPC,1,0.0016,0.0168,99,other
-Anthropic,InfiniBand,GPU & HPC,1,0.0016,0.0323,99,other
-Anthropic,FPGA,Hardware & Semiconductor,1,0.0016,0.0076,99,other
-Anthropic,PCIe,Hardware & Semiconductor,1,0.0016,0.0266,99,other
-Anthropic,UVM,Hardware & Semiconductor,1,0.0016,0.0123,99,other
-Anthropic,EDA tools,Hardware & Semiconductor,1,0.0016,0.0216,99,other
-Anthropic,PCB design,Hardware & Semiconductor,1,0.0016,0.0168,99,other
-Anthropic,TCP/IP,Networking,1,0.0016,0.0124,99,other
-Anthropic,GraphQL,Web & APIs,1,0.0016,0.002,99,other
-Databricks,AWS,Cloud,393,0.4411,0.0575,1,distinctive
-Databricks,Azure,Cloud,376,0.422,0.0364,2,distinctive
-Databricks,Python,Programming Languages,368,0.413,0.3261,3,common
-Databricks,GCP,Cloud,347,0.3895,0.0505,4,distinctive
-Databricks,Spark,Data Engineering & Analytics,277,0.3109,0.0127,5,distinctive
-Databricks,SQL,Programming Languages,262,0.2941,0.0682,6,distinctive
-Databricks,Data warehousing,Data Engineering & Analytics,256,0.2873,0.0087,7,distinctive
-Databricks,Scala,Programming Languages,222,0.2492,0.0018,8,distinctive
-Databricks,Distributed systems,DevOps & Infrastructure,194,0.2177,0.1133,9,common
-Databricks,ETL / ELT,Data Engineering & Analytics,185,0.2076,0.0564,10,distinctive
-Databricks,Java,Programming Languages,146,0.1639,0.0209,11,distinctive
-Databricks,Go-to-market,Business & GTM,142,0.1594,0.2068,12,other
-Databricks,Machine learning,ML & AI Concepts,123,0.138,0.1139,13,common
-Databricks,AI agents,ML & AI Concepts,116,0.1302,0.1689,14,common
-Databricks,Product management,Business & GTM,111,0.1246,0.0492,15,distinctive
-Databricks,CI/CD,DevOps & Infrastructure,106,0.119,0.0554,16,distinctive
-Databricks,MLOps,ML & AI Concepts,102,0.1145,0.0049,17,distinctive
-Databricks,Generative AI,ML & AI Concepts,94,0.1055,0.0496,18,distinctive
-Databricks,JavaScript,Programming Languages,87,0.0976,0.0391,19,distinctive
-Databricks,Snowflake,Data Engineering & Analytics,85,0.0954,0.0023,20,distinctive
-Databricks,TypeScript,Programming Languages,81,0.0909,0.0378,21,distinctive
-Databricks,Salesforce,Business & GTM,75,0.0842,0.0189,22,distinctive
-Databricks,Delta Lake,Data Engineering & Analytics,74,0.0831,0.0009,23,distinctive
-Databricks,LLMs,ML & AI Concepts,72,0.0808,0.2136,24,common
-Databricks,Observability,DevOps & Infrastructure,69,0.0774,0.1043,25,common
-Databricks,Kubernetes,DevOps & Infrastructure,63,0.0707,0.0794,26,other
-Databricks,C++,Programming Languages,61,0.0685,0.1233,27,other
-Databricks,Enterprise sales,Business & GTM,59,0.0662,0.0412,28,other
-Databricks,MEDDPICC / MEDDIC,Business & GTM,52,0.0584,0.0,29,distinctive
-Databricks,MLflow,ML Frameworks,48,0.0539,0.0001,30,distinctive
-Databricks,Stakeholder management,Business & GTM,46,0.0516,0.0238,31,distinctive
-Databricks,Hadoop,Data Engineering & Analytics,42,0.0471,0.0008,32,other
-Databricks,RAG,ML & AI Concepts,41,0.046,0.0137,33,other
-Databricks,OLTP,Databases,41,0.046,0.0005,33,other
-Databricks,Docker,DevOps & Infrastructure,37,0.0415,0.0229,35,other
-Databricks,Statistics,ML & AI Concepts,33,0.037,0.0289,36,other
-Databricks,Microservices,DevOps & Infrastructure,31,0.0348,0.0071,37,other
-Databricks,Fine-tuning,ML & AI Concepts,30,0.0337,0.0246,38,other
-Databricks,Kafka,Data Engineering & Analytics,30,0.0337,0.007,38,other
-Databricks,Terraform,DevOps & Infrastructure,28,0.0314,0.0198,40,other
-Databricks,Go,Programming Languages,27,0.0303,0.049,41,other
-Databricks,PostgreSQL,Databases,26,0.0292,0.0064,42,other
-Databricks,Vector databases,LLM & Inference Tools,25,0.0281,0.0056,43,other
-Databricks,Security engineering,Security,24,0.0269,0.0262,44,other
-Databricks,PyTorch,ML Frameworks,23,0.0258,0.0417,45,other
-Databricks,MySQL,Databases,22,0.0247,0.0049,46,other
-Databricks,LangChain,LLM & Inference Tools,21,0.0236,0.0041,47,other
-Databricks,GPU,GPU & HPC,21,0.0236,0.2268,47,other
-Databricks,scikit-learn,ML Frameworks,19,0.0213,0.0011,49,other
-Databricks,IAM,Security,19,0.0213,0.0156,49,other
-Databricks,Incident response,Security,19,0.0213,0.0535,49,other
-Databricks,pandas,ML Frameworks,18,0.0202,0.0031,52,other
-Databricks,Inference,ML & AI Concepts,17,0.0191,0.1054,53,other
-Databricks,R,Programming Languages,16,0.018,0.006,54,other
-Databricks,Hugging Face,ML Frameworks,16,0.018,0.0032,54,other
-Databricks,React,Web & APIs,16,0.018,0.016,54,other
-Databricks,Linux,DevOps & Infrastructure,15,0.0168,0.0954,57,other
-Databricks,Cryptography,Security,14,0.0157,0.009,58,other
-Databricks,MCP,LLM & Inference Tools,13,0.0146,0.0275,59,other
-Databricks,"Compliance (SOC 2, FedRAMP, ISO)",Security,12,0.0135,0.0174,60,other
-Databricks,GitHub,DevOps & Infrastructure,11,0.0123,0.0138,61,other
-Databricks,SRE,DevOps & Infrastructure,11,0.0123,0.0139,61,other
-Databricks,OAuth,Security,11,0.0123,0.0079,61,other
-Databricks,HTML / CSS,Web & APIs,11,0.0123,0.0027,61,other
-Databricks,Deep learning,ML & AI Concepts,10,0.0112,0.0951,65,other
-Databricks,Evals,ML & AI Concepts,9,0.0101,0.0608,66,other
-Databricks,Rust,Programming Languages,8,0.009,0.0554,67,other
-Databricks,Node.js,Web & APIs,8,0.009,0.0037,67,other
-Databricks,Distributed training,ML & AI Concepts,7,0.0079,0.0334,69,other
-Databricks,Tableau,Data Engineering & Analytics,7,0.0079,0.0039,69,other
-Databricks,Prometheus,DevOps & Infrastructure,7,0.0079,0.0116,69,other
-Databricks,C#,Programming Languages,6,0.0067,0.0017,72,other
-Databricks,Bash / Shell,Programming Languages,6,0.0067,0.0298,72,other
-Databricks,Excel,Data Engineering & Analytics,6,0.0067,0.0078,72,other
-Databricks,REST APIs,Web & APIs,6,0.0067,0.0063,72,other
-Databricks,TensorFlow,ML Frameworks,5,0.0056,0.0149,76,other
-Databricks,Cassandra,Databases,5,0.0056,0.0004,76,other
-Databricks,Git,DevOps & Infrastructure,5,0.0056,0.0185,76,other
-Databricks,Grafana,DevOps & Infrastructure,5,0.0056,0.0131,76,other
-Databricks,Recommender systems,ML & AI Concepts,4,0.0045,0.0026,80,other
-Databricks,EDA tools,Hardware & Semiconductor,4,0.0045,0.0207,80,other
-Databricks,DNS,Networking,4,0.0045,0.0071,80,other
-Databricks,GraphQL,Web & APIs,4,0.0045,0.001,80,other
-Databricks,Ray,ML Frameworks,3,0.0034,0.0014,84,other
-Databricks,NLP,ML & AI Concepts,3,0.0034,0.0054,84,other
-Databricks,BigQuery,Data Engineering & Analytics,3,0.0034,0.0079,84,other
-Databricks,Elasticsearch,Databases,3,0.0034,0.0014,84,other
-Databricks,HPC,GPU & HPC,3,0.0034,0.0955,84,other
-Databricks,TCP/IP,Networking,3,0.0034,0.0118,84,other
-Databricks,Network protocols,Networking,3,0.0034,0.015,84,other
-Databricks,Airflow,Data Engineering & Analytics,2,0.0022,0.0075,91,other
-Databricks,Looker,Data Engineering & Analytics,2,0.0022,0.0021,91,other
-Databricks,Reinforcement learning,ML & AI Concepts,1,0.0011,0.0497,93,other
-Databricks,RLHF,ML & AI Concepts,1,0.0011,0.0084,93,other
-Databricks,AI safety / alignment,ML & AI Concepts,1,0.0011,0.0516,93,other
-Databricks,vLLM,LLM & Inference Tools,1,0.0011,0.0122,93,other
-Databricks,SGLang,LLM & Inference Tools,1,0.0011,0.0083,93,other
-Databricks,dbt,Data Engineering & Analytics,1,0.0011,0.0052,93,other
-Databricks,Slurm,DevOps & Infrastructure,1,0.0011,0.0143,93,other
-Databricks,CUDA,GPU & HPC,1,0.0011,0.0595,93,other
-Databricks,NCCL,GPU & HPC,1,0.0011,0.0157,93,other
-Databricks,cuDNN,GPU & HPC,1,0.0011,0.003,93,other
-Databricks,Threat modelling,Security,1,0.0011,0.015,93,other
-Databricks,gRPC,Web & APIs,1,0.0011,0.0026,93,other
-NVIDIA,GPU,GPU & HPC,1560,0.5799,0.0413,1,distinctive
-NVIDIA,Python,Programming Languages,1151,0.4279,0.3211,2,common
-NVIDIA,C++,Programming Languages,787,0.2926,0.0486,3,distinctive
-NVIDIA,Deep learning,ML & AI Concepts,692,0.2572,0.0131,4,distinctive
-NVIDIA,HPC,GPU & HPC,667,0.248,0.014,5,distinctive
-NVIDIA,Linux,DevOps & Infrastructure,631,0.2346,0.0228,6,distinctive
-NVIDIA,AI agents,ML & AI Concepts,463,0.1721,0.1549,7,common
-NVIDIA,CUDA,GPU & HPC,461,0.1714,0.0027,8,distinctive
-NVIDIA,LLMs,ML & AI Concepts,425,0.158,0.1879,9,common
-NVIDIA,Firmware,Hardware & Semiconductor,415,0.1543,0.02,10,distinctive
-NVIDIA,C,Programming Languages,385,0.1431,0.0058,11,distinctive
-NVIDIA,Inference,ML & AI Concepts,375,0.1394,0.0653,12,distinctive
-NVIDIA,Kubernetes,DevOps & Infrastructure,321,0.1193,0.0632,13,other
-NVIDIA,ASIC,Hardware & Semiconductor,319,0.1186,0.0043,14,distinctive
-NVIDIA,Machine learning,ML & AI Concepts,317,0.1178,0.1207,15,common
-NVIDIA,SoC,Hardware & Semiconductor,289,0.1074,0.0027,16,distinctive
-NVIDIA,Ethernet,Networking,249,0.0926,0.0056,17,distinctive
-NVIDIA,InfiniBand,GPU & HPC,248,0.0922,0.0021,18,distinctive
-NVIDIA,PyTorch,ML Frameworks,243,0.0903,0.0202,19,distinctive
+Anthropic,LLMs,ML & AI Concepts,244,0.3631,0.1172,1,common
+Anthropic,Go-to-market,Business & GTM,183,0.2723,0.1752,2,other
+Anthropic,Python,Programming Languages,174,0.2589,0.3593,3,common
+Anthropic,Machine learning,ML & AI Concepts,105,0.1562,0.1056,4,common
+Anthropic,AI agents,ML & AI Concepts,103,0.1533,0.1595,5,common
+Anthropic,Distributed systems,DevOps & Infrastructure,74,0.1101,0.1432,6,common
+Anthropic,Evals,ML & AI Concepts,69,0.1027,0.0313,7,distinctive
+Anthropic,AI safety / alignment,ML & AI Concepts,69,0.1027,0.0173,7,distinctive
+Anthropic,AWS,Cloud,67,0.0997,0.1613,9,other
+Anthropic,GCP,Cloud,66,0.0982,0.1392,10,other
+Anthropic,SQL,Programming Languages,65,0.0967,0.125,11,other
+Anthropic,Inference,ML & AI Concepts,63,0.0938,0.0747,12,other
+Anthropic,Enterprise sales,Business & GTM,60,0.0893,0.0365,13,distinctive
+Anthropic,Reinforcement learning,ML & AI Concepts,53,0.0789,0.0233,14,distinctive
+Anthropic,Rust,Programming Languages,49,0.0729,0.0329,15,distinctive
+Anthropic,Observability,DevOps & Infrastructure,44,0.0655,0.103,16,common
+Anthropic,ETL / ELT,Data Engineering & Analytics,41,0.061,0.0937,17,other
+Anthropic,Incident response,Security,41,0.061,0.0388,17,other
+Anthropic,Kubernetes,DevOps & Infrastructure,40,0.0595,0.0752,19,other
+Anthropic,Go,Programming Languages,39,0.058,0.0381,20,other
+Anthropic,MCP,LLM & Inference Tools,38,0.0565,0.0145,21,distinctive
+Anthropic,TypeScript,Programming Languages,36,0.0536,0.0463,22,other
+Anthropic,Generative AI,ML & AI Concepts,31,0.0461,0.0708,23,other
+Anthropic,Salesforce,Business & GTM,31,0.0461,0.0361,23,other
+Anthropic,Security engineering,Security,30,0.0446,0.0184,25,other
+Anthropic,GPU,GPU & HPC,29,0.0432,0.2148,26,other
+Anthropic,Distributed training,ML & AI Concepts,27,0.0402,0.0226,27,other
+Anthropic,Azure,Cloud,26,0.0387,0.1532,28,other
+Anthropic,"Compliance (SOC 2, FedRAMP, ISO)",Security,25,0.0372,0.0076,29,other
+Anthropic,CI/CD,DevOps & Infrastructure,24,0.0357,0.0748,30,other
+Anthropic,Stakeholder management,Business & GTM,21,0.0312,0.0285,31,other
+Anthropic,Java,Programming Languages,19,0.0283,0.0684,32,other
+Anthropic,Fine-tuning,ML & AI Concepts,19,0.0283,0.0269,32,other
+Anthropic,C++,Programming Languages,18,0.0268,0.1373,34,other
+Anthropic,IAM,Security,18,0.0268,0.0137,34,other
+Anthropic,PyTorch,ML Frameworks,16,0.0238,0.0419,36,other
+Anthropic,Product management,Business & GTM,15,0.0223,0.0841,37,other
+Anthropic,Linux,DevOps & Infrastructure,14,0.0208,0.0944,38,other
+Anthropic,HPC,GPU & HPC,14,0.0208,0.0903,38,other
+Anthropic,React,Web & APIs,13,0.0193,0.0154,40,other
+Anthropic,JAX,ML Frameworks,12,0.0179,0.0089,41,other
+Anthropic,Interpretability,ML & AI Concepts,12,0.0179,0.0016,41,other
+Anthropic,Threat modelling,Security,12,0.0179,0.0103,41,other
+Anthropic,Terraform,DevOps & Infrastructure,11,0.0164,0.0239,44,other
+Anthropic,Firmware,Hardware & Semiconductor,11,0.0164,0.065,44,other
+Anthropic,Bash / Shell,Programming Languages,10,0.0149,0.0268,46,other
+Anthropic,BigQuery,Data Engineering & Analytics,10,0.0149,0.0032,46,other
+Anthropic,Cryptography,Security,10,0.0149,0.0091,46,other
+Anthropic,Deep learning,ML & AI Concepts,9,0.0134,0.0946,49,other
+Anthropic,Statistics,ML & AI Concepts,9,0.0134,0.0324,49,other
+Anthropic,GitHub,DevOps & Infrastructure,8,0.0119,0.013,51,other
+Anthropic,OAuth,Security,8,0.0119,0.008,51,other
+Anthropic,R,Programming Languages,7,0.0104,0.0083,53,other
+Anthropic,RLHF,ML & AI Concepts,7,0.0104,0.005,53,other
+Anthropic,Transformers,ML & AI Concepts,7,0.0104,0.0056,53,other
+Anthropic,Data warehousing,Data Engineering & Analytics,7,0.0104,0.1024,53,other
+Anthropic,Excel,Data Engineering & Analytics,7,0.0104,0.0078,53,other
+Anthropic,Spark,Data Engineering & Analytics,6,0.0089,0.1118,58,other
+Anthropic,C,Programming Languages,5,0.0074,0.0515,59,other
+Anthropic,Airflow,Data Engineering & Analytics,5,0.0074,0.0034,59,other
+Anthropic,Git,DevOps & Infrastructure,5,0.0074,0.0174,59,other
+Anthropic,JavaScript,Programming Languages,4,0.006,0.0646,62,other
+Anthropic,Vector databases,LLM & Inference Tools,4,0.006,0.0123,62,other
+Anthropic,Kafka,Data Engineering & Analytics,4,0.006,0.0181,62,other
+Anthropic,dbt,Data Engineering & Analytics,4,0.006,0.0009,62,other
+Anthropic,Tableau,Data Engineering & Analytics,4,0.006,0.0049,62,other
+Anthropic,Looker,Data Engineering & Analytics,4,0.006,0.0008,62,other
+Anthropic,PostgreSQL,Databases,4,0.006,0.014,62,other
+Anthropic,Docker,DevOps & Infrastructure,4,0.006,0.0347,62,other
+Anthropic,Compilers,GPU & HPC,4,0.006,0.0225,62,other
+Anthropic,ASIC,Hardware & Semiconductor,4,0.006,0.0425,62,other
+Anthropic,DNS,Networking,4,0.006,0.0066,62,other
+Anthropic,HTML / CSS,Web & APIs,4,0.006,0.0051,62,other
+Anthropic,TensorFlow,ML Frameworks,3,0.0045,0.0149,74,other
+Anthropic,pandas,ML Frameworks,3,0.0045,0.0083,74,other
+Anthropic,NLP,ML & AI Concepts,3,0.0045,0.0046,74,other
+Anthropic,Computer vision,ML & AI Concepts,3,0.0045,0.0136,74,other
+Anthropic,Power BI,Data Engineering & Analytics,3,0.0045,0.0024,74,other
+Anthropic,Redis,Databases,3,0.0045,0.0014,74,other
+Anthropic,Grafana,DevOps & Infrastructure,3,0.0045,0.0113,74,other
+Anthropic,CUDA,GPU & HPC,3,0.0045,0.0583,74,other
+Anthropic,RTL,Hardware & Semiconductor,3,0.0045,0.03,74,other
+Anthropic,DFT,Hardware & Semiconductor,3,0.0045,0.0179,74,other
+Anthropic,Embedded systems,Hardware & Semiconductor,3,0.0045,0.0335,74,other
+Anthropic,Physical design,Hardware & Semiconductor,3,0.0045,0.0211,74,other
+Anthropic,Swift,Programming Languages,2,0.003,0.001,86,other
+Anthropic,Triton,LLM & Inference Tools,2,0.003,0.0102,86,other
+Anthropic,Prometheus,DevOps & Infrastructure,2,0.003,0.0111,86,other
+Anthropic,SRE,DevOps & Infrastructure,2,0.003,0.0172,86,other
+Anthropic,NCCL,GPU & HPC,2,0.003,0.015,86,other
+Anthropic,Kernel optimisation,GPU & HPC,2,0.003,0.0079,86,other
+Anthropic,Signal integrity,Hardware & Semiconductor,2,0.003,0.0202,86,other
+Anthropic,Ethernet,Networking,2,0.003,0.0358,86,other
+Anthropic,BGP,Networking,2,0.003,0.0078,86,other
+Anthropic,Node.js,Web & APIs,2,0.003,0.0054,86,other
+Anthropic,REST APIs,Web & APIs,2,0.003,0.0068,86,other
+Anthropic,Kotlin,Programming Languages,1,0.0015,0.0019,97,other
+Anthropic,RAG,ML & AI Concepts,1,0.0015,0.0276,97,other
+Anthropic,MLOps,ML & AI Concepts,1,0.0015,0.0367,97,other
+Anthropic,Databricks,Data Engineering & Analytics,1,0.0015,0.004,97,other
+Anthropic,Snowflake,Data Engineering & Analytics,1,0.0015,0.036,97,other
+Anthropic,MySQL,Databases,1,0.0015,0.0124,97,other
+Anthropic,DynamoDB,Databases,1,0.0015,0.0,97,other
+Anthropic,OLTP,Databases,1,0.0015,0.0148,97,other
+Anthropic,Ansible,DevOps & Infrastructure,1,0.0015,0.0115,97,other
+Anthropic,RDMA,GPU & HPC,1,0.0015,0.0168,97,other
+Anthropic,InfiniBand,GPU & HPC,1,0.0015,0.0322,97,other
+Anthropic,Verilog / SystemVerilog,Hardware & Semiconductor,1,0.0015,0.0247,97,other
+Anthropic,FPGA,Hardware & Semiconductor,1,0.0015,0.0076,97,other
+Anthropic,PCIe,Hardware & Semiconductor,1,0.0015,0.0266,97,other
+Anthropic,UVM,Hardware & Semiconductor,1,0.0015,0.0123,97,other
+Anthropic,EDA tools,Hardware & Semiconductor,1,0.0015,0.0213,97,other
+Anthropic,SoC,Hardware & Semiconductor,1,0.0015,0.0384,97,other
+Anthropic,PCB design,Hardware & Semiconductor,1,0.0015,0.0168,97,other
+Anthropic,TCP/IP,Networking,1,0.0015,0.0125,97,other
+Anthropic,GraphQL,Web & APIs,1,0.0015,0.0021,97,other
+Databricks,AWS,Cloud,357,0.4281,0.0518,1,distinctive
+Databricks,Azure,Cloud,340,0.4077,0.0302,2,distinctive
+Databricks,Python,Programming Languages,331,0.3969,0.3133,3,common
+Databricks,GCP,Cloud,317,0.3801,0.0452,4,distinctive
+Databricks,Spark,Data Engineering & Analytics,258,0.3094,0.0117,5,distinctive
+Databricks,Data warehousing,Data Engineering & Analytics,248,0.2974,0.0067,6,distinctive
+Databricks,SQL,Programming Languages,246,0.295,0.0589,7,distinctive
+Databricks,Scala,Programming Languages,196,0.235,0.0014,8,distinctive
+Databricks,Distributed systems,DevOps & Infrastructure,170,0.2038,0.112,9,common
+Databricks,ETL / ELT,Data Engineering & Analytics,164,0.1966,0.0485,10,distinctive
+Databricks,Java,Programming Languages,143,0.1715,0.0206,11,distinctive
+Databricks,Go-to-market,Business & GTM,143,0.1715,0.2088,11,other
+Databricks,AI agents,ML & AI Concepts,117,0.1403,0.1638,13,common
+Databricks,Machine learning,ML & AI Concepts,115,0.1379,0.1117,14,common
+Databricks,Product management,Business & GTM,104,0.1247,0.05,15,distinctive
+Databricks,Generative AI,ML & AI Concepts,88,0.1055,0.051,16,distinctive
+Databricks,Snowflake,Data Engineering & Analytics,87,0.1043,0.0017,17,distinctive
+Databricks,MLOps,ML & AI Concepts,81,0.0971,0.0048,18,distinctive
+Databricks,CI/CD,DevOps & Infrastructure,80,0.0959,0.0547,19,other
+Databricks,Delta Lake,Data Engineering & Analytics,79,0.0947,0.0009,20,distinctive
+Databricks,Salesforce,Business & GTM,79,0.0947,0.0199,20,distinctive
+Databricks,LLMs,ML & AI Concepts,72,0.0863,0.2095,22,common
+Databricks,JavaScript,Programming Languages,69,0.0827,0.039,23,distinctive
+Databricks,TypeScript,Programming Languages,64,0.0767,0.0385,24,other
+Databricks,Observability,DevOps & Infrastructure,62,0.0743,0.1001,25,common
+Databricks,C++,Programming Languages,59,0.0707,0.1226,26,other
+Databricks,Enterprise sales,Business & GTM,59,0.0707,0.0427,26,other
+Databricks,MLflow,ML Frameworks,52,0.0624,0.0001,28,distinctive
+Databricks,Kubernetes,DevOps & Infrastructure,51,0.0612,0.0747,29,other
+Databricks,Hadoop,Data Engineering & Analytics,45,0.054,0.0008,30,distinctive
+Databricks,MEDDPICC / MEDDIC,Business & GTM,45,0.054,0.0,30,distinctive
+Databricks,Stakeholder management,Business & GTM,41,0.0492,0.0226,32,other
+Databricks,RAG,ML & AI Concepts,37,0.0444,0.0133,33,other
+Databricks,OLTP,Databases,37,0.0444,0.0005,33,other
+Databricks,Kafka,Data Engineering & Analytics,35,0.042,0.0061,35,other
+Databricks,Docker,DevOps & Infrastructure,35,0.042,0.0227,35,other
+Databricks,Fine-tuning,ML & AI Concepts,30,0.036,0.0243,37,other
+Databricks,Statistics,ML & AI Concepts,29,0.0348,0.0253,38,other
+Databricks,Microservices,DevOps & Infrastructure,29,0.0348,0.0071,38,other
+Databricks,Go,Programming Languages,26,0.0312,0.047,40,other
+Databricks,Terraform,DevOps & Infrastructure,26,0.0312,0.019,40,other
+Databricks,PostgreSQL,Databases,23,0.0276,0.0067,42,other
+Databricks,PyTorch,ML Frameworks,22,0.0264,0.0411,43,other
+Databricks,Vector databases,LLM & Inference Tools,22,0.0264,0.0055,43,other
+Databricks,LangChain,LLM & Inference Tools,20,0.024,0.0041,45,other
+Databricks,MySQL,Databases,20,0.024,0.0049,45,other
+Databricks,GPU,GPU & HPC,19,0.0228,0.2216,47,other
+Databricks,Security engineering,Security,19,0.0228,0.0256,47,other
+Databricks,IAM,Security,19,0.0228,0.0151,47,other
+Databricks,Incident response,Security,19,0.0228,0.0515,47,other
+Databricks,scikit-learn,ML Frameworks,18,0.0216,0.0011,51,other
+Databricks,pandas,ML Frameworks,17,0.0204,0.003,52,other
+Databricks,R,Programming Languages,16,0.0192,0.0053,53,other
+Databricks,Inference,ML & AI Concepts,16,0.0192,0.0996,53,other
+Databricks,Hugging Face,ML Frameworks,15,0.018,0.0032,55,other
+Databricks,Linux,DevOps & Infrastructure,15,0.018,0.0953,55,other
+Databricks,React,Web & APIs,15,0.018,0.0158,55,other
+Databricks,MCP,LLM & Inference Tools,13,0.0156,0.0282,58,other
+Databricks,GitHub,DevOps & Infrastructure,12,0.0144,0.0122,59,other
+Databricks,"Compliance (SOC 2, FedRAMP, ISO)",Security,12,0.0144,0.0152,59,other
+Databricks,SRE,DevOps & Infrastructure,11,0.0132,0.0138,61,other
+Databricks,OAuth,Security,11,0.0132,0.0076,61,other
+Databricks,Cryptography,Security,11,0.0132,0.0097,61,other
+Databricks,Deep learning,ML & AI Concepts,10,0.012,0.0951,64,other
+Databricks,HTML / CSS,Web & APIs,10,0.012,0.0031,64,other
+Databricks,Evals,ML & AI Concepts,8,0.0096,0.0623,66,other
+Databricks,Tableau,Data Engineering & Analytics,8,0.0096,0.0037,66,other
+Databricks,Excel,Data Engineering & Analytics,8,0.0096,0.0081,66,other
+Databricks,Rust,Programming Languages,7,0.0084,0.0544,69,other
+Databricks,Distributed training,ML & AI Concepts,7,0.0084,0.0332,69,other
+Databricks,BigQuery,Data Engineering & Analytics,7,0.0084,0.0053,69,other
+Databricks,Prometheus,DevOps & Infrastructure,7,0.0084,0.0093,69,other
+Databricks,Node.js,Web & APIs,7,0.0084,0.0036,69,other
+Databricks,Bash / Shell,Programming Languages,6,0.0072,0.0294,74,other
+Databricks,Cassandra,Databases,6,0.0072,0.0004,74,other
+Databricks,C#,Programming Languages,5,0.006,0.0017,76,other
+Databricks,Grafana,DevOps & Infrastructure,5,0.006,0.0108,76,other
+Databricks,REST APIs,Web & APIs,5,0.006,0.0058,76,other
+Databricks,TensorFlow,ML Frameworks,4,0.0048,0.0148,79,other
+Databricks,Git,DevOps & Infrastructure,4,0.0048,0.0183,79,other
+Databricks,DNS,Networking,4,0.0048,0.007,79,other
+Databricks,GraphQL,Web & APIs,4,0.0048,0.001,79,other
+Databricks,Ray,ML Frameworks,3,0.0036,0.0014,83,other
+Databricks,Recommender systems,ML & AI Concepts,3,0.0036,0.0026,83,other
+Databricks,HPC,GPU & HPC,3,0.0036,0.096,83,other
+Databricks,EDA tools,Hardware & Semiconductor,3,0.0036,0.0206,83,other
+Databricks,TCP/IP,Networking,3,0.0036,0.0118,83,other
+Databricks,Network protocols,Networking,3,0.0036,0.015,83,other
+Databricks,NLP,ML & AI Concepts,2,0.0024,0.0053,89,other
+Databricks,Airflow,Data Engineering & Analytics,2,0.0024,0.0051,89,other
+Databricks,Looker,Data Engineering & Analytics,2,0.0024,0.002,89,other
+Databricks,Elasticsearch,Databases,2,0.0024,0.0014,89,other
+Databricks,Threat modelling,Security,2,0.0024,0.0154,89,other
+Databricks,Reinforcement learning,ML & AI Concepts,1,0.0012,0.0492,94,other
+Databricks,RLHF,ML & AI Concepts,1,0.0012,0.0081,94,other
+Databricks,AI safety / alignment,ML & AI Concepts,1,0.0012,0.0512,94,other
+Databricks,vLLM,LLM & Inference Tools,1,0.0012,0.0121,94,other
+Databricks,SGLang,LLM & Inference Tools,1,0.0012,0.0083,94,other
+Databricks,dbt,Data Engineering & Analytics,1,0.0012,0.0025,94,other
+Databricks,Slurm,DevOps & Infrastructure,1,0.0012,0.0143,94,other
+Databricks,CUDA,GPU & HPC,1,0.0012,0.0594,94,other
+Databricks,NCCL,GPU & HPC,1,0.0012,0.0156,94,other
+Databricks,cuDNN,GPU & HPC,1,0.0012,0.003,94,other
+Databricks,gRPC,Web & APIs,1,0.0012,0.0022,94,other
+NVIDIA,GPU,GPU & HPC,1560,0.5799,0.0359,1,distinctive
+NVIDIA,Python,Programming Languages,1151,0.4279,0.303,2,common
+NVIDIA,C++,Programming Languages,787,0.2926,0.0487,3,distinctive
+NVIDIA,Deep learning,ML & AI Concepts,692,0.2572,0.0134,4,distinctive
+NVIDIA,HPC,GPU & HPC,667,0.248,0.0145,5,distinctive
+NVIDIA,Linux,DevOps & Infrastructure,631,0.2346,0.0231,6,distinctive
+NVIDIA,AI agents,ML & AI Concepts,463,0.1721,0.1532,7,common
+NVIDIA,CUDA,GPU & HPC,461,0.1714,0.0026,8,distinctive
+NVIDIA,LLMs,ML & AI Concepts,425,0.158,0.1856,9,common
+NVIDIA,Firmware,Hardware & Semiconductor,415,0.1543,0.019,10,distinctive
+NVIDIA,C,Programming Languages,385,0.1431,0.0062,11,distinctive
+NVIDIA,Inference,ML & AI Concepts,375,0.1394,0.0595,12,distinctive
+NVIDIA,Kubernetes,DevOps & Infrastructure,321,0.1193,0.0553,13,distinctive
+NVIDIA,ASIC,Hardware & Semiconductor,319,0.1186,0.005,14,distinctive
+NVIDIA,Machine learning,ML & AI Concepts,317,0.1178,0.1184,15,common
+NVIDIA,SoC,Hardware & Semiconductor,289,0.1074,0.0031,16,distinctive
+NVIDIA,Ethernet,Networking,249,0.0926,0.0059,17,distinctive
+NVIDIA,InfiniBand,GPU & HPC,248,0.0922,0.002,18,distinctive
+NVIDIA,PyTorch,ML Frameworks,243,0.0903,0.0197,19,distinctive
 NVIDIA,Perl,Programming Languages,233,0.0866,0.0,20,distinctive
-NVIDIA,CI/CD,DevOps & Infrastructure,224,0.0833,0.0673,21,other
+NVIDIA,CI/CD,DevOps & Infrastructure,224,0.0833,0.0589,21,other
 NVIDIA,Embedded systems,Hardware & Semiconductor,216,0.0803,0.0083,22,distinctive
-NVIDIA,RTL,Hardware & Semiconductor,215,0.0799,0.0041,23,distinctive
-NVIDIA,Observability,DevOps & Infrastructure,209,0.0777,0.1042,24,common
-NVIDIA,Distributed systems,DevOps & Infrastructure,200,0.0743,0.1611,25,common
-NVIDIA,Generative AI,ML & AI Concepts,193,0.0717,0.0609,26,other
-NVIDIA,Product management,Business & GTM,185,0.0688,0.0678,27,other
-NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,184,0.0684,0.0019,28,distinctive
+NVIDIA,RTL,Hardware & Semiconductor,215,0.0799,0.0049,23,distinctive
+NVIDIA,Observability,DevOps & Infrastructure,209,0.0777,0.099,24,common
+NVIDIA,Distributed systems,DevOps & Infrastructure,200,0.0743,0.1551,25,common
+NVIDIA,Generative AI,ML & AI Concepts,193,0.0717,0.0622,26,other
+NVIDIA,Product management,Business & GTM,185,0.0688,0.0686,27,other
+NVIDIA,Verilog / SystemVerilog,Hardware & Semiconductor,184,0.0684,0.0024,28,distinctive
 NVIDIA,PCIe,Hardware & Semiconductor,184,0.0684,0.0043,28,distinctive
-NVIDIA,Bash / Shell,Programming Languages,179,0.0665,0.0099,30,distinctive
-NVIDIA,Compilers,GPU & HPC,160,0.0595,0.0048,31,distinctive
+NVIDIA,Bash / Shell,Programming Languages,179,0.0665,0.0096,30,distinctive
+NVIDIA,Compilers,GPU & HPC,160,0.0595,0.0046,31,distinctive
 NVIDIA,NVLink,GPU & HPC,155,0.0576,0.0004,32,distinctive
 NVIDIA,Docker,DevOps & Infrastructure,152,0.0565,0.0179,33,distinctive
-NVIDIA,Physical design,Hardware & Semiconductor,149,0.0554,0.0034,34,distinctive
-NVIDIA,EDA tools,Hardware & Semiconductor,147,0.0546,0.0039,35,distinctive
-NVIDIA,Signal integrity,Hardware & Semiconductor,139,0.0517,0.0041,36,distinctive
-NVIDIA,DFT,Hardware & Semiconductor,135,0.0502,0.0027,37,distinctive
-NVIDIA,Go-to-market,Business & GTM,132,0.0491,0.2436,38,other
+NVIDIA,Physical design,Hardware & Semiconductor,149,0.0554,0.0041,34,distinctive
+NVIDIA,EDA tools,Hardware & Semiconductor,147,0.0546,0.0036,35,distinctive
+NVIDIA,Signal integrity,Hardware & Semiconductor,139,0.0517,0.004,36,distinctive
+NVIDIA,DFT,Hardware & Semiconductor,135,0.0502,0.0026,37,distinctive
+NVIDIA,Go-to-market,Business & GTM,132,0.0491,0.2496,38,other
 NVIDIA,DGX,GPU & HPC,129,0.048,0.0004,39,other
 NVIDIA,TensorRT,LLM & Inference Tools,126,0.0468,0.0,40,other
 NVIDIA,RDMA,GPU & HPC,120,0.0446,0.0024,41,other
-NVIDIA,ETL / ELT,Data Engineering & Analytics,118,0.0439,0.111,42,other
-NVIDIA,Reinforcement learning,ML & AI Concepts,112,0.0416,0.0362,43,other
+NVIDIA,ETL / ELT,Data Engineering & Analytics,118,0.0439,0.0994,42,other
+NVIDIA,Reinforcement learning,ML & AI Concepts,112,0.0416,0.0357,43,other
 NVIDIA,Slurm,DevOps & Infrastructure,112,0.0416,0.0008,43,other
-NVIDIA,NCCL,GPU & HPC,112,0.0416,0.0022,43,other
+NVIDIA,NCCL,GPU & HPC,112,0.0416,0.0021,43,other
 NVIDIA,VLSI,Hardware & Semiconductor,112,0.0416,0.0,43,other
 NVIDIA,Network protocols,Networking,112,0.0416,0.0023,43,other
-NVIDIA,Go,Programming Languages,111,0.0413,0.0454,48,other
-NVIDIA,Git,DevOps & Infrastructure,106,0.0394,0.0072,49,other
+NVIDIA,Go,Programming Languages,111,0.0413,0.0437,48,other
+NVIDIA,Git,DevOps & Infrastructure,106,0.0394,0.0067,49,other
 NVIDIA,PCB design,Hardware & Semiconductor,105,0.039,0.0043,50,other
-NVIDIA,Computer vision,ML & AI Concepts,104,0.0387,0.0018,51,other
+NVIDIA,Computer vision,ML & AI Concepts,104,0.0387,0.0022,51,other
 NVIDIA,RoCE,Networking,103,0.0383,0.0019,52,other
-NVIDIA,Statistics,ML & AI Concepts,101,0.0375,0.0287,53,other
+NVIDIA,Statistics,ML & AI Concepts,101,0.0375,0.0243,53,other
 NVIDIA,UVM,Hardware & Semiconductor,99,0.0368,0.0005,54,other
-NVIDIA,RAG,ML & AI Concepts,97,0.0361,0.017,55,other
+NVIDIA,RAG,ML & AI Concepts,97,0.0361,0.016,55,other
 NVIDIA,vLLM,LLM & Inference Tools,95,0.0353,0.0008,56,other
-NVIDIA,Fine-tuning,ML & AI Concepts,93,0.0346,0.0243,57,other
+NVIDIA,Fine-tuning,ML & AI Concepts,93,0.0346,0.0248,57,other
 NVIDIA,Distributed training,ML & AI Concepts,93,0.0346,0.0245,57,other
 NVIDIA,NeMo,LLM & Inference Tools,92,0.0342,0.0,59,other
-NVIDIA,TensorFlow,ML Frameworks,89,0.0331,0.0058,60,other
+NVIDIA,TensorFlow,ML Frameworks,89,0.0331,0.0053,60,other
 NVIDIA,Tcl,Programming Languages,87,0.0323,0.0004,61,other
-NVIDIA,Rust,Programming Languages,85,0.0316,0.0479,62,other
-NVIDIA,Ansible,DevOps & Infrastructure,84,0.0312,0.0017,63,other
-NVIDIA,Triton,LLM & Inference Tools,82,0.0305,0.0011,64,other
+NVIDIA,Rust,Programming Languages,85,0.0316,0.0467,62,other
+NVIDIA,Ansible,DevOps & Infrastructure,84,0.0312,0.0016,63,other
+NVIDIA,Triton,LLM & Inference Tools,82,0.0305,0.001,64,other
 NVIDIA,MPI,GPU & HPC,82,0.0305,0.0004,64,other
 NVIDIA,TCP/IP,Networking,79,0.0294,0.0032,66,other
 NVIDIA,NIM,LLM & Inference Tools,72,0.0268,0.0,67,other
-NVIDIA,AWS,Cloud,71,0.0264,0.1958,68,other
-NVIDIA,SRE,DevOps & Infrastructure,67,0.0249,0.0097,69,other
-NVIDIA,SQL,Programming Languages,66,0.0245,0.158,70,other
-NVIDIA,JAX,ML Frameworks,66,0.0245,0.0072,70,other
+NVIDIA,AWS,Cloud,71,0.0264,0.1857,68,other
+NVIDIA,SRE,DevOps & Infrastructure,67,0.0249,0.0099,69,other
+NVIDIA,SQL,Programming Languages,66,0.0245,0.149,70,other
+NVIDIA,JAX,ML Frameworks,66,0.0245,0.0067,70,other
 NVIDIA,Static timing analysis,Hardware & Semiconductor,65,0.0242,0.0,72,other
 NVIDIA,SGLang,LLM & Inference Tools,64,0.0238,0.0008,73,other
-NVIDIA,Azure,Cloud,61,0.0227,0.1695,74,other
+NVIDIA,Azure,Cloud,61,0.0227,0.1586,74,other
 NVIDIA,FPGA,Hardware & Semiconductor,61,0.0227,0.0005,74,other
-NVIDIA,Incident response,Security,60,0.0223,0.0532,76,other
-NVIDIA,Java,Programming Languages,57,0.0212,0.0684,77,other
-NVIDIA,Grafana,DevOps & Infrastructure,57,0.0212,0.0079,77,other
-NVIDIA,GCP,Cloud,55,0.0204,0.1735,79,other
-NVIDIA,Kernel optimisation,GPU & HPC,55,0.0204,0.0026,79,other
+NVIDIA,Incident response,Security,60,0.0223,0.0517,76,other
+NVIDIA,Java,Programming Languages,57,0.0212,0.0707,77,other
+NVIDIA,Grafana,DevOps & Infrastructure,57,0.0212,0.0057,77,other
+NVIDIA,GCP,Cloud,55,0.0204,0.1651,79,other
+NVIDIA,Kernel optimisation,GPU & HPC,55,0.0204,0.0021,79,other
 NVIDIA,Microservices,DevOps & Infrastructure,54,0.0201,0.012,81,other
-NVIDIA,Prometheus,DevOps & Infrastructure,52,0.0193,0.0077,82,other
-NVIDIA,MCP,LLM & Inference Tools,48,0.0178,0.0265,83,other
-NVIDIA,BGP,Networking,48,0.0178,0.003,83,other
+NVIDIA,Prometheus,DevOps & Infrastructure,52,0.0193,0.0057,82,other
+NVIDIA,MCP,LLM & Inference Tools,48,0.0178,0.0274,83,other
+NVIDIA,BGP,Networking,48,0.0178,0.0029,83,other
 NVIDIA,VXLAN / EVPN,Networking,47,0.0175,0.0004,85,other
-NVIDIA,Spark,Data Engineering & Analytics,46,0.0171,0.1106,86,other
+NVIDIA,Spark,Data Engineering & Analytics,46,0.0171,0.1091,86,other
 NVIDIA,OpenCL,GPU & HPC,40,0.0149,0.0,87,other
-NVIDIA,GitHub,DevOps & Infrastructure,39,0.0145,0.013,88,other
-NVIDIA,Transformers,ML & AI Concepts,36,0.0134,0.0049,89,other
-NVIDIA,Terraform,DevOps & Infrastructure,36,0.0134,0.0259,89,other
-NVIDIA,MLOps,ML & AI Concepts,35,0.013,0.0387,91,other
+NVIDIA,GitHub,DevOps & Infrastructure,39,0.0145,0.0122,88,other
+NVIDIA,Transformers,ML & AI Concepts,36,0.0134,0.0046,89,other
+NVIDIA,Terraform,DevOps & Infrastructure,36,0.0134,0.0249,89,other
+NVIDIA,MLOps,ML & AI Concepts,35,0.013,0.0329,91,other
 NVIDIA,OSPF,Networking,34,0.0126,0.0011,92,other
 NVIDIA,MATLAB,Programming Languages,33,0.0123,0.0,93,other
-NVIDIA,LangChain,LLM & Inference Tools,33,0.0123,0.0079,93,other
-NVIDIA,NLP,ML & AI Concepts,31,0.0115,0.0027,95,other
-NVIDIA,Excel,Data Engineering & Analytics,31,0.0115,0.0062,95,other
-NVIDIA,Threat modelling,Security,31,0.0115,0.0116,95,other
-NVIDIA,REST APIs,Web & APIs,30,0.0112,0.0048,98,other
-NVIDIA,JavaScript,Programming Languages,28,0.0104,0.0682,99,other
+NVIDIA,LangChain,LLM & Inference Tools,33,0.0123,0.008,93,other
+NVIDIA,NLP,ML & AI Concepts,31,0.0115,0.0023,95,other
+NVIDIA,Excel,Data Engineering & Analytics,31,0.0115,0.0074,95,other
+NVIDIA,Threat modelling,Security,31,0.0115,0.0124,95,other
+NVIDIA,REST APIs,Web & APIs,30,0.0112,0.0041,98,other
+NVIDIA,JavaScript,Programming Languages,28,0.0104,0.0631,99,other
 NVIDIA,Hugging Face,ML Frameworks,26,0.0097,0.006,100,other
-NVIDIA,Evals,ML & AI Concepts,26,0.0097,0.0609,100,other
+NVIDIA,Evals,ML & AI Concepts,26,0.0097,0.0623,100,other
 NVIDIA,OpenMP,GPU & HPC,26,0.0097,0.0,100,other
-NVIDIA,Cryptography,Security,26,0.0097,0.011,100,other
+NVIDIA,Cryptography,Security,26,0.0097,0.0109,100,other
 NVIDIA,DNS,Networking,25,0.0093,0.0055,104,other
 NVIDIA,cuDNN,GPU & HPC,24,0.0089,0.0004,105,other
-NVIDIA,Databricks,Data Engineering & Analytics,23,0.0086,0.0022,106,other
-NVIDIA,Security engineering,Security,23,0.0086,0.0323,106,other
-NVIDIA,Vector databases,LLM & Inference Tools,22,0.0082,0.0123,108,other
-NVIDIA,React,Web & APIs,21,0.0078,0.0194,109,other
-NVIDIA,Power BI,Data Engineering & Analytics,19,0.0071,0.0021,110,other
-NVIDIA,TypeScript,Programming Languages,18,0.0067,0.0659,111,other
-NVIDIA,RLHF,ML & AI Concepts,16,0.0059,0.0068,112,other
-NVIDIA,IAM,Security,16,0.0059,0.0208,112,other
-NVIDIA,Recommender systems,ML & AI Concepts,15,0.0056,0.0023,114,other
-NVIDIA,AI safety / alignment,ML & AI Concepts,15,0.0056,0.0501,114,other
-NVIDIA,Kafka,Data Engineering & Analytics,15,0.0056,0.0164,114,other
-NVIDIA,gRPC,Web & APIs,15,0.0056,0.0011,114,other
-NVIDIA,C#,Programming Languages,14,0.0052,0.0022,118,other
-NVIDIA,Tableau,Data Engineering & Analytics,14,0.0052,0.0048,118,other
+NVIDIA,Databricks,Data Engineering & Analytics,23,0.0086,0.0016,106,other
+NVIDIA,Security engineering,Security,23,0.0086,0.0304,106,other
+NVIDIA,Vector databases,LLM & Inference Tools,22,0.0082,0.0115,108,other
+NVIDIA,React,Web & APIs,21,0.0078,0.0192,109,other
+NVIDIA,Power BI,Data Engineering & Analytics,19,0.0071,0.0015,110,other
+NVIDIA,TypeScript,Programming Languages,18,0.0067,0.0619,111,other
+NVIDIA,RLHF,ML & AI Concepts,16,0.0059,0.0065,112,other
+NVIDIA,IAM,Security,16,0.0059,0.0207,112,other
+NVIDIA,Recommender systems,ML & AI Concepts,15,0.0056,0.002,114,other
+NVIDIA,AI safety / alignment,ML & AI Concepts,15,0.0056,0.0497,114,other
+NVIDIA,Kafka,Data Engineering & Analytics,15,0.0056,0.0182,114,other
+NVIDIA,gRPC,Web & APIs,15,0.0056,0.0008,114,other
+NVIDIA,C#,Programming Languages,14,0.0052,0.002,118,other
+NVIDIA,Tableau,Data Engineering & Analytics,14,0.0052,0.0052,118,other
 NVIDIA,MongoDB,Databases,14,0.0052,0.0,118,other
-NVIDIA,Salesforce,Business & GTM,12,0.0045,0.0455,121,other
-NVIDIA,Ray,ML Frameworks,11,0.0041,0.0011,122,other
-NVIDIA,MySQL,Databases,11,0.0041,0.0118,122,other
-NVIDIA,Elasticsearch,Databases,11,0.0041,0.0011,122,other
+NVIDIA,Salesforce,Business & GTM,12,0.0045,0.05,121,other
+NVIDIA,Ray,ML Frameworks,11,0.0041,0.0012,122,other
+NVIDIA,MySQL,Databases,11,0.0041,0.0115,122,other
+NVIDIA,Elasticsearch,Databases,11,0.0041,0.0008,122,other
 NVIDIA,NumPy,ML Frameworks,10,0.0037,0.0,125,other
-NVIDIA,Stakeholder management,Business & GTM,10,0.0037,0.0398,125,other
-NVIDIA,Node.js,Web & APIs,9,0.0033,0.0056,127,other
-NVIDIA,OAuth,Security,8,0.003,0.0111,128,other
-NVIDIA,Snowflake,Data Engineering & Analytics,7,0.0026,0.0332,129,other
-NVIDIA,Delta Lake,Data Engineering & Analytics,7,0.0026,0.0277,129,other
-NVIDIA,Enterprise sales,Business & GTM,7,0.0026,0.0624,129,other
-NVIDIA,R,Programming Languages,6,0.0022,0.0112,132,other
+NVIDIA,Stakeholder management,Business & GTM,10,0.0037,0.0377,125,other
+NVIDIA,Node.js,Web & APIs,9,0.0033,0.0053,127,other
+NVIDIA,OAuth,Security,8,0.003,0.011,128,other
+NVIDIA,Snowflake,Data Engineering & Analytics,7,0.0026,0.0356,129,other
+NVIDIA,Delta Lake,Data Engineering & Analytics,7,0.0026,0.0316,129,other
+NVIDIA,Enterprise sales,Business & GTM,7,0.0026,0.0654,129,other
+NVIDIA,R,Programming Languages,6,0.0022,0.011,132,other
 NVIDIA,Ruby,Programming Languages,6,0.0022,0.0,132,other
-NVIDIA,scikit-learn,ML Frameworks,6,0.0022,0.0075,132,other
-NVIDIA,pandas,ML Frameworks,6,0.0022,0.0091,132,other
-NVIDIA,Airflow,Data Engineering & Analytics,6,0.0022,0.0075,132,other
-NVIDIA,HTML / CSS,Web & APIs,6,0.0022,0.0061,132,other
-NVIDIA,Scala,Programming Languages,5,0.0019,0.0842,138,other
-NVIDIA,Data warehousing,Data Engineering & Analytics,5,0.0019,0.1039,138,other
-NVIDIA,PostgreSQL,Databases,5,0.0019,0.0155,138,other
-NVIDIA,Redis,Databases,5,0.0019,0.0018,138,other
-NVIDIA,"Compliance (SOC 2, FedRAMP, ISO)",Security,4,0.0015,0.0214,142,other
-NVIDIA,Cassandra,Databases,3,0.0011,0.0019,143,other
-NVIDIA,Swift,Programming Languages,2,0.0007,0.0018,144,other
+NVIDIA,scikit-learn,ML Frameworks,6,0.0022,0.0076,132,other
+NVIDIA,pandas,ML Frameworks,6,0.0022,0.009,132,other
+NVIDIA,Airflow,Data Engineering & Analytics,6,0.0022,0.0052,132,other
+NVIDIA,HTML / CSS,Web & APIs,6,0.0022,0.0064,132,other
+NVIDIA,Scala,Programming Languages,5,0.0019,0.0791,138,other
+NVIDIA,Data warehousing,Data Engineering & Analytics,5,0.0019,0.1052,138,other
+NVIDIA,PostgreSQL,Databases,5,0.0019,0.0153,138,other
+NVIDIA,Redis,Databases,5,0.0019,0.0022,138,other
+NVIDIA,"Compliance (SOC 2, FedRAMP, ISO)",Security,4,0.0015,0.0195,142,other
+NVIDIA,Cassandra,Databases,3,0.0011,0.0024,143,other
+NVIDIA,Swift,Programming Languages,2,0.0007,0.0017,144,other
 NVIDIA,Julia,Programming Languages,2,0.0007,0.0,144,other
 NVIDIA,Keras,ML Frameworks,2,0.0007,0.0,144,other
 NVIDIA,XGBoost,ML Frameworks,1,0.0004,0.0,147,other
-NVIDIA,MLflow,ML Frameworks,1,0.0004,0.018,147,other
-NVIDIA,Interpretability,ML & AI Concepts,1,0.0004,0.0074,147,other
-NVIDIA,dbt,Data Engineering & Analytics,1,0.0004,0.0054,147,other
-NVIDIA,GraphQL,Web & APIs,1,0.0004,0.0024,147,other
-OpenAI,Go-to-market,Business & GTM,266,0.3037,0.1587,1,other
-OpenAI,Python,Programming Languages,221,0.2523,0.3797,2,common
-OpenAI,AI agents,ML & AI Concepts,147,0.1678,0.1563,3,common
-OpenAI,Observability,DevOps & Infrastructure,140,0.1598,0.0768,4,common
-OpenAI,Distributed systems,DevOps & Infrastructure,133,0.1518,0.1353,5,common
-OpenAI,LLMs,ML & AI Concepts,93,0.1062,0.2051,6,common
-OpenAI,JavaScript,Programming Languages,88,0.1005,0.0382,7,distinctive
-OpenAI,Evals,ML & AI Concepts,67,0.0765,0.0386,8,other
-OpenAI,Incident response,Security,65,0.0742,0.0359,9,distinctive
-OpenAI,Inference,ML & AI Concepts,58,0.0662,0.0897,10,other
-OpenAI,Machine learning,ML & AI Concepts,53,0.0605,0.1398,11,common
-OpenAI,Rust,Programming Languages,52,0.0594,0.0386,12,other
-OpenAI,SQL,Programming Languages,51,0.0582,0.1468,13,other
-OpenAI,TypeScript,Programming Languages,50,0.0571,0.0491,14,other
-OpenAI,Product management,Business & GTM,48,0.0548,0.0725,15,other
-OpenAI,C++,Programming Languages,44,0.0502,0.1294,16,other
-OpenAI,ETL / ELT,Data Engineering & Analytics,41,0.0468,0.11,17,other
-OpenAI,Kubernetes,DevOps & Infrastructure,41,0.0468,0.0874,17,other
-OpenAI,CI/CD,DevOps & Infrastructure,39,0.0445,0.0802,19,other
-OpenAI,Go,Programming Languages,38,0.0434,0.0447,20,other
-OpenAI,AI safety / alignment,ML & AI Concepts,38,0.0434,0.0375,20,other
-OpenAI,Firmware,Hardware & Semiconductor,37,0.0422,0.0573,22,other
-OpenAI,GPU,GPU & HPC,36,0.0411,0.2209,23,other
-OpenAI,Enterprise sales,Business & GTM,33,0.0377,0.0507,24,other
-OpenAI,Generative AI,ML & AI Concepts,31,0.0354,0.073,25,other
-OpenAI,Azure,Cloud,28,0.032,0.1664,26,other
-OpenAI,AWS,Cloud,27,0.0308,0.1943,27,other
-OpenAI,Linux,DevOps & Infrastructure,27,0.0308,0.0907,27,other
-OpenAI,Stakeholder management,Business & GTM,27,0.0308,0.0307,27,other
-OpenAI,Terraform,DevOps & Infrastructure,25,0.0285,0.0208,30,other
-OpenAI,Reinforcement learning,ML & AI Concepts,24,0.0274,0.041,31,other
-OpenAI,Statistics,ML & AI Concepts,22,0.0251,0.0329,32,other
-OpenAI,Security engineering,Security,22,0.0251,0.0268,32,other
-OpenAI,Distributed training,ML & AI Concepts,21,0.024,0.028,34,other
-OpenAI,Embedded systems,Hardware & Semiconductor,19,0.0217,0.0278,35,other
-OpenAI,HPC,GPU & HPC,17,0.0194,0.0902,36,other
-OpenAI,React,Web & APIs,17,0.0194,0.0155,36,other
-OpenAI,GCP,Cloud,15,0.0171,0.1746,38,other
-OpenAI,Threat modelling,Security,14,0.016,0.0101,39,other
-OpenAI,Deep learning,ML & AI Concepts,12,0.0137,0.0943,40,other
-OpenAI,SRE,DevOps & Infrastructure,12,0.0137,0.0135,40,other
-OpenAI,Ethernet,Networking,12,0.0137,0.0319,40,other
-OpenAI,IAM,Security,12,0.0137,0.0182,40,other
-OpenAI,Java,Programming Languages,11,0.0126,0.0713,44,other
-OpenAI,C,Programming Languages,11,0.0126,0.0493,44,other
-OpenAI,PostgreSQL,Databases,11,0.0126,0.0119,44,other
-OpenAI,Spark,Data Engineering & Analytics,10,0.0114,0.1125,47,other
-OpenAI,Data warehousing,Data Engineering & Analytics,10,0.0114,0.1007,47,other
-OpenAI,PCIe,Hardware & Semiconductor,10,0.0114,0.0233,47,other
-OpenAI,PCB design,Hardware & Semiconductor,10,0.0114,0.0135,47,other
-OpenAI,Fine-tuning,ML & AI Concepts,9,0.0103,0.0324,51,other
-OpenAI,MCP,LLM & Inference Tools,9,0.0103,0.029,51,other
-OpenAI,PyTorch,ML Frameworks,8,0.0091,0.0473,53,other
-OpenAI,Kafka,Data Engineering & Analytics,8,0.0091,0.0152,53,other
-OpenAI,MySQL,Databases,8,0.0091,0.0101,53,other
-OpenAI,GitHub,DevOps & Infrastructure,8,0.0091,0.0148,53,other
-OpenAI,RTL,Hardware & Semiconductor,8,0.0091,0.0277,53,other
-OpenAI,Signal integrity,Hardware & Semiconductor,8,0.0091,0.0183,53,other
-OpenAI,"Compliance (SOC 2, FedRAMP, ISO)",Security,8,0.0091,0.0189,53,other
-OpenAI,RLHF,ML & AI Concepts,7,0.008,0.0061,60,other
-OpenAI,Git,DevOps & Infrastructure,7,0.008,0.0177,60,other
-OpenAI,Compilers,GPU & HPC,7,0.008,0.022,60,other
-OpenAI,ASIC,Hardware & Semiconductor,7,0.008,0.0411,60,other
-OpenAI,SoC,Hardware & Semiconductor,7,0.008,0.0358,60,other
-OpenAI,OAuth,Security,7,0.008,0.0094,60,other
-OpenAI,Bash / Shell,Programming Languages,6,0.0068,0.0298,66,other
-OpenAI,TensorFlow,ML Frameworks,6,0.0068,0.0145,66,other
-OpenAI,Grafana,DevOps & Infrastructure,6,0.0068,0.0127,66,other
-OpenAI,Physical design,Hardware & Semiconductor,6,0.0068,0.0195,66,other
-OpenAI,Kotlin,Programming Languages,5,0.0057,0.0005,70,other
-OpenAI,Airflow,Data Engineering & Analytics,5,0.0057,0.0063,70,other
-OpenAI,Docker,DevOps & Infrastructure,5,0.0057,0.0348,70,other
-OpenAI,Prometheus,DevOps & Infrastructure,5,0.0057,0.0123,70,other
-OpenAI,RDMA,GPU & HPC,5,0.0057,0.0154,70,other
-OpenAI,Verilog / SystemVerilog,Hardware & Semiconductor,5,0.0057,0.0228,70,other
-OpenAI,EDA tools,Hardware & Semiconductor,5,0.0057,0.0202,70,other
-OpenAI,RoCE,Networking,5,0.0057,0.0128,70,other
-OpenAI,BGP,Networking,5,0.0057,0.007,70,other
-OpenAI,DNS,Networking,5,0.0057,0.0067,70,other
-OpenAI,Salesforce,Business & GTM,5,0.0057,0.045,70,other
-OpenAI,R,Programming Languages,4,0.0046,0.0105,81,other
-OpenAI,Interpretability,ML & AI Concepts,4,0.0046,0.006,81,other
-OpenAI,InfiniBand,GPU & HPC,4,0.0046,0.0313,81,other
-OpenAI,Kernel optimisation,GPU & HPC,4,0.0046,0.0079,81,other
-OpenAI,TCP/IP,Networking,4,0.0046,0.0114,81,other
-OpenAI,Cryptography,Security,4,0.0046,0.0127,81,other
-OpenAI,Node.js,Web & APIs,4,0.0046,0.0052,81,other
-OpenAI,REST APIs,Web & APIs,4,0.0046,0.007,81,other
-OpenAI,Scala,Programming Languages,3,0.0034,0.0837,89,other
-OpenAI,RAG,ML & AI Concepts,3,0.0034,0.0279,89,other
-OpenAI,Transformers,ML & AI Concepts,3,0.0034,0.0082,89,other
-OpenAI,Databricks,Data Engineering & Analytics,3,0.0034,0.0039,89,other
-OpenAI,Ansible,DevOps & Infrastructure,3,0.0034,0.0109,89,other
-OpenAI,DFT,Hardware & Semiconductor,3,0.0034,0.0183,89,other
-OpenAI,OSPF,Networking,3,0.0034,0.0042,89,other
-OpenAI,Network protocols,Networking,3,0.0034,0.015,89,other
-OpenAI,Swift,Programming Languages,2,0.0023,0.0013,97,other
-OpenAI,JAX,ML Frameworks,2,0.0023,0.0146,97,other
-OpenAI,pandas,ML Frameworks,2,0.0023,0.0091,97,other
-OpenAI,Computer vision,ML & AI Concepts,2,0.0023,0.014,97,other
-OpenAI,Recommender systems,ML & AI Concepts,2,0.0023,0.0034,97,other
-OpenAI,Vector databases,LLM & Inference Tools,2,0.0023,0.0142,97,other
-OpenAI,dbt,Data Engineering & Analytics,2,0.0023,0.0048,97,other
-OpenAI,Hadoop,Data Engineering & Analytics,2,0.0023,0.0157,97,other
-OpenAI,Excel,Data Engineering & Analytics,2,0.0023,0.0093,97,other
-OpenAI,Redis,Databases,2,0.0023,0.0017,97,other
-OpenAI,CUDA,GPU & HPC,2,0.0023,0.0591,97,other
-OpenAI,NCCL,GPU & HPC,2,0.0023,0.0153,97,other
-OpenAI,gRPC,Web & APIs,2,0.0023,0.0022,97,other
-OpenAI,Tcl,Programming Languages,1,0.0011,0.0108,110,other
-OpenAI,scikit-learn,ML Frameworks,1,0.0011,0.0079,110,other
-OpenAI,vLLM,LLM & Inference Tools,1,0.0011,0.0121,110,other
-OpenAI,SGLang,LLM & Inference Tools,1,0.0011,0.0083,110,other
-OpenAI,Snowflake,Data Engineering & Analytics,1,0.0011,0.0337,110,other
-OpenAI,BigQuery,Data Engineering & Analytics,1,0.0011,0.0086,110,other
-OpenAI,Slurm,DevOps & Infrastructure,1,0.0011,0.0143,110,other
-OpenAI,Microservices,DevOps & Infrastructure,1,0.0011,0.0183,110,other
-OpenAI,MPI,GPU & HPC,1,0.0011,0.0102,110,other
-OpenAI,NVLink,GPU & HPC,1,0.0011,0.0192,110,other
-OpenAI,DGX,GPU & HPC,1,0.0011,0.016,110,other
-OpenAI,VXLAN / EVPN,Networking,1,0.0011,0.0058,110,other
-OpenAI,GraphQL,Web & APIs,1,0.0011,0.0022,110,other
-OpenAI,HTML / CSS,Web & APIs,1,0.0011,0.0065,110,other
+NVIDIA,MLflow,ML Frameworks,1,0.0004,0.0208,147,other
+NVIDIA,Interpretability,ML & AI Concepts,1,0.0004,0.0075,147,other
+NVIDIA,dbt,Data Engineering & Analytics,1,0.0004,0.0028,147,other
+NVIDIA,GraphQL,Web & APIs,1,0.0004,0.0025,147,other
+OpenAI,Go-to-market,Business & GTM,270,0.3051,0.1643,1,other
+OpenAI,Python,Programming Languages,224,0.2531,0.3612,2,common
+OpenAI,AI agents,ML & AI Concepts,147,0.1661,0.1552,3,common
+OpenAI,Observability,DevOps & Infrastructure,139,0.1571,0.0725,4,common
+OpenAI,Distributed systems,DevOps & Infrastructure,134,0.1514,0.1294,5,common
+OpenAI,LLMs,ML & AI Concepts,95,0.1073,0.2025,6,common
+OpenAI,JavaScript,Programming Languages,89,0.1006,0.033,7,distinctive
+OpenAI,Evals,ML & AI Concepts,66,0.0746,0.0406,8,other
+OpenAI,Incident response,Security,63,0.0712,0.0354,9,distinctive
+OpenAI,Inference,ML & AI Concepts,58,0.0655,0.0841,10,other
+OpenAI,Machine learning,ML & AI Concepts,54,0.061,0.1373,11,common
+OpenAI,Rust,Programming Languages,52,0.0588,0.0376,12,other
+OpenAI,Product management,Business & GTM,52,0.0588,0.0719,12,other
+OpenAI,TypeScript,Programming Languages,49,0.0554,0.0457,14,other
+OpenAI,SQL,Programming Languages,49,0.0554,0.1387,14,other
+OpenAI,C++,Programming Languages,43,0.0486,0.13,16,other
+OpenAI,AI safety / alignment,ML & AI Concepts,40,0.0452,0.0365,17,other
+OpenAI,Kubernetes,DevOps & Infrastructure,40,0.0452,0.08,17,other
+OpenAI,CI/CD,DevOps & Infrastructure,40,0.0452,0.0716,17,other
+OpenAI,Go,Programming Languages,37,0.0418,0.0435,20,other
+OpenAI,GPU,GPU & HPC,37,0.0418,0.2153,20,other
+OpenAI,ETL / ELT,Data Engineering & Analytics,36,0.0407,0.1005,22,other
+OpenAI,Firmware,Hardware & Semiconductor,36,0.0407,0.0569,22,other
+OpenAI,Enterprise sales,Business & GTM,32,0.0362,0.0542,24,other
+OpenAI,Generative AI,ML & AI Concepts,31,0.035,0.0745,25,other
+OpenAI,Stakeholder management,Business & GTM,29,0.0328,0.028,26,other
+OpenAI,Linux,DevOps & Infrastructure,27,0.0305,0.0911,27,other
+OpenAI,AWS,Cloud,26,0.0294,0.1847,28,other
+OpenAI,Azure,Cloud,26,0.0294,0.1563,28,other
+OpenAI,Reinforcement learning,ML & AI Concepts,24,0.0271,0.0406,30,other
+OpenAI,Terraform,DevOps & Infrastructure,24,0.0271,0.0203,30,other
+OpenAI,Distributed training,ML & AI Concepts,22,0.0249,0.0277,32,other
+OpenAI,Statistics,ML & AI Concepts,22,0.0249,0.0286,32,other
+OpenAI,Security engineering,Security,21,0.0237,0.0253,34,other
+OpenAI,Embedded systems,Hardware & Semiconductor,18,0.0203,0.0283,35,other
+OpenAI,React,Web & APIs,18,0.0203,0.015,35,other
+OpenAI,HPC,GPU & HPC,17,0.0192,0.0908,37,other
+OpenAI,GCP,Cloud,15,0.0169,0.1663,38,other
+OpenAI,Threat modelling,Security,15,0.0169,0.0106,38,other
+OpenAI,Deep learning,ML & AI Concepts,13,0.0147,0.0942,40,other
+OpenAI,Ethernet,Networking,13,0.0147,0.0318,40,other
+OpenAI,SRE,DevOps & Infrastructure,12,0.0136,0.0137,42,other
+OpenAI,Java,Programming Languages,11,0.0124,0.0736,43,other
+OpenAI,PostgreSQL,Databases,11,0.0124,0.0118,43,other
+OpenAI,IAM,Security,11,0.0124,0.0185,43,other
+OpenAI,C,Programming Languages,10,0.0113,0.0502,46,other
+OpenAI,PCIe,Hardware & Semiconductor,10,0.0113,0.0233,46,other
+OpenAI,PCB design,Hardware & Semiconductor,10,0.0113,0.0135,46,other
+OpenAI,Fine-tuning,ML & AI Concepts,9,0.0102,0.0329,49,other
+OpenAI,MCP,LLM & Inference Tools,9,0.0102,0.03,49,other
+OpenAI,GitHub,DevOps & Infrastructure,9,0.0102,0.0136,49,other
+OpenAI,RTL,Hardware & Semiconductor,9,0.0102,0.0281,49,other
+OpenAI,PyTorch,ML Frameworks,8,0.009,0.0468,53,other
+OpenAI,Spark,Data Engineering & Analytics,8,0.009,0.1118,53,other
+OpenAI,MySQL,Databases,8,0.009,0.0099,53,other
+OpenAI,ASIC,Hardware & Semiconductor,8,0.009,0.0415,53,other
+OpenAI,Signal integrity,Hardware & Semiconductor,8,0.009,0.0182,53,other
+OpenAI,Salesforce,Business & GTM,8,0.009,0.0484,53,other
+OpenAI,RLHF,ML & AI Concepts,7,0.0079,0.0059,59,other
+OpenAI,Data warehousing,Data Engineering & Analytics,7,0.0079,0.1032,59,other
+OpenAI,Git,DevOps & Infrastructure,7,0.0079,0.0172,59,other
+OpenAI,Compilers,GPU & HPC,7,0.0079,0.0218,59,other
+OpenAI,SoC,Hardware & Semiconductor,7,0.0079,0.0363,59,other
+OpenAI,Physical design,Hardware & Semiconductor,7,0.0079,0.02,59,other
+OpenAI,OAuth,Security,7,0.0079,0.0094,59,other
+OpenAI,Bash / Shell,Programming Languages,6,0.0068,0.0295,66,other
+OpenAI,TensorFlow,ML Frameworks,6,0.0068,0.0141,66,other
+OpenAI,Kafka,Data Engineering & Analytics,6,0.0068,0.0178,66,other
+OpenAI,Grafana,DevOps & Infrastructure,6,0.0068,0.0105,66,other
+OpenAI,"Compliance (SOC 2, FedRAMP, ISO)",Security,6,0.0068,0.0177,66,other
+OpenAI,Kotlin,Programming Languages,5,0.0056,0.0005,71,other
+OpenAI,Airflow,Data Engineering & Analytics,5,0.0056,0.004,71,other
+OpenAI,Docker,DevOps & Infrastructure,5,0.0056,0.0348,71,other
+OpenAI,Prometheus,DevOps & Infrastructure,5,0.0056,0.0102,71,other
+OpenAI,RDMA,GPU & HPC,5,0.0056,0.0154,71,other
+OpenAI,Verilog / SystemVerilog,Hardware & Semiconductor,5,0.0056,0.0233,71,other
+OpenAI,EDA tools,Hardware & Semiconductor,5,0.0056,0.0199,71,other
+OpenAI,RoCE,Networking,5,0.0056,0.0128,71,other
+OpenAI,BGP,Networking,5,0.0056,0.0069,71,other
+OpenAI,DNS,Networking,5,0.0056,0.0067,71,other
+OpenAI,Interpretability,ML & AI Concepts,4,0.0045,0.0061,81,other
+OpenAI,InfiniBand,GPU & HPC,4,0.0045,0.0312,81,other
+OpenAI,TCP/IP,Networking,4,0.0045,0.0115,81,other
+OpenAI,Cryptography,Security,4,0.0045,0.0126,81,other
+OpenAI,Node.js,Web & APIs,4,0.0045,0.0049,81,other
+OpenAI,R,Programming Languages,3,0.0034,0.0106,86,other
+OpenAI,Transformers,ML & AI Concepts,3,0.0034,0.0079,86,other
+OpenAI,Databricks,Data Engineering & Analytics,3,0.0034,0.0033,86,other
+OpenAI,Ansible,DevOps & Infrastructure,3,0.0034,0.0109,86,other
+OpenAI,Kernel optimisation,GPU & HPC,3,0.0034,0.0078,86,other
+OpenAI,DFT,Hardware & Semiconductor,3,0.0034,0.0182,86,other
+OpenAI,OSPF,Networking,3,0.0034,0.0042,86,other
+OpenAI,Network protocols,Networking,3,0.0034,0.0151,86,other
+OpenAI,REST APIs,Web & APIs,3,0.0034,0.0067,86,other
+OpenAI,Scala,Programming Languages,2,0.0023,0.079,95,other
+OpenAI,Swift,Programming Languages,2,0.0023,0.0012,95,other
+OpenAI,JAX,ML Frameworks,2,0.0023,0.0141,95,other
+OpenAI,pandas,ML Frameworks,2,0.0023,0.009,95,other
+OpenAI,Computer vision,ML & AI Concepts,2,0.0023,0.0144,95,other
+OpenAI,RAG,ML & AI Concepts,2,0.0023,0.0273,95,other
+OpenAI,Recommender systems,ML & AI Concepts,2,0.0023,0.0031,95,other
+OpenAI,Vector databases,LLM & Inference Tools,2,0.0023,0.0135,95,other
+OpenAI,Hadoop,Data Engineering & Analytics,2,0.0023,0.018,95,other
+OpenAI,Excel,Data Engineering & Analytics,2,0.0023,0.0105,95,other
+OpenAI,Redis,Databases,2,0.0023,0.0021,95,other
+OpenAI,CUDA,GPU & HPC,2,0.0023,0.059,95,other
+OpenAI,NCCL,GPU & HPC,2,0.0023,0.0153,95,other
+OpenAI,Tcl,Programming Languages,1,0.0011,0.0108,108,other
+OpenAI,scikit-learn,ML Frameworks,1,0.0011,0.0079,108,other
+OpenAI,vLLM,LLM & Inference Tools,1,0.0011,0.0122,108,other
+OpenAI,SGLang,LLM & Inference Tools,1,0.0011,0.0083,108,other
+OpenAI,dbt,Data Engineering & Analytics,1,0.0011,0.0025,108,other
+OpenAI,Snowflake,Data Engineering & Analytics,1,0.0011,0.0361,108,other
+OpenAI,BigQuery,Data Engineering & Analytics,1,0.0011,0.0078,108,other
+OpenAI,Slurm,DevOps & Infrastructure,1,0.0011,0.0143,108,other
+OpenAI,Microservices,DevOps & Infrastructure,1,0.0011,0.0183,108,other
+OpenAI,MPI,GPU & HPC,1,0.0011,0.0102,108,other
+OpenAI,NVLink,GPU & HPC,1,0.0011,0.0192,108,other
+OpenAI,DGX,GPU & HPC,1,0.0011,0.016,108,other
+OpenAI,VXLAN / EVPN,Networking,1,0.0011,0.0058,108,other
+OpenAI,GraphQL,Web & APIs,1,0.0011,0.0022,108,other
+OpenAI,gRPC,Web & APIs,1,0.0011,0.0023,108,other
+OpenAI,HTML / CSS,Web & APIs,1,0.0011,0.0067,108,other

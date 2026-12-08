@@ -5,14 +5,14 @@ device,mps
 sentence_transformers,6.3.0
 torch,2.15.0
 token_window,254
-postings_chunked,4688
-chunks_total,13829
+postings_chunked,4714
+chunks_total,13920
 median_tokens,563.0
 seed,8
 n_boot,1000
 tfidf_min_df,5
 tfidf_max_df,0.5
-tfidf_vocabulary,53806
+tfidf_vocabulary,54466
 tfidf_stop_words,321
 tfidf_extra_stop_words,make need
 trends_sensitivity_week,2026-11-23
@@ -21,12 +21,12 @@ min_role_n,30
 n_neighbours,10
 k_min,8
 k_max,20
-chosen_k,9
-chosen_silhouette,0.08122754096984863
+chosen_k,8
+chosen_silhouette,0.08590295165777206
 task6_tolerance,0.001
-trend_weeks_min,21
+trend_weeks_min,20
 trend_weeks_max,25
-embeddings,4855
-unique_open_roles_total,4855
-task6_max_difference,0.0004
+embeddings,4878
+unique_open_roles_total,4878
+task6_max_difference,0.0005
 sanity_checks_passed,all

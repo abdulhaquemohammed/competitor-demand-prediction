@@ -1,47 +1,45 @@
 company_name,gap_type,item_type,item,company_share,others_mean_share,gap_pp,note
-OpenAI,below_peers,skill_category,Cloud,0.0434,0.1993,-15.6,4% vs 20% at the other three
-OpenAI,below_peers,skill_category,Data Engineering & Analytics,0.0651,0.2542,-18.9,7% vs 25% at the other three
-OpenAI,below_peers,skill_category,GPU & HPC,0.0594,0.2644,-20.5,6% vs 26% at the other three
-OpenAI,below_peers,skill_category,Hardware & Semiconductor,0.0674,0.1596,-9.2,7% vs 16% at the other three
-Anthropic,below_peers,skill_category,Data Engineering & Analytics,0.117,0.2369,-12.0,12% vs 24% at the other three
-Anthropic,below_peers,skill_category,GPU & HPC,0.0721,0.2601,-18.8,7% vs 26% at the other three
-Anthropic,below_peers,skill_category,Hardware & Semiconductor,0.024,0.174,-15.0,2% vs 17% at the other three
-Databricks,below_peers,skill_category,GPU & HPC,0.0236,0.2763,-25.3,2% vs 28% at the other three
-Databricks,below_peers,skill_category,Hardware & Semiconductor,0.0045,0.1805,-17.6,0% vs 18% at the other three
-NVIDIA,below_peers,skill_category,Business & GTM,0.1015,0.3502,-24.9,10% vs 35% at the other three
-NVIDIA,below_peers,skill_category,Cloud,0.0286,0.2042,-17.6,3% vs 20% at the other three
-NVIDIA,below_peers,skill_category,Data Engineering & Analytics,0.0755,0.2507,-17.5,8% vs 25% at the other three
-NVIDIA,below_peers,skill_category,Security,0.0465,0.1137,-6.7,5% vs 11% at the other three
-all four,white_space_thin,skill_category,Databases,0.0237,,,every company at or below 10% (max 6%)
-all four,white_space_thin,skill_category,ML Frameworks,0.0544,,,every company at or below 10% (max 10%)
-all four,white_space_thin,skill_category,Web & APIs,0.0263,,,every company at or below 10% (max 3%)
-Anthropic,below_peers,role_category,Solutions & Field,0.0994,0.214,-11.5,10% vs 21% at the other three
-NVIDIA,below_peers,role_category,Sales & Partnerships,0.0368,0.1815,-14.5,4% vs 18% at the other three
+OpenAI,below_peers,skill_category,Cloud,0.0407,0.1897,-14.9,4% vs 19% at the other three
+OpenAI,below_peers,skill_category,Data Engineering & Analytics,0.0576,0.2496,-19.2,6% vs 25% at the other three
+OpenAI,below_peers,skill_category,GPU & HPC,0.0599,0.2594,-20.0,6% vs 26% at the other three
+OpenAI,below_peers,skill_category,Hardware & Semiconductor,0.0667,0.1592,-9.3,7% vs 16% at the other three
+Anthropic,below_peers,skill_category,Data Engineering & Analytics,0.0967,0.2366,-14.0,10% vs 24% at the other three
+Anthropic,below_peers,skill_category,GPU & HPC,0.058,0.26,-20.2,6% vs 26% at the other three
+Anthropic,below_peers,skill_category,Hardware & Semiconductor,0.0238,0.1735,-15.0,2% vs 17% at the other three
+Databricks,below_peers,skill_category,GPU & HPC,0.0228,0.2718,-24.9,2% vs 27% at the other three
+Databricks,below_peers,skill_category,Hardware & Semiconductor,0.0036,0.1802,-17.7,0% vs 18% at the other three
+NVIDIA,below_peers,skill_category,Business & GTM,0.1015,0.3526,-25.1,10% vs 35% at the other three
+NVIDIA,below_peers,skill_category,Cloud,0.0286,0.1938,-16.5,3% vs 19% at the other three
+NVIDIA,below_peers,skill_category,Data Engineering & Analytics,0.0755,0.2437,-16.8,8% vs 24% at the other three
+NVIDIA,below_peers,skill_category,Security,0.0465,0.1076,-6.1,5% vs 11% at the other three
+all four,white_space_thin,skill_category,Databases,0.0235,,,every company at or below 10% (max 6%)
+all four,white_space_thin,skill_category,ML Frameworks,0.056,,,every company at or below 10% (max 10%)
+all four,white_space_thin,skill_category,Web & APIs,0.0256,,,every company at or below 10% (max 3%)
+Anthropic,below_peers,role_category,Solutions & Field,0.0967,0.2149,-11.8,10% vs 21% at the other three
+NVIDIA,below_peers,role_category,Sales & Partnerships,0.0368,0.1888,-15.2,4% vs 19% at the other three
 NVIDIA,below_peers,role_category,Solutions & Field,0.0874,0.218,-13.1,9% vs 22% at the other three
-OpenAI,below_peers,skill,C++,0.0502,0.1294,-7.9,5% vs 13% at the other three
-OpenAI,below_peers,skill,SQL,0.0582,0.1468,-8.9,6% vs 15% at the other three
-OpenAI,below_peers,skill,Machine learning,0.0605,0.1398,-7.9,6% vs 14% at the other three
-OpenAI,below_peers,skill,Spark,0.0114,0.1125,-10.1,1% vs 11% at the other three
-OpenAI,below_peers,skill,ETL / ELT,0.0468,0.11,-6.3,5% vs 11% at the other three
-OpenAI,below_peers,skill,Data warehousing,0.0114,0.1007,-8.9,1% vs 10% at the other three
-OpenAI,below_peers,skill,AWS,0.0308,0.1943,-16.3,3% vs 19% at the other three
-OpenAI,below_peers,skill,GCP,0.0171,0.1746,-15.7,2% vs 17% at the other three
-OpenAI,below_peers,skill,Azure,0.032,0.1664,-13.4,3% vs 17% at the other three
-OpenAI,below_peers,skill,GPU,0.0411,0.2209,-18.0,4% vs 22% at the other three
-Anthropic,below_peers,skill,C++,0.0272,0.1371,-11.0,3% vs 14% at the other three
-Anthropic,below_peers,skill,Spark,0.0096,0.1131,-10.4,1% vs 11% at the other three
-Anthropic,below_peers,skill,Data warehousing,0.0128,0.1002,-8.7,1% vs 10% at the other three
-Anthropic,below_peers,skill,Azure,0.0545,0.1589,-10.4,5% vs 16% at the other three
-Anthropic,below_peers,skill,GPU,0.0593,0.2149,-15.6,6% vs 21% at the other three
-Databricks,below_peers,skill,LLMs,0.0808,0.2136,-13.3,8% vs 21% at the other three
-Databricks,below_peers,skill,Inference,0.0191,0.1054,-8.6,2% vs 11% at the other three
-Databricks,below_peers,skill,GPU,0.0236,0.2268,-20.3,2% vs 23% at the other three
-NVIDIA,below_peers,skill,SQL,0.0245,0.158,-13.3,2% vs 16% at the other three
-NVIDIA,below_peers,skill,Spark,0.0171,0.1106,-9.4,2% vs 11% at the other three
-NVIDIA,below_peers,skill,ETL / ELT,0.0439,0.111,-6.7,4% vs 11% at the other three
-NVIDIA,below_peers,skill,Data warehousing,0.0019,0.1039,-10.2,0% vs 10% at the other three
-NVIDIA,below_peers,skill,AWS,0.0264,0.1958,-16.9,3% vs 20% at the other three
-NVIDIA,below_peers,skill,GCP,0.0204,0.1735,-15.3,2% vs 17% at the other three
-NVIDIA,below_peers,skill,Azure,0.0227,0.1695,-14.7,2% vs 17% at the other three
-NVIDIA,below_peers,skill,Distributed systems,0.0743,0.1611,-8.7,7% vs 16% at the other three
-NVIDIA,below_peers,skill,Go-to-market,0.0491,0.2436,-19.4,5% vs 24% at the other three
+OpenAI,below_peers,skill,C++,0.0486,0.13,-8.1,5% vs 13% at the other three
+OpenAI,below_peers,skill,SQL,0.0554,0.1387,-8.3,6% vs 14% at the other three
+OpenAI,below_peers,skill,Machine learning,0.061,0.1373,-7.6,6% vs 14% at the other three
+OpenAI,below_peers,skill,Spark,0.009,0.1118,-10.3,1% vs 11% at the other three
+OpenAI,below_peers,skill,ETL / ELT,0.0407,0.1005,-6.0,4% vs 10% at the other three
+OpenAI,below_peers,skill,Data warehousing,0.0079,0.1032,-9.5,1% vs 10% at the other three
+OpenAI,below_peers,skill,AWS,0.0294,0.1847,-15.5,3% vs 18% at the other three
+OpenAI,below_peers,skill,GCP,0.0169,0.1663,-14.9,2% vs 17% at the other three
+OpenAI,below_peers,skill,Azure,0.0294,0.1563,-12.7,3% vs 16% at the other three
+OpenAI,below_peers,skill,GPU,0.0418,0.2153,-17.3,4% vs 22% at the other three
+Anthropic,below_peers,skill,C++,0.0268,0.1373,-11.1,3% vs 14% at the other three
+Anthropic,below_peers,skill,Spark,0.0089,0.1118,-10.3,1% vs 11% at the other three
+Anthropic,below_peers,skill,Data warehousing,0.0104,0.1024,-9.2,1% vs 10% at the other three
+Anthropic,below_peers,skill,Azure,0.0387,0.1532,-11.5,4% vs 15% at the other three
+Anthropic,below_peers,skill,GPU,0.0432,0.2148,-17.2,4% vs 21% at the other three
+Databricks,below_peers,skill,LLMs,0.0863,0.2095,-12.3,9% vs 21% at the other three
+Databricks,below_peers,skill,GPU,0.0228,0.2216,-19.9,2% vs 22% at the other three
+NVIDIA,below_peers,skill,SQL,0.0245,0.149,-12.4,2% vs 15% at the other three
+NVIDIA,below_peers,skill,Spark,0.0171,0.1091,-9.2,2% vs 11% at the other three
+NVIDIA,below_peers,skill,Data warehousing,0.0019,0.1052,-10.3,0% vs 11% at the other three
+NVIDIA,below_peers,skill,AWS,0.0264,0.1857,-15.9,3% vs 19% at the other three
+NVIDIA,below_peers,skill,GCP,0.0204,0.1651,-14.5,2% vs 17% at the other three
+NVIDIA,below_peers,skill,Azure,0.0227,0.1586,-13.6,2% vs 16% at the other three
+NVIDIA,below_peers,skill,Distributed systems,0.0743,0.1551,-8.1,7% vs 16% at the other three
+NVIDIA,below_peers,skill,Go-to-market,0.0491,0.2496,-20.1,5% vs 25% at the other three

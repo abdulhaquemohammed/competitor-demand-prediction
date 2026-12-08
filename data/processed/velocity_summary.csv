@@ -1,5 +1,5 @@
 company_name,new_roles_per_week_last4,new_roles_per_week_prev4,growth_pct,growth_pct_adjusted,snapshot_span,snapshot_days,opened_per_week,closed_per_week,open_stock_baseline,open_stock_latest,open_stock_change_pct,new_role_rate_pct_of_open,hiring_velocity_bucket
-Anthropic,36.0,41.8,-13.8,-35.4,2026-11-04 to 2026-11-30,26,36.6,49.3,681,634,-6.9,5.68,medium
-Databricks,37.8,47.8,-20.9,-33.1,2026-11-04 to 2026-11-30,26,47.4,56.0,925,893,-3.5,4.23,low
-NVIDIA,149.5,64.8,130.9,91.0,2026-11-04 to 2026-11-16,12,145.8,183.8,2755,2690,-2.4,5.56,medium
-OpenAI,79.5,46.2,71.9,32.7,2026-11-04 to 2026-11-30,26,73.8,57.9,817,876,7.2,9.08,high
+Anthropic,38.8,45.2,-14.4,-36.7,2026-11-04 to 2026-12-08,34,50.6,50.9,681,680,-0.1,5.7,medium
+Databricks,32.5,49.8,-34.7,-46.3,2026-11-04 to 2026-12-08,34,45.7,64.0,925,836,-9.6,3.89,low
+NVIDIA,149.5,64.8,130.9,93.4,2026-11-04 to 2026-11-16,12,145.8,183.8,2755,2690,-2.4,5.56,medium
+OpenAI,78.8,54.5,44.5,13.2,2026-11-04 to 2026-12-08,34,74.7,60.7,817,885,8.3,8.9,high

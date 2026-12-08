@@ -1,82 +1,82 @@
 name,kind,company_name,pct_roles_before,pct_roles_after
-OpenAI,company,OpenAI,90.866,0.0
+OpenAI,company,OpenAI,91.0693,0.0
 OpenAI,company,Anthropic,0.0,0.0
-OpenAI,company,Databricks,1.6352,0.0
+OpenAI,company,Databricks,1.715,0.0
 OpenAI,company,NVIDIA,0.7302,0.0
 Anthropic,company,OpenAI,0.0,0.0
-Anthropic,company,Anthropic,88.6179,0.0
-Anthropic,company,Databricks,0.5031,0.0
+Anthropic,company,Anthropic,88.6057,0.0
+Anthropic,company,Databricks,0.6596,0.0
 Anthropic,company,NVIDIA,0.0384,0.0
-Databricks,company,OpenAI,0.3559,0.0
-Databricks,company,Anthropic,0.3252,0.0
-Databricks,company,Databricks,99.6226,0.0
+Databricks,company,OpenAI,0.3525,0.0
+Databricks,company,Anthropic,0.1499,0.0
+Databricks,company,Databricks,99.7361,0.0
 Databricks,company,NVIDIA,0.8839,0.0
-NVIDIA,company,OpenAI,0.2372,0.0
-NVIDIA,company,Anthropic,0.3252,0.0
+NVIDIA,company,OpenAI,0.235,0.0
+NVIDIA,company,Anthropic,0.0,0.0
 NVIDIA,company,Databricks,0.0,0.0
 NVIDIA,company,NVIDIA,93.8893,0.0
-ChatGPT,product,OpenAI,23.4875,0.0
+ChatGPT,product,OpenAI,23.2667,0.0
 ChatGPT,product,Anthropic,0.0,0.0
 ChatGPT,product,Databricks,0.0,0.0
 ChatGPT,product,NVIDIA,0.6918,0.0
-GPT model names,product,OpenAI,2.4911,0.0
+GPT model names,product,OpenAI,2.4677,0.0
 GPT model names,product,Anthropic,0.0,0.0
-GPT model names,product,Databricks,0.2516,0.0
+GPT model names,product,Databricks,0.2639,0.0
 GPT model names,product,NVIDIA,0.3843,0.0
-Codex,product,OpenAI,15.4211,0.0
+Codex,product,OpenAI,14.6886,0.0
 Codex,product,Anthropic,0.0,0.0
-Codex,product,Databricks,0.2516,0.0
+Codex,product,Databricks,0.3958,0.0
 Codex,product,NVIDIA,1.1145,0.0
-Sora,product,OpenAI,0.1186,0.0
+Sora,product,OpenAI,0.1175,0.0
 Sora,product,Anthropic,0.0,0.0
 Sora,product,Databricks,0.0,0.0
 Sora,product,NVIDIA,0.0,0.0
-DALL-E,product,OpenAI,0.1186,0.0
+DALL-E,product,OpenAI,0.1175,0.0
 DALL-E,product,Anthropic,0.0,0.0
 DALL-E,product,Databricks,0.0,0.0
 DALL-E,product,NVIDIA,0.0,0.0
-Claude,product,OpenAI,0.1186,0.0
-Claude,product,Anthropic,57.2358,0.0
-Claude,product,Databricks,1.0063,0.0
+Claude,product,OpenAI,0.1175,0.0
+Claude,product,Anthropic,58.7706,0.0
+Claude,product,Databricks,1.0554,0.0
 Claude,product,NVIDIA,2.1906,0.0
-Lakehouse,product,OpenAI,0.2372,0.0
-Lakehouse,product,Anthropic,0.1626,0.0
-Lakehouse,product,Databricks,24.4025,0.0
+Lakehouse,product,OpenAI,0.1175,0.0
+Lakehouse,product,Anthropic,0.1499,0.0
+Lakehouse,product,Databricks,24.8021,0.0
 Lakehouse,product,NVIDIA,0.1537,0.0
 Unity Catalog,product,OpenAI,0.0,0.0
 Unity Catalog,product,Anthropic,0.0,0.0
-Unity Catalog,product,Databricks,4.9057,0.0
+Unity Catalog,product,Databricks,5.8047,0.0
 Unity Catalog,product,NVIDIA,0.1922,0.0
 Lakebase / Lakeflow,product,OpenAI,0.0,0.0
 Lakebase / Lakeflow,product,Anthropic,0.0,0.0
-Lakebase / Lakeflow,product,Databricks,8.0503,0.0
+Lakebase / Lakeflow,product,Databricks,8.0475,0.0
 Lakebase / Lakeflow,product,NVIDIA,0.0,0.0
-Mosaic AI / MosaicML,product,OpenAI,0.1186,0.0
+Mosaic AI / MosaicML,product,OpenAI,0.1175,0.0
 Mosaic AI / MosaicML,product,Anthropic,0.0,0.0
-Mosaic AI / MosaicML,product,Databricks,1.5094,0.0
+Mosaic AI / MosaicML,product,Databricks,1.715,0.0
 Mosaic AI / MosaicML,product,NVIDIA,0.0,0.0
-Genie,product,OpenAI,0.1186,0.0
+Genie,product,OpenAI,0.1175,0.0
 Genie,product,Anthropic,0.0,0.0
-Genie,product,Databricks,3.522,0.0
+Genie,product,Databricks,4.0897,0.0
 Genie,product,NVIDIA,0.0769,0.0
-Agent Bricks,product,OpenAI,0.1186,0.0
+Agent Bricks,product,OpenAI,0.1175,0.0
 Agent Bricks,product,Anthropic,0.0,0.0
-Agent Bricks,product,Databricks,1.1321,0.0
+Agent Bricks,product,Databricks,1.1873,0.0
 Agent Bricks,product,NVIDIA,0.0,0.0
 NVIDIA platform names,product,OpenAI,0.0,0.0
 NVIDIA platform names,product,Anthropic,0.0,0.0
 NVIDIA platform names,product,Databricks,0.0,0.0
 NVIDIA platform names,product,NVIDIA,3.7663,0.0
-DGX / HGX / MGX,product,OpenAI,0.1186,0.0
+DGX / HGX / MGX,product,OpenAI,0.1175,0.0
 DGX / HGX / MGX,product,Anthropic,0.0,0.0
 DGX / HGX / MGX,product,Databricks,0.0,0.0
 DGX / HGX / MGX,product,NVIDIA,5.2267,0.0
 GeForce / RTX / Quadro,product,OpenAI,0.0,0.0
-GeForce / RTX / Quadro,product,Anthropic,0.1626,0.0
+GeForce / RTX / Quadro,product,Anthropic,0.1499,0.0
 GeForce / RTX / Quadro,product,Databricks,0.0,0.0
 GeForce / RTX / Quadro,product,NVIDIA,1.8832,0.0
 Omniverse / Jetson / Isaac,product,OpenAI,0.0,0.0
-Omniverse / Jetson / Isaac,product,Anthropic,0.0,0.0
+Omniverse / Jetson / Isaac,product,Anthropic,0.1499,0.0
 Omniverse / Jetson / Isaac,product,Databricks,0.0,0.0
 Omniverse / Jetson / Isaac,product,NVIDIA,4.804,0.0
 Cosmos (world models),product,OpenAI,0.0,0.0
@@ -84,14 +84,14 @@ Cosmos (world models),product,Anthropic,0.0,0.0
 Cosmos (world models),product,Databricks,0.0,0.0
 Cosmos (world models),product,NVIDIA,1.9216,0.0
 GPU architecture names,product,OpenAI,0.0,0.0
-GPU architecture names,product,Anthropic,0.0,0.0
+GPU architecture names,product,Anthropic,0.4498,0.0
 GPU architecture names,product,Databricks,0.0,0.0
 GPU architecture names,product,NVIDIA,1.3451,0.0
 NIM,product,OpenAI,0.0,0.0
 NIM,product,Anthropic,0.0,0.0
 NIM,product,Databricks,0.0,0.0
 NIM,product,NVIDIA,2.6134,0.0
-BlueField / Spectrum-X / Mellanox / Cumulus,product,OpenAI,0.2372,0.0
+BlueField / Spectrum-X / Mellanox / Cumulus,product,OpenAI,0.235,0.0
 BlueField / Spectrum-X / Mellanox / Cumulus,product,Anthropic,0.0,0.0
 BlueField / Spectrum-X / Mellanox / Cumulus,product,Databricks,0.0,0.0
 BlueField / Spectrum-X / Mellanox / Cumulus,product,NVIDIA,4.0738,0.0
@@ -99,35 +99,35 @@ CUDA-X,product,OpenAI,0.0,0.0
 CUDA-X,product,Anthropic,0.0,0.0
 CUDA-X,product,Databricks,0.0,0.0
 CUDA-X,product,NVIDIA,1.8832,0.0
-CUDA,kept,OpenAI,0.2372,0.2372
-CUDA,kept,Anthropic,0.4878,0.4878
-CUDA,kept,Databricks,0.1258,0.1258
+CUDA,kept,OpenAI,0.235,0.235
+CUDA,kept,Anthropic,0.4498,0.4498
+CUDA,kept,Databricks,0.1319,0.1319
 CUDA,kept,NVIDIA,17.256,16.4489
-Spark,kept,OpenAI,0.949,0.949
-Spark,kept,Anthropic,0.9756,0.813
-Spark,kept,Databricks,21.1321,20.8805
+Spark,kept,OpenAI,0.8226,0.8226
+Spark,kept,Anthropic,0.8996,0.7496
+Spark,kept,Databricks,20.8443,20.4485
 Spark,kept,NVIDIA,1.7294,1.7294
 Delta Lake,kept,OpenAI,0.0,0.0
 Delta Lake,kept,Anthropic,0.0,0.0
-Delta Lake,kept,Databricks,8.1761,7.9245
+Delta Lake,kept,Databricks,9.6306,9.4987
 Delta Lake,kept,NVIDIA,0.269,0.269
 MLflow,kept,OpenAI,0.0,0.0
 MLflow,kept,Anthropic,0.0,0.0
-MLflow,kept,Databricks,5.6604,5.5346
+MLflow,kept,Databricks,6.3325,6.3325
 MLflow,kept,NVIDIA,0.0384,0.0384
 TensorRT,kept,OpenAI,0.0,0.0
 TensorRT,kept,Anthropic,0.0,0.0
 TensorRT,kept,Databricks,0.0,0.0
 TensorRT,kept,NVIDIA,4.7656,4.7656
 Triton,kept,OpenAI,0.0,0.0
-Triton,kept,Anthropic,0.3252,0.3252
+Triton,kept,Anthropic,0.2999,0.2999
 Triton,kept,Databricks,0.0,0.0
 Triton,kept,NVIDIA,3.2283,3.2283
-NVLink,kept,OpenAI,0.1186,0.1186
+NVLink,kept,OpenAI,0.1175,0.1175
 NVLink,kept,Anthropic,0.0,0.0
 NVLink,kept,Databricks,0.0,0.0
 NVLink,kept,NVIDIA,5.7264,5.7264
-InfiniBand,kept,OpenAI,0.4745,0.4745
-InfiniBand,kept,Anthropic,0.1626,0.1626
+InfiniBand,kept,OpenAI,0.47,0.47
+InfiniBand,kept,Anthropic,0.1499,0.1499
 InfiniBand,kept,Databricks,0.0,0.0
 InfiniBand,kept,NVIDIA,9.339,9.339
