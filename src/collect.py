@@ -5,8 +5,16 @@ from their public job-board feeds (approved in Task 1) and saves them to
 data/raw/{company}/{YYYY-MM-DD}.json
 
 Network errors (connection reset, timeout) are retried at most 3 times per request
-with a 30s then 60s wait. A real robots.txt disallow, a 4xx or a 429 is never retried;
-a 429 stops that company for this run. This is a bounded retry, not a retry loop (Task 1).
+with a 30s then 60s wait. A real robots.txt disallow or a 4xx is never retried.
+HTTP 429 (rate limited): the collector waits as long as the Retry-After header asks (or 10
+minutes if there is none) and retries ONCE per host per run. A second 429, or a Retry-After
+longer than 30 minutes, stops that company for this run. A 429 on robots.txt is treated the same
+way: it is never read as "no robots.txt". Requests to Workday (NVIDIA) are spaced 5 seconds apart.
+This is a bounded retry, not a retry loop, and nothing tries to get around a block (Task 1).
+
+After each company is saved, the snapshot is compared with that company's previous one
+(src/snapshot_check.py). An identical snapshot (same jobs, same fields) is flagged as stale in
+docs/snapshot_checks.csv, trends.py leaves it out, and the run exits non-zero.
 
 Run:  python src/collect.py            (all companies)
       python src/collect.py openai     (one company)
@@ -24,6 +32,8 @@ from urllib.parse import urlparse
 
 import requests
 
+import snapshot_check
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 LOG = ROOT / "docs" / "collection_log.csv"
@@ -32,6 +42,9 @@ TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 MIN_GAP = 1.0                 # seconds between any two requests
+HOST_GAP = {"nvidia.wd5.myworkdayjobs.com": 5.0}   # slower for Workday, which rate-limited the 1s pace
+WAIT_429 = 600                # seconds to wait after a 429 without Retry-After
+MAX_WAIT_429 = 1800           # a longer Retry-After stops the company instead of waiting
 MAX_ATTEMPTS = 3              # per request, network errors only
 BACKOFF = (30, 60, 120)       # wait before attempt 2, 3 (120 only if MAX_ATTEMPTS is raised)
 TIMEOUT = 60
@@ -53,19 +66,39 @@ class RateLimited(Exception):
 
 
 _last = [0.0]
+_retried_429 = set()          # hosts that already had their one 429 retry this run
+
+
+def retry_after(r):
+    """Seconds asked for by a Retry-After header (delay or HTTP date), or None."""
+    v = (r.headers.get("Retry-After") or "").strip()
+    if not v:
+        return None
+    if v.isdigit():
+        return int(v)
+    try:
+        from email.utils import parsedate_to_datetime
+        return max(0, int((parsedate_to_datetime(v) - datetime.now(timezone.utc)).total_seconds()))
+    except (TypeError, ValueError):
+        return None
+
 
 def fetch(method, url, timeout=TIMEOUT, **kw):
-    """One HTTP request with a 1 second gap to the previous one and bounded retries.
-    Retries only ConnectionError/Timeout. Returns the response (any status except 429)."""
-    for attempt in range(1, MAX_ATTEMPTS + 1):
-        wait = MIN_GAP - (time.monotonic() - _last[0])
+    """One HTTP request with a gap to the previous one (1s, 5s for Workday) and bounded retries.
+    Retries ConnectionError/Timeout up to MAX_ATTEMPTS, and a 429 at most once per host per run.
+    Returns the response (any status except 429)."""
+    host = urlparse(url).netloc
+    attempt = 0
+    while True:
+        attempt += 1
+        wait = HOST_GAP.get(host, MIN_GAP) - (time.monotonic() - _last[0])
         if wait > 0:
             time.sleep(wait)
         try:
             r = session.request(method, url, timeout=timeout, **kw)
         except (requests.ConnectionError, requests.Timeout) as e:
             _last[0] = time.monotonic()
-            if attempt == MAX_ATTEMPTS:
+            if attempt >= MAX_ATTEMPTS:
                 raise
             pause = BACKOFF[attempt - 1]
             print(f"    {e.__class__.__name__} on {urlparse(url).netloc}, attempt {attempt}/{MAX_ATTEMPTS}, "
@@ -74,14 +107,25 @@ def fetch(method, url, timeout=TIMEOUT, **kw):
             continue
         _last[0] = time.monotonic()
         if r.status_code == 429:
-            raise RateLimited(f"HTTP 429 from {urlparse(url).netloc}")
+            ra = retry_after(r)
+            where = f"HTTP 429 from {host} on {urlparse(url).path or '/'} " \
+                    f"(Retry-After: {ra if ra is not None else 'none'})"
+            if host in _retried_429 or (ra is not None and ra > MAX_WAIT_429):
+                raise RateLimited(where)
+            pause = WAIT_429 if ra is None else max(ra, 1)
+            _retried_429.add(host)
+            print(f"    {where}; waiting {pause}s, then one retry", flush=True)
+            time.sleep(pause)
+            attempt -= 1             # the 429 retry does not use up a network-error attempt
+            continue
         return r
 
 # ---------------------------------------------------------------- legal checks
 
 def robots_allowed(url):
     """Check robots.txt before every fetch. Returns (allowed, note).
-    Raises RateLimited on 429 so the company is stopped rather than treated as 'no robots.txt'."""
+    A 429 raises RateLimited from fetch(), so the company is stopped: a rate-limited robots.txt
+    is never treated as 'unavailable, no restrictions' (the 16 Nov run did that, before this fix)."""
     p = urlparse(url)
     robots_url = f"{p.scheme}://{p.netloc}/robots.txt"
     try:
@@ -89,7 +133,7 @@ def robots_allowed(url):
     except requests.RequestException as e:
         return False, (f"robots.txt unreachable ({e.__class__.__name__} after {MAX_ATTEMPTS} attempts), "
                        "not fetching")
-    if 400 <= r.status_code < 500:
+    if 400 <= r.status_code < 500 and r.status_code != 429:
         # RFC 9309: 4xx (unavailable) means no restrictions apply
         return True, f"robots.txt HTTP {r.status_code}: unavailable, no restrictions (RFC 9309)"
     if r.status_code >= 500:
@@ -289,7 +333,7 @@ COMPANIES = {
 # ---------------------------------------------------------------- main
 
 def main(names):
-    failed = []
+    failed, saved = [], []
     for name in names:
         try:
             rows = COMPANIES[name]()
@@ -300,7 +344,8 @@ def main(names):
             continue
         except RateLimited as e:
             print(f"[{name}] stopped for this run: {e}")
-            log_check(name, "-", "-", f"stopped: {e}, not retried")
+            host = str(e).split(" from ")[-1].split(" ")[0]
+            log_check(name, "-", "-", f"stopped: {e}; {'after one retry' if host in _retried_429 else 'not retried'}")
             failed.append(name)
             continue
         except Exception as e:
@@ -313,6 +358,20 @@ def main(names):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(rows, ensure_ascii=False, indent=1))
         print(f"[{name}] {len(rows)} postings -> {path.relative_to(ROOT)}")
+        saved.append(name)
+
+    # stale-snapshot check against each company's previous snapshot
+    table = snapshot_check.write()
+    today = table[(table.snapshot_date == TODAY) & table.company.isin(saved)]
+    for r in today.itertuples():
+        if r.status == "identical":
+            print(f"[{r.company}] STALE SNAPSHOT: identical to the previous one (same {r.jobs} jobs, no field "
+                  "changed). Flagged in docs/snapshot_checks.csv; trends.py will leave it out.")
+            log_check(r.company, "-", "-", "flagged: snapshot identical to the previous one (stale)", r.jobs)
+            failed.append(r.company)
+        elif r.status == "unchanged_set":
+            print(f"[{r.company}] note: no job opened or closed since the previous snapshot, "
+                  f"but {r.changed_records} records changed (live feed); kept")
     return failed
 
 

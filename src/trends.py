@@ -22,8 +22,10 @@ Two views, with opposite weaknesses:
 Headline unit is the unique role: identical descriptions within a company and week (one role posted
 per city) count once. Postings flagged bulk_repost (build_dataset.py) are left out of new-posting
 counts. The current incomplete week and month are dropped. A week is complete for a company only
-if that company's latest snapshot is after the week's Sunday, so a company whose snapshots lag
-behind the others (NVIDIA) gets blank metrics for the weeks its data does not yet cover.
+if that company's last GOOD snapshot is after the week's Sunday: a failed collection writes no file,
+and a snapshot flagged identical to the previous one (stale, src/snapshot_check.py) is left out of
+coverage, flows and survival curves. A company whose snapshots lag behind the others (NVIDIA) gets
+blank metrics for the weeks its data does not yet cover.
 
 Run:   python src/trends.py
 """
@@ -34,6 +36,7 @@ import numpy as np
 import pandas as pd
 
 from extract_skills import role_category
+from snapshot_check import stale_snapshots
 
 ROOT = Path(__file__).resolve().parents[1]
 INTERIM, RAW, OUT = ROOT / "data/interim", ROOT / "data/raw", ROOT / "data/processed"
@@ -55,9 +58,13 @@ WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 # ---------------------------------------------------------------- load
 
 def snapshot_ids():
-    """company -> {snapshot_date: set(job_id)} from the raw files (IDs only)."""
-    out = {}
+    """company -> {snapshot_date: set(job_id)} from the raw files (IDs only), good snapshots only:
+    snapshots flagged identical to the previous one (stale) are left out."""
+    out, stale = {}, stale_snapshots()
     for f in sorted(RAW.glob("*/*.json")):
+        if f.stem in stale.get(f.parent.name, set()):
+            print(f"  left out stale snapshot {f.parent.name}/{f.stem}")
+            continue
         ids = {str(j["job_id"]) for j in json.loads(f.read_text())}
         out.setdefault(f.parent.name, {})[f.stem] = ids
     return out
@@ -259,7 +266,7 @@ def main():
     last_month = as_of.to_period("M").to_timestamp() - pd.offsets.MonthBegin(1)
     months = pd.date_range(first_month, last_month, freq="MS")
 
-    # a company's weeks are complete only up to its own latest snapshot
+    # a company's weeks are complete only up to its own last good snapshot
     last_ok = {}
     for company, by_date in snaps.items():
         covered = pd.Timestamp(max(by_date))

@@ -14,7 +14,8 @@ Predicts competitor hiring demand, skill trends and market direction from public
 
 ## Structure
 - `docs/` task write-ups and legal checks
-- `src/collect.py` takes one snapshot of all four job boards (checks robots.txt, removes personal data)
+- `src/collect.py` takes one snapshot of all four job boards (checks robots.txt, removes personal data, waits on HTTP 429 and retries at most once)
+- `src/snapshot_check.py` compares each snapshot with the company's previous one and flags stale (identical) snapshots in `docs/snapshot_checks.csv`
 - `src/build_dataset.py` merges snapshots and tracks each job over time (first/last seen, open/closed)
 - `src/preprocess.py` removes boilerplate, flags non-English postings, builds NLP-ready text and seniority levels
 - `src/extract_skills.py` + `src/skill_taxonomy.py` extract skills (shared 158-skill taxonomy), role categories and feature tables
@@ -46,7 +47,7 @@ Predicts competitor hiring demand, skill trends and market direction from public
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python src/collect.py          # one snapshot (first NVIDIA run ~80 min, later runs only fetch new jobs)
+python src/collect.py          # one snapshot, then the stale-snapshot check (NVIDIA requests 5s apart)
 python src/build_dataset.py    # merge snapshots, print data-quality checks
 python src/preprocess.py       # clean text for NLP (Task 3)
 python src/extract_skills.py   # skills and feature tables (Task 4)
